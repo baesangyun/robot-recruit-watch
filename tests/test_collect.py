@@ -205,14 +205,13 @@ def test_saramin_api_strict_employer_and_active():
     assert jobs[0]['work_scope']=='국내'
 
 
-def test_dedup_keeps_official_and_alternative_links():
+def test_dedup_does_not_merge_unproven_cross_provider_posts():
     company={'id':'test','name':'테스트로봇'}
     a=base_job(company,'로봇 서비스 엔지니어','https://example.com/post/1',location='서울')
     b=base_job(company,'로봇 서비스 엔지니어','https://www.jobkorea.co.kr/Recruit/GI_Read/11',location='서울',reliability='search_unverified')
-    b['source']='잡코리아 검색후보'
     out=deduplicate_sources([b,a])
-    assert len(out)==1 and out[0]['url']==a['url']
-    assert out[0]['other_sources'][0]['url']==b['url']
+    # Same title + region is not sufficient proof that the positions are identical.
+    assert len(out)==2
 
 
 def test_ssl_error_is_not_bypassed():
@@ -719,3 +718,54 @@ def test_soft_deleted_company_and_pass_semantics():
     assert 'co.get("monitor_status")=="deleted"' in s
     assert 'company.get("monitor_status")=="pass"' in s
     assert 'job["status"]="관리제외"' in s
+
+
+# v16 regression: preserve job coverage while cleaning the default view.
+def test_v16_roles_english_spaced_and_boundaries():
+    from crawler.collect import classify_roles
+    assert classify_role("로보케어 로봇 서비스 엔지니어") == "유지보수·CS"
+    assert classify_role("자율주행솔루션사업부 FAE") == "유지보수·CS"
+    assert classify_role("설비보전팀 MRO") == "유지보수·CS"
+    assert classify_role("Regional Business Director") == "영업·사업"
+    assert classify_role("Marketing Specialist") == "영업·사업"
+    assert classify_role("Accounting Specialist") == "관리·기타"
+    assert classify_role("모터시스템 품질시험원 전기 검사") == "생산·품질"
+    assert "생산·품질" in classify_roles("현장 기술지원 및 품질관리 엔지니어")
+    assert "유지보수·CS" in classify_roles("현장 기술지원 및 품질관리 엔지니어")
+
+
+def test_v16_normalized_tracking_url_does_not_change_posting_identity():
+    from crawler.collect import normalized_url
+    original="https://www.jobkorea.co.kr/Recruit/GI_Read/50388142?PageGbn=ST&sc=12&Oem_Code=abc"
+    variant="https://www.jobkorea.co.kr/Recruit/GI_Read/50388142?Oem_Code=xyz&sc=99"
+    assert normalized_url(original)==normalized_url(variant)
+    x="https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=123&view_type=search&adsCategoryItem=99"
+    y="https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=123"
+    assert normalized_url(x)==normalized_url(y)
+    assert normalized_url(y)!=normalized_url(y.replace("123","124"))
+
+
+def test_v16_reconcile_preserves_old_job_id_when_tracking_removed():
+    old=base_job(ROBOTIS,"로봇 서비스 엔지니어","https://www.jobkorea.co.kr/Recruit/GI_Read/50388142?PageGbn=ST",reliability="search_unverified")
+    old["id"]="old-historic-id"
+    old["first_seen"]="2026-11-01T10:00:00+09:00"
+    fresh=base_job(ROBOTIS,"로봇 서비스 엔지니어","https://www.jobkorea.co.kr/Recruit/GI_Read/50388142?sc=abc",reliability="search_unverified")
+    result=reconcile({"last_run":"2026-11-01T10:00:00+09:00","jobs":[old]},[fresh],{"robotis":{"complete":False}},"2026-11-30T10:00:00+09:00")
+    assert len(result)==1
+    assert result[0]["id"]=="old-historic-id"
+    assert result[0]["first_seen"]==old["first_seen"]
+
+
+def test_v16_unverified_index_never_promotes_to_official():
+    old=base_job(ROBOTIS,"로봇 서비스 엔지니어","https://www.jobkorea.co.kr/Recruit/GI_Read/123",reliability="official")
+    candidate=base_job(ROBOTIS,"로봇 서비스 엔지니어","https://www.jobkorea.co.kr/Recruit/GI_Read/123",reliability="search_unverified")
+    result=reconcile({"last_run":"2026-11-29T10:00:00+09:00","jobs":[old]},[candidate],{"robotis":{"complete":False}},"2026-11-30T10:00:00+09:00")
+    assert result[0]["status"]=="확인필요"
+    assert result[0]["verification"]=="search_unverified"
+
+
+def test_v16_app_has_recent_default_and_multi_role_filter():
+    app=(ROSTER_FILE.parent/"docs/app.js").read_text(encoding="utf-8")
+    assert "const recentlyObserved = (j) =>" in app
+    assert "status==='확인필요'&&!recentlyObserved(j)" in app
+    assert "Array.isArray(j.role_tags)" in app
