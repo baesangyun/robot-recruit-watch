@@ -32,13 +32,13 @@
     return j.status === '확인필요' ? '확인필요' : '진행';
   };
   // New job is not the same as VERIFIED OPEN job. Index candidates remain '확인필요'.
-  // Only recent unverified observations appear on the default tab.
+  // Only recently discovered unverified postings appear on the default tab.
   // Older candidates stay searchable in the '확인필요' tab and JSON archive.
   const recentlyObserved = (j) => {
-    const observed = Date.parse(j.last_seen || '');
+    const firstSeen = Date.parse(j.first_seen || '');
     const snapshot = Date.parse(state.data?.last_run || '');
-    return Number.isFinite(observed) && Number.isFinite(snapshot) &&
-      snapshot >= observed && (snapshot - observed) <= 7*24*60*60*1000;
+    return Number.isFinite(firstSeen) && Number.isFinite(snapshot) &&
+      snapshot >= firstSeen && (snapshot - firstSeen) <= 7*24*60*60*1000;
   };
   const recentlyDiscovered = (j) => {
     if (jobStatus(j)==='마감') return false;
