@@ -716,14 +716,8 @@ def saramin_api_candidates(session: requests.Session, company: dict, access_key:
 
 
 def duplicate_signature(job: dict) -> tuple:
-    """Cross-provider conservative matching; leave ambiguous unknown work locations unmerged."""
-    title=tidy(job.get('title','')).lower()
-    title=re.sub(r'^\[[^]]{1,35}\]\s*','',title)
-    title=re.sub(r'\b(?:모집|채용|공고)\b','',title)
-    title=re.sub(r'[^가-힣a-z0-9]+','',title)
-    loc=tidy(job.get('location',''))
-    # Avoid merging different sites' ambiguous postings merely because title matches.
-    return job['company_id'],title,job.get('region','미상') if loc!='미상' else job.get('id')
+    """Avoid false merges: equal titles and regions are not enough to prove same posting."""
+    return (job['company_id'], normalized_url(job['url']))
 
 
 def deduplicate_sources(discovered: list[dict]) -> list[dict]:
@@ -755,6 +749,27 @@ def load_previous() -> dict:
 
 def reconcile(old_data: dict, discovered: list[dict], statuses: dict[str, dict], at: str) -> list[dict]:
     old = {j["id"]: j for j in old_data.get("jobs", []) if isinstance(j, dict) and "id" in j}
+    # Consolidate old records only when they point to the same canonical posting URL.
+    canonical_ids = {}
+    for old_id, previous in list(old.items()):
+        link = previous.get("url")
+        if not link or not safe_link(link):
+            continue
+        key = (previous.get("company_id"), normalized_url(link))
+        keeper_id = canonical_ids.get(key)
+        if keeper_id is None:
+            canonical_ids[key] = old_id
+            continue
+        keeper = old[keeper_id]
+        if previous.get("first_seen") and (not keeper.get("first_seen") or previous["first_seen"] < keeper["first_seen"]):
+            keeper["first_seen"] = previous["first_seen"]
+        others = keeper.setdefault("other_sources", [])
+        if link != keeper.get("url") and not any(x.get("url") == link for x in others):
+            others.append({"source": previous.get("source", "과거 수집"), "url": link})
+        for source in previous.get("other_sources") or []:
+            if source.get("url") != keeper.get("url") and not any(x.get("url") == source.get("url") for x in others):
+                others.append(source)
+        del old[old_id]
     # Preserve historical IDs when URL query tracking parameters are normalized.
     old_links = {(j.get("company_id"), normalized_url(j["url"])): j["id"]
                  for j in old.values() if j.get("url") and safe_link(j["url"])}
