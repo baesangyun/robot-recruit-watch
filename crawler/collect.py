@@ -404,11 +404,11 @@ def parse_hlrobotics_listing(company: dict, html: str, base_url: str) -> list[di
             continue
         # Featured posts embed 접수중 in the job anchor; archived board links do not.
         label = tidy(a.get_text(" ", strip=True))
-        if not re.match(r"^\\[?접수\\s*중\\]?", label):
+        if not re.match(r"^\[?접수\s*중\]?", label):
             continue
-        if re.search(r"접수\\s*마감|마감\\s*완료", label):
+        if re.search(r"접수\s*마감|마감\s*완료", label):
             continue
-        title = re.sub(r"^\\[?접수\\s*중\\]?\\s*", "", label)
+        title = re.sub(r"^\[?접수\s*중\]?\s*", "", label)
         title = tidy(title)
         # Some Imweb cards duplicate their title for desktop/mobile text.
         if len(title) > 25 and len(title) % 2 == 0:
