@@ -1,6 +1,6 @@
 {
-  "version": "v16",
-  "last_run": "2026-11-30T16:12:55+09:00",
+  "version": "v17",
+  "last_run": "2026-11-30T16:23:56+09:00",
   "timezone": "Asia/Seoul",
   "companies": [
     {
@@ -19,7 +19,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "채용 전용 경로",
@@ -46,7 +46,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "doosan",
@@ -64,7 +65,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 9,
       "official_url_kind": "채용 전용 경로",
@@ -91,7 +92,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": "https://www.jobkorea.co.kr/company/16151359/recruit",
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "hd",
@@ -109,7 +111,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "채용 전용 경로",
@@ -136,7 +138,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "samsung",
@@ -154,7 +157,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "채용 전용 경로",
@@ -181,7 +184,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "lg",
@@ -199,7 +203,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "채용 전용 경로",
@@ -226,7 +230,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "hyundai",
@@ -244,7 +249,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -271,7 +276,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "rainbow",
@@ -289,7 +295,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 5,
       "candidate_count": 0,
       "official_url_kind": "채용 전용 경로",
@@ -316,7 +322,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "robotis",
@@ -334,7 +341,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 10,
       "candidate_count": 15,
       "official_url_kind": "채용 전용 경로",
@@ -361,7 +368,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": "https://www.jobkorea.co.kr/recruit/co_read/recruit/c/30331",
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "neuromeka",
@@ -379,7 +387,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 9,
       "candidate_count": 5,
       "official_url_kind": "채용 전용 경로",
@@ -406,7 +414,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "bear",
@@ -424,7 +433,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 42,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -451,7 +460,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "angel",
@@ -469,7 +479,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "채용 전용 경로",
@@ -496,7 +506,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "kohyoung",
@@ -514,7 +525,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "채용 전용 경로",
@@ -541,7 +552,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "yujin",
@@ -559,7 +571,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 6,
       "official_url_kind": "채용 전용 경로",
@@ -586,7 +598,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": "https://www.jobkorea.co.kr/company/45203970/Recruit",
-      "official_access": "확인 불가"
+      "official_access": "확인 불가",
+      "saramin_company_complete": false
     },
     {
       "id": "yuil",
@@ -604,7 +617,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "채용 전용 경로",
@@ -631,7 +644,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "robostar",
@@ -649,7 +663,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -676,7 +690,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": "https://www.jobkorea.co.kr/company/1671551/recruit",
-      "official_access": "보안 경고"
+      "official_access": "보안 경고",
+      "saramin_company_complete": false
     },
     {
       "id": "clobot",
@@ -694,7 +709,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -721,7 +736,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "twinny",
@@ -739,7 +755,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 2,
       "candidate_count": 0,
       "official_url_kind": "채용 전용 경로",
@@ -766,7 +782,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": "https://www.saramin.co.kr/zf_user/company-info/view-inner-recruit?csn=VFBNSkFGVXRBc0k2aTB1b3p5OWUyZz09",
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "trobotics",
@@ -784,7 +801,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -811,7 +828,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "everybot",
@@ -829,7 +847,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -856,7 +874,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "roborobo",
@@ -874,7 +893,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -901,7 +920,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "sbb",
@@ -919,7 +939,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -946,7 +966,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "spg",
@@ -964,7 +985,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -991,7 +1012,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "higen",
@@ -1009,7 +1031,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 5,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -1036,7 +1058,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": "https://www.saramin.co.kr/zf_user/company-info/view-inner-recruit?csn=RitUSkN3VThRZzduY3dmNWxjZkF2Zz09",
-      "official_access": "확인 불가"
+      "official_access": "확인 불가",
+      "saramin_company_complete": false
     },
     {
       "id": "vd",
@@ -1054,7 +1077,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -1081,7 +1104,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "확인 불가"
+      "official_access": "확인 불가",
+      "saramin_company_complete": false
     },
     {
       "id": "neubility",
@@ -1099,7 +1123,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -1126,7 +1150,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "확인 불가"
+      "official_access": "확인 불가",
+      "saramin_company_complete": false
     },
     {
       "id": "robocare",
@@ -1144,7 +1169,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 1,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -1171,7 +1196,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": "https://www.jobkorea.co.kr/company/42576340/Recruit",
-      "official_access": "확인 불가"
+      "official_access": "확인 불가",
+      "saramin_company_complete": false
     },
     {
       "id": "curexo",
@@ -1189,7 +1215,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 4,
       "official_url_kind": "채용 전용 경로",
@@ -1216,7 +1242,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": "https://www.jobkorea.co.kr/company/42247812/Recruit",
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "raon",
@@ -1234,7 +1261,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -1261,7 +1288,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "확인 불가"
+      "official_access": "확인 불가",
+      "saramin_company_complete": false
     },
     {
       "id": "future",
@@ -1279,7 +1307,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -1306,7 +1334,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "확인 불가"
+      "official_access": "확인 불가",
+      "saramin_company_complete": false
     },
     {
       "id": "robot3",
@@ -1324,7 +1353,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -1351,7 +1380,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "확인 불가"
+      "official_access": "확인 불가",
+      "saramin_company_complete": false
     },
     {
       "id": "movex",
@@ -1369,7 +1399,7 @@
       "size_evidence_url": "https://kind.krx.co.kr/external/2026/03/18/001944/20260318008947/11011.htm",
       "listing_status": "상장",
       "focus": "로봇·물류자동화 설치·유지보수",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1396,7 +1426,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "sfa",
@@ -1414,7 +1445,7 @@
       "size_evidence_url": "https://job.gg.go.kr/empmn/desEntDtl.do?bizrno=6098135227&img1=%2Ffile%2Fimage.do%3FfilePath%3D",
       "listing_status": "상장",
       "focus": "설비 CS·자동화 SI",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1441,7 +1472,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "확인 불가"
+      "official_access": "확인 불가",
+      "saramin_company_complete": false
     },
     {
       "id": "zeus",
@@ -1459,7 +1491,7 @@
       "size_evidence_url": "https://www.nicebizinfo.com/ep/EP0100M002GE.nice?kiscode=698792",
       "listing_status": "상장",
       "focus": "산업용 로봇·장비 기술지원",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1486,7 +1518,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "aidin",
@@ -1504,7 +1537,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "로봇 기술지원·응용",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1531,7 +1564,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "ndotlight",
@@ -1549,7 +1583,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "로보틱스 솔루션·기술 PM·사업개발",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "채용 전용 경로",
@@ -1576,7 +1610,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": "https://ndotlight.careers.team/",
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "robocon",
@@ -1594,7 +1629,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "PLC·로봇 SI·유지보수",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1621,7 +1656,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": "https://m.saramin.co.kr/job-search/company-info-view/recruit?csn=OEhBNFErZkdZT005Mzg4QnVOU0hOZz09",
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "beyondhoneycomb",
@@ -1639,7 +1675,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "필드 엔지니어·고객 CS",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1666,7 +1702,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": "https://www.saramin.co.kr/zf_user/company-info/view-inner-recruit/csn/Rlczc04xKzI4T0dBaThUMUhDditZQT09",
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "roboarete",
@@ -1684,7 +1721,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "조리로봇 구축·현장 서비스",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1711,7 +1748,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "cmes",
@@ -1729,7 +1767,7 @@
       "size_evidence_url": null,
       "listing_status": "상장",
       "focus": "로봇 SI·현장 기술지원",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1756,7 +1794,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": "https://cmes3d.notion.site/Work-at-CMES-d3926b908902446b9911e02cedbb8842",
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "lsthirautech",
@@ -1774,7 +1813,7 @@
       "size_evidence_url": null,
       "listing_status": "상장",
       "focus": "AMR·자동화·기술지원",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1801,7 +1840,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "확인 불가"
+      "official_access": "확인 불가",
+      "saramin_company_complete": false
     },
     {
       "id": "txr",
@@ -1819,7 +1859,7 @@
       "size_evidence_url": null,
       "listing_status": "상장",
       "focus": "AMR·AGV 설치·유지보수",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1846,7 +1886,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "bigwave",
@@ -1864,7 +1905,7 @@
       "size_evidence_url": null,
       "listing_status": "코스닥 2026-09-29",
       "focus": "로봇 SI·관제·필드엔지니어",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 5,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1891,7 +1932,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": "https://www.saramin.co.kr/zf_user/company-info/view-inner-recruit?csn=V0tkS2l3cm11aGNQZEh6aVZsS2hNUT09",
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "brils",
@@ -1909,7 +1951,7 @@
       "size_evidence_url": null,
       "listing_status": "코스닥 2026-10-01",
       "focus": "로봇 SI·설비 자동화",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 5,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1936,7 +1978,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": "https://www.saramin.co.kr/zf_user/company-info/view-inner-recruit?csn=M2NSWGk3T1o0RWEvNjFsWUt4U2gxZz09",
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "zenixrobotics",
@@ -1954,7 +1997,7 @@
       "size_evidence_url": null,
       "listing_status": "코스닥 381620",
       "focus": "AGV·물류 자동화",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1981,7 +2024,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "보안 경고"
+      "official_access": "보안 경고",
+      "saramin_company_complete": false
     },
     {
       "id": "pnnsrobotics",
@@ -1999,7 +2043,7 @@
       "size_evidence_url": null,
       "listing_status": "코스닥 460940",
       "focus": "의료·재활 로봇",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -2026,7 +2070,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "spsystems",
@@ -2044,7 +2089,7 @@
       "size_evidence_url": null,
       "listing_status": "코스닥",
       "focus": "산업용 로봇·스마트팩토리",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -2071,7 +2116,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     },
     {
       "id": "vone",
@@ -2089,7 +2135,7 @@
       "size_evidence_url": null,
       "listing_status": "코스닥",
       "focus": "물류 AMR·로봇 비전",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 4,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -2116,7 +2162,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": "https://www.saramin.co.kr/zf_user/company-info/view-inner-recruit?csn=VG1WQlhkNXYvcjZLYkh0cEFQL3U3dz09",
-      "official_access": "확인 불가"
+      "official_access": "확인 불가",
+      "saramin_company_complete": false
     },
     {
       "id": "samickthk",
@@ -2134,7 +2181,7 @@
       "size_evidence_url": null,
       "listing_status": "코스피 004380",
       "focus": "AMR·모션 제어",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -2161,7 +2208,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": "https://www.saramin.co.kr/zf_user/company-info/view-inner-recruit?csn=WlRzemVLTnV4bWxKZWV4NkJKQ1NNdz09",
-      "official_access": "확인 불가"
+      "official_access": "확인 불가",
+      "saramin_company_complete": false
     },
     {
       "id": "cowin",
@@ -2179,7 +2227,7 @@
       "size_evidence_url": null,
       "listing_status": "코스닥",
       "focus": "AGV·공장 자동화",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -2206,7 +2254,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "확인 불가"
+      "official_access": "확인 불가",
+      "saramin_company_complete": false
     },
     {
       "id": "samhyeon",
@@ -2224,7 +2273,7 @@
       "size_evidence_url": null,
       "listing_status": "코스닥",
       "focus": "액추에이터·구동",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 4,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -2251,7 +2300,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": "https://www.saramin.co.kr/zf_user/company-info/view-inner-recruit?csn=S29zdDU3MmhVa01Sd2dSblBkYTRJdz09",
-      "official_access": "확인 불가"
+      "official_access": "확인 불가",
+      "saramin_company_complete": false
     },
     {
       "id": "knrsystem",
@@ -2269,7 +2319,7 @@
       "size_evidence_url": null,
       "listing_status": "코스닥",
       "focus": "유압 로봇·장비",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 2,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -2296,7 +2346,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": "https://www.saramin.co.kr/zf_user/company-info/view-inner-recruit?csn=SlVmSnA0RTV1eGJNbmFBSUt5V2ZOdz09",
-      "official_access": "확인 불가"
+      "official_access": "확인 불가",
+      "saramin_company_complete": false
     },
     {
       "id": "hlrobotics",
@@ -2314,7 +2365,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "AMR·필드엔지니어",
-      "checked_at": "2026-11-30T16:12:55+09:00",
+      "checked_at": "2026-11-30T16:23:56+09:00",
       "official_count": 0,
       "candidate_count": 4,
       "official_url_kind": "채용 전용 경로",
@@ -2341,7 +2392,8 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": "https://www.jobkorea.co.kr/company/49468718/Recruit",
-      "official_access": "접속 성공"
+      "official_access": "접속 성공",
+      "saramin_company_complete": false
     }
   ],
   "jobs": [
@@ -2364,10 +2416,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "3209af4238746c161dd5",
@@ -2388,10 +2441,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "c26829615712fe51f03b",
@@ -2412,10 +2466,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "9746e756f5674b235107",
@@ -2437,10 +2492,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "4b66e063ff5ec83306b2",
@@ -2461,10 +2517,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "2a16d1ab1de7184c8940",
@@ -2485,10 +2542,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "e2ccc1a304688267cb4c",
@@ -2509,10 +2567,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "4c111c40737e2e94fb25",
@@ -2533,10 +2592,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "ce089ff9bf343dfc605f",
@@ -2557,10 +2617,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "3c237108ad10593a1034",
@@ -2581,10 +2642,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "d6fa5b81e162ebcde889",
@@ -2605,10 +2667,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "4c4545c7a5a4b4ff3c05",
@@ -2629,10 +2692,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "862077acbb7c7b61bd59",
@@ -2653,10 +2717,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "66eacb3d45e9b65fafc9",
@@ -2677,10 +2742,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "f135163875dbeda7caec",
@@ -2701,10 +2767,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "46c009b5178fba70457b",
@@ -2725,10 +2792,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "900bf65baba2d5865cb3",
@@ -2749,10 +2817,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "0b05dc9f01f789f1a1a8",
@@ -2773,10 +2842,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "9d8be6c4c09f73a739f5",
@@ -2797,10 +2867,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "d2db5b3541894666d431",
@@ -2821,10 +2892,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "b395ba48a27a4549c1b1",
@@ -2845,10 +2917,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "0cd6518c698a0883ef65",
@@ -2869,10 +2942,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "d0e907a7872404455b9f",
@@ -2893,10 +2967,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "e0e89c335a6885cd6b40",
@@ -2917,10 +2992,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "78100f1aa019bcd81890",
@@ -2941,10 +3017,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "94a6497a20fa840b55b2",
@@ -2965,10 +3042,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "5ac88c2953a4468a5e21",
@@ -2989,10 +3067,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "9cd333e6212b177e5b89",
@@ -3013,10 +3092,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "8872091a62568896d949",
@@ -3037,10 +3117,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "216653c686412bcdd6e3",
@@ -3061,10 +3142,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "720789bd56f0f84f145e",
@@ -3085,10 +3167,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "f640a1be4a6e0de7f2dd",
@@ -3109,10 +3192,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "0b44e828fd36322c6ce7",
@@ -3133,10 +3217,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "e375e8b06f0204180cdf",
@@ -3157,10 +3242,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "1387daa21d2c68bc1d00",
@@ -3181,10 +3267,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "df4309195e7a2070f9d6",
@@ -3205,10 +3292,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "1996ceeb454a48acc8d0",
@@ -3229,10 +3317,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "6c665c39c5e7d566eeac",
@@ -3253,10 +3342,11 @@
       "last_seen": "2026-11-25T18:24:05+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 10,
+      "missing_streak": 1,
       "role_tags": [
         "영업·사업"
-      ]
+      ],
+      "missing_streak_version": "v17"
     },
     {
       "id": "c0e0354951fed5ddb97a",
@@ -3277,10 +3367,11 @@
       "last_seen": "2026-11-16T23:52:50+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 27,
+      "missing_streak": 1,
       "role_tags": [
         "유지보수·CS"
-      ]
+      ],
+      "missing_streak_version": "v17"
     },
     {
       "id": "78e7556feca1ba80a9a6",
@@ -3301,10 +3392,11 @@
       "last_seen": "2026-11-12T23:41:16+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 35,
+      "missing_streak": 1,
       "role_tags": [
         "SW·AI"
-      ]
+      ],
+      "missing_streak_version": "v17"
     },
     {
       "id": "3c76148f2590ea3cff73",
@@ -3325,10 +3417,11 @@
       "last_seen": "2026-11-12T23:41:16+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 35,
+      "missing_streak": 1,
       "role_tags": [
         "SW·AI"
-      ]
+      ],
+      "missing_streak_version": "v17"
     },
     {
       "id": "75f88aa73c514e0eb783",
@@ -3349,10 +3442,11 @@
       "last_seen": "2026-11-10T00:17:13+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 41,
+      "missing_streak": 1,
       "role_tags": [
         "영업·사업"
-      ]
+      ],
+      "missing_streak_version": "v17"
     },
     {
       "id": "5266f6cf0b4506483e99",
@@ -3373,10 +3467,11 @@
       "last_seen": "2026-10-26T21:19:07+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 82,
+      "missing_streak": 1,
       "role_tags": [
         "영업·사업"
-      ]
+      ],
+      "missing_streak_version": "v17"
     },
     {
       "id": "c2383e3e6dbd3e8e2100",
@@ -3397,11 +3492,12 @@
       "last_seen": "2026-10-23T20:04:21+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 88,
+      "missing_streak": 1,
       "role_tags": [
         "SI·자동화",
         "SW·AI"
-      ]
+      ],
+      "missing_streak_version": "v17"
     },
     {
       "id": "52bdac751bb2139c6abd",
@@ -3422,10 +3518,11 @@
       "last_seen": "2026-10-21T14:33:23+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 93,
+      "missing_streak": 1,
       "role_tags": [
         "HW·기구"
-      ]
+      ],
+      "missing_streak_version": "v17"
     },
     {
       "id": "423bcd656d3b1ac9cc11",
@@ -3518,10 +3615,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T19:22:03+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "5080636e58095846f3ec",
@@ -3542,10 +3640,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T19:22:03+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "201273d5c03936b7c6e9",
@@ -3566,10 +3665,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T19:22:03+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "47ed9a8dfbbfa5104e09",
@@ -3590,10 +3690,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T19:22:03+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "e355fdaa86bb683f50a6",
@@ -3614,10 +3715,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T19:22:03+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "690a44eb2bdfd06ce51c",
@@ -3638,10 +3740,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T19:22:03+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "8f37e75e97e90046a1bd",
@@ -3662,10 +3765,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T19:22:03+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "b364485d9314cb956104",
@@ -3686,10 +3790,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T19:22:03+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "f00bb317b936a9514624",
@@ -3710,10 +3815,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T19:22:03+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "d04ba0fc4a4ad83f1164",
@@ -3734,11 +3840,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-10-16T20:07:44+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "4c5f16f7c0a07b71c94b",
@@ -3759,11 +3866,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-10-16T20:07:44+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "333aeb417ee6c71a795c",
@@ -3784,11 +3892,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-10-16T20:07:44+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "91a18453c86122658c3e",
@@ -3956,11 +4065,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-10-21T20:14:12+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "504e9ee3bd71e53c7b01",
@@ -3982,11 +4092,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-10-21T20:14:12+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "4ae11bb98cc86ea646bd",
@@ -4007,10 +4118,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-24T14:13:43+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "7c761d7b1e2dfa924664",
@@ -4056,10 +4168,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-30T15:38:33+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "f33fb85182fa6ac9dbcf",
@@ -4080,59 +4193,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-30T15:38:33+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
-      "status": "확인필요",
-      "new": false,
-      "missing_streak": 0
-    },
-    {
-      "id": "ae0d199d09748a7b3b89",
-      "company_id": "bigwave",
-      "company": "빅웨이브로보틱스",
-      "title": "로봇 자동화 솔루션 기술영업(3년이상)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55228130",
-      "location": "미상",
-      "region": "미상",
-      "work_scope": "미상",
-      "role": "SI·자동화",
-      "career": "미상",
-      "deadline": null,
-      "verification": "search_unverified",
-      "source": "사람인 기업별 공개 채용목록",
-      "other_sources": [],
-      "first_seen": "2026-11-02T23:10:22+09:00",
-      "last_seen": "2026-11-06T22:46:57+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "role_tags": [
-        "SI·자동화",
-        "영업·사업"
-      ]
-    },
-    {
-      "id": "3553515e3b8a22d30e99",
-      "company_id": "bigwave",
-      "company": "빅웨이브로보틱스",
-      "title": "로봇 티칭 엔지니어 (3년 이상)",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55271229",
-      "location": "미상",
-      "region": "미상",
-      "work_scope": "미상",
-      "role": "기타",
-      "career": "미상",
-      "deadline": null,
-      "verification": "search_unverified",
-      "source": "사람인 기업별 공개 채용목록",
-      "other_sources": [],
-      "first_seen": "2026-11-02T23:10:22+09:00",
-      "last_seen": "2026-11-12T23:41:16+09:00",
-      "status": "확인필요",
-      "new": false,
-      "missing_streak": 0,
-      "role_tags": [
-        "기타"
-      ]
+      "missing_streak_version": "v17"
     },
     {
       "id": "7d184ea79be7e5602e13",
@@ -4225,10 +4290,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-02T23:15:20+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "9c0b75ac94df8240ffac",
@@ -4249,10 +4315,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-02T23:15:20+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "f8fe1ff14864999568f5",
@@ -4273,10 +4340,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-02T23:15:20+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "131b2f473827fb630b87",
@@ -4297,10 +4365,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-02T23:15:20+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "64d4848da060c08f234b",
@@ -4321,10 +4390,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-02T23:15:20+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "238905f4f57551846a80",
@@ -4399,102 +4469,6 @@
       ]
     },
     {
-      "id": "64494c09b92076d0f138",
-      "company_id": "yujin",
-      "company": "유진로봇",
-      "title": "자율주행솔루션사업부 PM",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50197101?Oem_Code=C1&sc=225",
-      "location": "인천",
-      "region": "인천",
-      "work_scope": "국내",
-      "role": "기타",
-      "career": "경력",
-      "deadline": null,
-      "verification": "search_unverified",
-      "source": "잡코리아 기업별 공개 채용목록",
-      "other_sources": [],
-      "first_seen": "2026-11-03T06:29:53+09:00",
-      "last_seen": "2026-11-18T17:04:31+09:00",
-      "status": "확인필요",
-      "new": false,
-      "missing_streak": 0,
-      "role_tags": [
-        "기타"
-      ]
-    },
-    {
-      "id": "5361000cf874dcae9c7d",
-      "company_id": "yujin",
-      "company": "유진로봇",
-      "title": "자율주행솔루션사업부 SW(Middleware)",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50197072?Oem_Code=C1&sc=225",
-      "location": "인천",
-      "region": "인천",
-      "work_scope": "국내",
-      "role": "SW·AI",
-      "career": "신입·경력",
-      "deadline": null,
-      "verification": "search_unverified",
-      "source": "잡코리아 기업별 공개 채용목록",
-      "other_sources": [],
-      "first_seen": "2026-11-03T06:29:53+09:00",
-      "last_seen": "2026-11-18T17:04:31+09:00",
-      "status": "확인필요",
-      "new": false,
-      "missing_streak": 0,
-      "role_tags": [
-        "SW·AI"
-      ]
-    },
-    {
-      "id": "61bc50e01b641555359e",
-      "company_id": "yujin",
-      "company": "유진로봇",
-      "title": "AMR 자율주행로봇 전장 설계 엔지니어",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50197052?Oem_Code=C1&PageGbn=ST&sc=225",
-      "location": "인천",
-      "region": "인천",
-      "work_scope": "국내",
-      "role": "HW·기구",
-      "career": "신입·경력",
-      "deadline": null,
-      "verification": "search_unverified",
-      "source": "잡코리아 기업별 공개 채용목록",
-      "other_sources": [],
-      "first_seen": "2026-11-03T06:29:53+09:00",
-      "last_seen": "2026-11-18T17:04:31+09:00",
-      "status": "확인필요",
-      "new": false,
-      "missing_streak": 0,
-      "role_tags": [
-        "HW·기구"
-      ]
-    },
-    {
-      "id": "3f8f7a4d1391273ce864",
-      "company_id": "yujin",
-      "company": "유진로봇",
-      "title": "자율주행솔루션사업부 FAE",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50196532?Oem_Code=C1&PageGbn=ST&sc=225",
-      "location": "인천",
-      "region": "인천",
-      "work_scope": "국내",
-      "role": "유지보수·CS",
-      "career": "신입·경력",
-      "deadline": null,
-      "verification": "search_unverified",
-      "source": "잡코리아 기업별 공개 채용목록",
-      "other_sources": [],
-      "first_seen": "2026-11-03T06:29:53+09:00",
-      "last_seen": "2026-11-18T00:32:10+09:00",
-      "status": "확인필요",
-      "new": false,
-      "missing_streak": 0,
-      "role_tags": [
-        "유지보수·CS"
-      ]
-    },
-    {
       "id": "dcf515bf876325a41643",
       "company_id": "yujin",
       "company": "유진로봇",
@@ -4513,59 +4487,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-03T06:29:53+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
-    },
-    {
-      "id": "8fad648f5fe67123dbae",
-      "company_id": "yujin",
-      "company": "유진로봇",
-      "title": "Beckhoff (백호프) PLC 엔지니어",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50110387?Oem_Code=C1&sc=225",
-      "location": "인천",
-      "region": "인천",
-      "work_scope": "국내",
-      "role": "SI·자동화",
-      "career": "경력",
-      "deadline": null,
-      "verification": "search_unverified",
-      "source": "잡코리아 기업별 공개 채용목록",
-      "other_sources": [],
-      "first_seen": "2026-11-03T06:29:53+09:00",
-      "last_seen": "2026-11-03T22:40:56+09:00",
-      "status": "확인필요",
-      "new": false,
-      "missing_streak": 0,
-      "role_tags": [
-        "SI·자동화"
-      ]
-    },
-    {
-      "id": "3ab2636c8edd9d5d23e5",
-      "company_id": "yujin",
-      "company": "유진로봇",
-      "title": "SIEMENS (지멘스) PLC 엔지니어",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50110368?Oem_Code=C1&sc=225",
-      "location": "인천",
-      "region": "인천",
-      "work_scope": "국내",
-      "role": "SI·자동화",
-      "career": "경력",
-      "deadline": null,
-      "verification": "search_unverified",
-      "source": "잡코리아 기업별 공개 채용목록",
-      "other_sources": [],
-      "first_seen": "2026-11-03T06:29:53+09:00",
-      "last_seen": "2026-11-03T22:40:56+09:00",
-      "status": "확인필요",
-      "new": false,
-      "missing_streak": 0,
-      "role_tags": [
-        "SI·자동화"
-      ]
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "3a14d803aa74d9ab77f6",
@@ -4618,31 +4545,6 @@
       ]
     },
     {
-      "id": "54882c4ac39995b83c33",
-      "company_id": "yujin",
-      "company": "유진로봇",
-      "title": "스마트자동화시스템사업부 기구설계 (대구지사)",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50110290?Oem_Code=C1&sc=225",
-      "location": "대구",
-      "region": "대구",
-      "work_scope": "국내",
-      "role": "SI·자동화",
-      "career": "경력",
-      "deadline": null,
-      "verification": "search_unverified",
-      "source": "잡코리아 기업별 공개 채용목록",
-      "other_sources": [],
-      "first_seen": "2026-11-03T06:29:53+09:00",
-      "last_seen": "2026-11-03T22:40:56+09:00",
-      "status": "확인필요",
-      "new": false,
-      "missing_streak": 0,
-      "role_tags": [
-        "SI·자동화",
-        "HW·기구"
-      ]
-    },
-    {
       "id": "4bf456d27c06db9c31ae",
       "company_id": "higen",
       "company": "하이젠알앤엠",
@@ -4664,54 +4566,6 @@
       "missing_streak": 0,
       "role_tags": [
         "관리·기타"
-      ]
-    },
-    {
-      "id": "4dd4c78d59386a0ae425",
-      "company_id": "higen",
-      "company": "하이젠알앤엠",
-      "title": "인버터 펌웨어 제어기",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55367654",
-      "location": "미상",
-      "region": "미상",
-      "work_scope": "미상",
-      "role": "HW·기구",
-      "career": "경력",
-      "deadline": null,
-      "verification": "search_unverified",
-      "source": "사람인 기업별 공개 채용목록",
-      "other_sources": [],
-      "first_seen": "2026-11-03T06:32:55+09:00",
-      "last_seen": "2026-11-21T23:16:17+09:00",
-      "status": "확인필요",
-      "new": false,
-      "missing_streak": 0,
-      "role_tags": [
-        "HW·기구"
-      ]
-    },
-    {
-      "id": "907af3b7924e093ba102",
-      "company_id": "higen",
-      "company": "하이젠알앤엠",
-      "title": "하이젠알앤엠(주)기구설계 R&D 연구원",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55367664",
-      "location": "미상",
-      "region": "미상",
-      "work_scope": "미상",
-      "role": "HW·기구",
-      "career": "미상",
-      "deadline": null,
-      "verification": "search_unverified",
-      "source": "사람인 기업별 공개 채용목록",
-      "other_sources": [],
-      "first_seen": "2026-11-03T06:32:55+09:00",
-      "last_seen": "2026-11-21T23:16:17+09:00",
-      "status": "확인필요",
-      "new": false,
-      "missing_streak": 0,
-      "role_tags": [
-        "HW·기구"
       ]
     },
     {
@@ -4757,10 +4611,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-03T06:32:55+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "b54458c418c55d8e43bc",
@@ -4781,10 +4636,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-03T06:32:55+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "a5bbaabd5af2350c586c",
@@ -4805,10 +4661,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-03T06:32:55+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "422a290aced198929158",
@@ -4859,30 +4716,6 @@
       ]
     },
     {
-      "id": "fe98d4ee145539bcce7e",
-      "company_id": "samhyeon",
-      "company": "삼현",
-      "title": "(생산관리팀) 출하관리 담당 모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55429956",
-      "location": "미상",
-      "region": "미상",
-      "work_scope": "미상",
-      "role": "생산·품질",
-      "career": "미상",
-      "deadline": null,
-      "verification": "search_unverified",
-      "source": "사람인 기업별 공개 채용목록",
-      "other_sources": [],
-      "first_seen": "2026-11-03T06:32:55+09:00",
-      "last_seen": "2026-11-05T23:02:33+09:00",
-      "status": "확인필요",
-      "new": false,
-      "missing_streak": 0,
-      "role_tags": [
-        "생산·품질"
-      ]
-    },
-    {
       "id": "0ccf2369b1ceafb85d1d",
       "company_id": "samhyeon",
       "company": "삼현",
@@ -4907,30 +4740,6 @@
       ]
     },
     {
-      "id": "b32ede74757552daad8f",
-      "company_id": "samhyeon",
-      "company": "삼현",
-      "title": "(주야2교대) 생산직 채용 모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55424338",
-      "location": "미상",
-      "region": "미상",
-      "work_scope": "미상",
-      "role": "생산·품질",
-      "career": "미상",
-      "deadline": null,
-      "verification": "search_unverified",
-      "source": "사람인 기업별 공개 채용목록",
-      "other_sources": [],
-      "first_seen": "2026-11-03T06:32:55+09:00",
-      "last_seen": "2026-11-05T23:02:33+09:00",
-      "status": "확인필요",
-      "new": false,
-      "missing_streak": 0,
-      "role_tags": [
-        "생산·품질"
-      ]
-    },
-    {
       "id": "05bc02dd48194008b678",
       "company_id": "twinny",
       "company": "트위니",
@@ -4952,7 +4761,8 @@
       "missing_streak": 1,
       "role_tags": [
         "기타"
-      ]
+      ],
+      "missing_streak_version": "v17"
     },
     {
       "id": "16ad29425dfeafff0e4b",
@@ -4973,10 +4783,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-03T07:06:28+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "62dec893cbe742bbb9fa",
@@ -4997,10 +4808,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-03T16:24:33+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "c55c95a259709b57a697",
@@ -5021,10 +4833,11 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-04T16:06:12+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "a5d11388b403082c9223",
@@ -5045,10 +4858,11 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-04T16:06:12+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "8dcb9d2544e6ae1931fb",
@@ -5094,11 +4908,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-04T16:06:12+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "2327c055dd1ba26e59c5",
@@ -5119,11 +4934,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-04T16:06:12+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "ddd6ab11aed5c3514e1f",
@@ -5144,11 +4960,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-04T16:06:12+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "b6f0089f99523c032966",
@@ -5169,10 +4986,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-04T16:06:12+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "d7a115a99256fc55d491",
@@ -5193,35 +5011,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-04T16:06:12+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
-      "status": "확인필요",
-      "new": false,
-      "missing_streak": 0
-    },
-    {
-      "id": "5798739ab392edf519ff",
-      "company_id": "hlrobotics",
-      "company": "에이치엘로보틱스",
-      "title": "[HL로보틱스] '구매/경영 관리 사무' 계약직 채용",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55480242",
-      "location": "미상",
-      "region": "미상",
-      "work_scope": "미상",
-      "role": "생산·품질",
-      "career": "미상",
-      "deadline": null,
-      "verification": "search_unverified",
-      "source": "사람인 기업별 공개 채용목록",
-      "other_sources": [],
-      "first_seen": "2026-11-04T16:06:12+09:00",
-      "last_seen": "2026-11-11T22:37:51+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "role_tags": [
-        "생산·품질",
-        "관리·기타"
-      ]
+      "missing_streak_version": "v17"
     },
     {
       "id": "ea286c203ae37fa810dc",
@@ -5315,10 +5109,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-06T16:30:10+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "fbc6835e8fb10904ee71",
@@ -5387,10 +5182,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-09T16:27:46+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "b2fb7955204b10ffa9ba",
@@ -5411,10 +5207,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-10T16:53:58+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "b7ebcfef4d6a2bdc2cad",
@@ -5459,10 +5256,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-10T16:53:58+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "086f123ce21acac3b697",
@@ -5483,10 +5281,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-10T23:24:18+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "18991a29de5ca30ce0e3",
@@ -5531,10 +5330,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-12T16:52:06+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "0c72b3013e048bb59d75",
@@ -5555,11 +5355,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-13T16:28:49+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "d7f3ea9e1a926adb2121",
@@ -5580,11 +5381,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-13T16:28:49+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "50d9e46585e21f10c84e",
@@ -5605,10 +5407,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-13T16:28:49+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "ace240ce6daf15378c31",
@@ -5629,10 +5432,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-13T22:58:27+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "76f518f12181d4dfac5c",
@@ -5752,11 +5556,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-16T16:28:37+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "12c1ca7fd95c2c224dd1",
@@ -5777,11 +5582,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-16T16:28:37+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "d8baa1115efaa19f1583",
@@ -5803,11 +5609,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-16T16:28:37+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "9391a8218a85719f03c1",
@@ -5829,11 +5636,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-16T16:28:37+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "d69d6331372c7e435f3f",
@@ -5854,11 +5662,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-16T16:28:37+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "1ac74a869d40e90c18b7",
@@ -5880,10 +5689,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-16T16:28:37+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "42e71066fb4a75d8b4ba",
@@ -5904,11 +5714,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-16T23:52:50+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "6c3180f30bfb6a3c0e60",
@@ -5929,10 +5740,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-17T17:41:15+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "e36b61803f3999d1ec23",
@@ -5953,34 +5765,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-18T00:32:10+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
-    },
-    {
-      "id": "a07487d5b75e3d851e1e",
-      "company_id": "robotis",
-      "company": "로보티즈",
-      "title": "다이나믹셀 모터 제어부 개발자 모집",
-      "url": "https://robotisrecruiter.ninehire.site/job_posting/lwNTIiMk",
-      "location": "미상",
-      "region": "미상",
-      "work_scope": "미상",
-      "role": "기타",
-      "role_tags": [
-        "기타"
-      ],
-      "career": "신입·경력",
-      "deadline": null,
-      "verification": "official",
-      "source": "공식 채용페이지",
-      "other_sources": [],
-      "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
-      "status": "진행",
-      "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "f1a83602759a64eef41c",
@@ -6001,10 +5790,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "bd1ec42c747dde090e32",
@@ -6025,10 +5815,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "39ff0e7a5f9061ddf288",
@@ -6049,10 +5840,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "69cdf0ea0dc700e59038",
@@ -6073,10 +5865,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "b2025c4660ea017f6df1",
@@ -6097,10 +5890,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "fa982fe9f7c150cd3e87",
@@ -6121,10 +5915,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "24fae691680a0e08c43f",
@@ -6145,10 +5940,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "90c22eaaa59e0566d23c",
@@ -6169,10 +5965,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "d87ac316ce2e2356cfe7",
@@ -6193,10 +5990,11 @@
       "last_seen": "2026-11-25T02:00:04+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 11,
+      "missing_streak": 1,
       "role_tags": [
         "HW·기구"
-      ]
+      ],
+      "missing_streak_version": "v17"
     },
     {
       "id": "96de3e544c749de68608",
@@ -6217,10 +6015,11 @@
       "last_seen": "2026-11-18T17:04:31+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 24,
+      "missing_streak": 1,
       "role_tags": [
         "관리·기타"
-      ]
+      ],
+      "missing_streak_version": "v17"
     },
     {
       "id": "153796d03bb51213e7ff",
@@ -6241,11 +6040,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "7bc18a6ec44cb9b7c8dd",
@@ -6266,11 +6066,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "4a14fd974ecd650adec0",
@@ -6364,10 +6165,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "ed2885282fcf9b130078",
@@ -6388,10 +6190,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "a31a45ff09d680cf7d8a",
@@ -6412,11 +6215,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-19T00:10:12+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "737faf42581605fc7269",
@@ -6437,11 +6241,12 @@
       "last_seen": "2026-11-22T23:06:24+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 15,
+      "missing_streak": 1,
       "role_tags": [
         "SW·AI",
         "생산·품질"
-      ]
+      ],
+      "missing_streak_version": "v17"
     },
     {
       "id": "58994488e858202a4dca",
@@ -6462,10 +6267,11 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-19T17:10:59+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "505d3ab1e363bcb89514",
@@ -6486,11 +6292,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-20T16:54:04+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "e185f469a8361c22c261",
@@ -6511,11 +6318,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-20T16:54:04+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "371e16b2a28eb5a35ebb",
@@ -6536,11 +6344,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-20T16:54:04+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "5f63e430db9a0aed4773",
@@ -6562,11 +6371,12 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-20T16:54:04+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T16:12:55+09:00"
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "00a8bb6bba2e2f5759ab",
@@ -6587,10 +6397,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-21T16:52:42+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "166d0237971589854149",
@@ -6611,10 +6422,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-21T16:52:42+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "399c02c09a05e21ee914",
@@ -6635,10 +6447,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-22T16:38:38+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "2b254a95e988e528c307",
@@ -6659,10 +6472,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-22T16:38:38+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "1c03b39a5589e87f18bd",
@@ -6684,10 +6498,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-23T17:26:57+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "6339ddaba7ad74cce66a",
@@ -6708,10 +6523,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-23T17:26:57+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "358029bf748fb7dc5c3b",
@@ -6732,10 +6548,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-24T02:28:54+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "6dc2c37eabe08cf10019",
@@ -6756,10 +6573,11 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-24T19:34:06+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "8640661118504e926f7a",
@@ -6804,10 +6622,11 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-24T19:34:06+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "13e278589bb3cf026d0b",
@@ -6828,10 +6647,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-24T19:34:06+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "0f31947ddda9579d28fa",
@@ -6852,10 +6672,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-24T19:34:06+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "1e21362a22d3263a943d",
@@ -6876,10 +6697,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-24T19:34:06+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "b9d7a7e1008466699530",
@@ -6900,10 +6722,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-24T19:34:06+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "d297bd257c944cc7b34d",
@@ -6924,10 +6747,11 @@
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-25T18:24:05+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "60e342fad9a311d85fd3",
@@ -6943,15 +6767,17 @@
         "영업·사업"
       ],
       "career": "경력",
-      "deadline": null,
+      "deadline": "2027-01-15",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-25T18:24:05+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "be961498af4b4013e17a",
@@ -6967,15 +6793,17 @@
         "관리·기타"
       ],
       "career": "신입·경력",
-      "deadline": null,
+      "deadline": "2027-01-15",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-25T18:24:05+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "671a3fcc6a011889c974",
@@ -6991,15 +6819,17 @@
         "기타"
       ],
       "career": "신입·경력",
-      "deadline": null,
+      "deadline": "2027-01-15",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-25T18:24:05+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "81bfbbfb0ccf4e416720",
@@ -7015,15 +6845,17 @@
         "기타"
       ],
       "career": "신입·경력",
-      "deadline": null,
+      "deadline": "2027-01-15",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-25T18:24:05+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "a93e8c813b5827b6dd89",
@@ -7039,15 +6871,17 @@
         "기타"
       ],
       "career": "신입·경력",
-      "deadline": null,
+      "deadline": "2027-01-24",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-25T18:24:05+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "2d262762f4c91aa093b7",
@@ -7063,15 +6897,17 @@
         "생산·품질"
       ],
       "career": "신입·경력",
-      "deadline": null,
+      "deadline": "2027-01-24",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-25T18:24:05+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17",
+      "status_checked_at": "2026-11-30T16:23:56+09:00"
     },
     {
       "id": "f225ab09f4a131f94b7e",
@@ -7092,10 +6928,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-25T18:24:05+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "089f15ee3474363acf43",
@@ -7116,10 +6953,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-26T18:01:54+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "1475290feb2ce69a380a",
@@ -7140,10 +6978,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-27T01:27:43+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "2319604c6f18fdbe83e7",
@@ -7189,10 +7028,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-29T00:05:48+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "7d2defc627a35ed2ca2c",
@@ -7213,10 +7053,11 @@
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-30T16:12:55+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "4a4f840f2e1aceaacfd7",
@@ -7237,10 +7078,11 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-30T16:12:55+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "4dd45453a1717e7b271a",
@@ -7261,10 +7103,11 @@
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-30T16:12:55+09:00",
-      "last_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "missing_streak_version": "v17"
     },
     {
       "id": "668fa568cd2efa5399a6",
@@ -7958,6 +7801,59 @@
       ]
     },
     {
+      "id": "ae0d199d09748a7b3b89",
+      "company_id": "bigwave",
+      "company": "빅웨이브로보틱스",
+      "title": "로봇 자동화 솔루션 기술영업(3년이상)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55228130",
+      "location": "미상",
+      "region": "미상",
+      "work_scope": "미상",
+      "role": "SI·자동화",
+      "career": "미상",
+      "deadline": null,
+      "verification": "search_unverified",
+      "source": "사람인 기업별 공개 채용목록",
+      "other_sources": [],
+      "first_seen": "2026-11-02T23:10:22+09:00",
+      "last_seen": "2026-11-06T22:46:57+09:00",
+      "status": "만료추정(재게시)",
+      "new": false,
+      "missing_streak": 0,
+      "role_tags": [
+        "SI·자동화",
+        "영업·사업"
+      ],
+      "repost_archived": true,
+      "repost_archived_reason": "같은 기업·제목의 최신 관측 공고를 우선 표시"
+    },
+    {
+      "id": "3553515e3b8a22d30e99",
+      "company_id": "bigwave",
+      "company": "빅웨이브로보틱스",
+      "title": "로봇 티칭 엔지니어 (3년 이상)",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55271229",
+      "location": "미상",
+      "region": "미상",
+      "work_scope": "미상",
+      "role": "기타",
+      "career": "미상",
+      "deadline": null,
+      "verification": "search_unverified",
+      "source": "사람인 기업별 공개 채용목록",
+      "other_sources": [],
+      "first_seen": "2026-11-02T23:10:22+09:00",
+      "last_seen": "2026-11-12T23:41:16+09:00",
+      "status": "만료추정(재게시)",
+      "new": false,
+      "missing_streak": 0,
+      "role_tags": [
+        "기타"
+      ],
+      "repost_archived": true,
+      "repost_archived_reason": "같은 기업·제목의 최신 관측 공고를 우선 표시"
+    },
+    {
       "id": "b08fc31be1a9a22e9074",
       "company_id": "hlrobotics",
       "company": "에이치엘로보틱스",
@@ -8085,6 +7981,189 @@
       ]
     },
     {
+      "id": "64494c09b92076d0f138",
+      "company_id": "yujin",
+      "company": "유진로봇",
+      "title": "자율주행솔루션사업부 PM",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50197101?Oem_Code=C1&sc=225",
+      "location": "인천",
+      "region": "인천",
+      "work_scope": "국내",
+      "role": "기타",
+      "career": "경력",
+      "deadline": null,
+      "verification": "search_unverified",
+      "source": "잡코리아 기업별 공개 채용목록",
+      "other_sources": [],
+      "first_seen": "2026-11-03T06:29:53+09:00",
+      "last_seen": "2026-11-18T17:04:31+09:00",
+      "status": "만료추정(재게시)",
+      "new": false,
+      "missing_streak": 0,
+      "role_tags": [
+        "기타"
+      ],
+      "repost_archived": true,
+      "repost_archived_reason": "같은 기업·제목의 최신 관측 공고를 우선 표시"
+    },
+    {
+      "id": "5361000cf874dcae9c7d",
+      "company_id": "yujin",
+      "company": "유진로봇",
+      "title": "자율주행솔루션사업부 SW(Middleware)",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50197072?Oem_Code=C1&sc=225",
+      "location": "인천",
+      "region": "인천",
+      "work_scope": "국내",
+      "role": "SW·AI",
+      "career": "신입·경력",
+      "deadline": null,
+      "verification": "search_unverified",
+      "source": "잡코리아 기업별 공개 채용목록",
+      "other_sources": [],
+      "first_seen": "2026-11-03T06:29:53+09:00",
+      "last_seen": "2026-11-18T17:04:31+09:00",
+      "status": "만료추정(재게시)",
+      "new": false,
+      "missing_streak": 0,
+      "role_tags": [
+        "SW·AI"
+      ],
+      "repost_archived": true,
+      "repost_archived_reason": "같은 기업·제목의 최신 관측 공고를 우선 표시"
+    },
+    {
+      "id": "61bc50e01b641555359e",
+      "company_id": "yujin",
+      "company": "유진로봇",
+      "title": "AMR 자율주행로봇 전장 설계 엔지니어",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50197052?Oem_Code=C1&PageGbn=ST&sc=225",
+      "location": "인천",
+      "region": "인천",
+      "work_scope": "국내",
+      "role": "HW·기구",
+      "career": "신입·경력",
+      "deadline": null,
+      "verification": "search_unverified",
+      "source": "잡코리아 기업별 공개 채용목록",
+      "other_sources": [],
+      "first_seen": "2026-11-03T06:29:53+09:00",
+      "last_seen": "2026-11-18T17:04:31+09:00",
+      "status": "만료추정(재게시)",
+      "new": false,
+      "missing_streak": 0,
+      "role_tags": [
+        "HW·기구"
+      ],
+      "repost_archived": true,
+      "repost_archived_reason": "같은 기업·제목의 최신 관측 공고를 우선 표시"
+    },
+    {
+      "id": "3f8f7a4d1391273ce864",
+      "company_id": "yujin",
+      "company": "유진로봇",
+      "title": "자율주행솔루션사업부 FAE",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50196532?Oem_Code=C1&PageGbn=ST&sc=225",
+      "location": "인천",
+      "region": "인천",
+      "work_scope": "국내",
+      "role": "유지보수·CS",
+      "career": "신입·경력",
+      "deadline": null,
+      "verification": "search_unverified",
+      "source": "잡코리아 기업별 공개 채용목록",
+      "other_sources": [],
+      "first_seen": "2026-11-03T06:29:53+09:00",
+      "last_seen": "2026-11-18T00:32:10+09:00",
+      "status": "만료추정(재게시)",
+      "new": false,
+      "missing_streak": 0,
+      "role_tags": [
+        "유지보수·CS"
+      ],
+      "repost_archived": true,
+      "repost_archived_reason": "같은 기업·제목의 최신 관측 공고를 우선 표시"
+    },
+    {
+      "id": "8fad648f5fe67123dbae",
+      "company_id": "yujin",
+      "company": "유진로봇",
+      "title": "Beckhoff (백호프) PLC 엔지니어",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50110387?Oem_Code=C1&sc=225",
+      "location": "인천",
+      "region": "인천",
+      "work_scope": "국내",
+      "role": "SI·자동화",
+      "career": "경력",
+      "deadline": null,
+      "verification": "search_unverified",
+      "source": "잡코리아 기업별 공개 채용목록",
+      "other_sources": [],
+      "first_seen": "2026-11-03T06:29:53+09:00",
+      "last_seen": "2026-11-03T22:40:56+09:00",
+      "status": "만료추정(재게시)",
+      "new": false,
+      "missing_streak": 0,
+      "role_tags": [
+        "SI·자동화"
+      ],
+      "repost_archived": true,
+      "repost_archived_reason": "같은 기업·제목의 최신 관측 공고를 우선 표시"
+    },
+    {
+      "id": "3ab2636c8edd9d5d23e5",
+      "company_id": "yujin",
+      "company": "유진로봇",
+      "title": "SIEMENS (지멘스) PLC 엔지니어",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50110368?Oem_Code=C1&sc=225",
+      "location": "인천",
+      "region": "인천",
+      "work_scope": "국내",
+      "role": "SI·자동화",
+      "career": "경력",
+      "deadline": null,
+      "verification": "search_unverified",
+      "source": "잡코리아 기업별 공개 채용목록",
+      "other_sources": [],
+      "first_seen": "2026-11-03T06:29:53+09:00",
+      "last_seen": "2026-11-03T22:40:56+09:00",
+      "status": "만료추정(재게시)",
+      "new": false,
+      "missing_streak": 0,
+      "role_tags": [
+        "SI·자동화"
+      ],
+      "repost_archived": true,
+      "repost_archived_reason": "같은 기업·제목의 최신 관측 공고를 우선 표시"
+    },
+    {
+      "id": "54882c4ac39995b83c33",
+      "company_id": "yujin",
+      "company": "유진로봇",
+      "title": "스마트자동화시스템사업부 기구설계 (대구지사)",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50110290?Oem_Code=C1&sc=225",
+      "location": "대구",
+      "region": "대구",
+      "work_scope": "국내",
+      "role": "SI·자동화",
+      "career": "경력",
+      "deadline": null,
+      "verification": "search_unverified",
+      "source": "잡코리아 기업별 공개 채용목록",
+      "other_sources": [],
+      "first_seen": "2026-11-03T06:29:53+09:00",
+      "last_seen": "2026-11-03T22:40:56+09:00",
+      "status": "만료추정(재게시)",
+      "new": false,
+      "missing_streak": 0,
+      "role_tags": [
+        "SI·자동화",
+        "HW·기구"
+      ],
+      "repost_archived": true,
+      "repost_archived_reason": "같은 기업·제목의 최신 관측 공고를 우선 표시"
+    },
+    {
       "id": "5e8ad2a079e7df2baa73",
       "company_id": "yujin",
       "company": "유진로봇",
@@ -8160,6 +8239,110 @@
       "role_tags": [
         "기타"
       ]
+    },
+    {
+      "id": "4dd4c78d59386a0ae425",
+      "company_id": "higen",
+      "company": "하이젠알앤엠",
+      "title": "인버터 펌웨어 제어기",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55367654",
+      "location": "미상",
+      "region": "미상",
+      "work_scope": "미상",
+      "role": "HW·기구",
+      "career": "경력",
+      "deadline": null,
+      "verification": "search_unverified",
+      "source": "사람인 기업별 공개 채용목록",
+      "other_sources": [],
+      "first_seen": "2026-11-03T06:32:55+09:00",
+      "last_seen": "2026-11-21T23:16:17+09:00",
+      "status": "만료추정(재게시)",
+      "new": false,
+      "missing_streak": 0,
+      "role_tags": [
+        "HW·기구"
+      ],
+      "repost_archived": true,
+      "repost_archived_reason": "같은 기업·제목의 최신 관측 공고를 우선 표시"
+    },
+    {
+      "id": "907af3b7924e093ba102",
+      "company_id": "higen",
+      "company": "하이젠알앤엠",
+      "title": "하이젠알앤엠(주)기구설계 R&D 연구원",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55367664",
+      "location": "미상",
+      "region": "미상",
+      "work_scope": "미상",
+      "role": "HW·기구",
+      "career": "미상",
+      "deadline": null,
+      "verification": "search_unverified",
+      "source": "사람인 기업별 공개 채용목록",
+      "other_sources": [],
+      "first_seen": "2026-11-03T06:32:55+09:00",
+      "last_seen": "2026-11-21T23:16:17+09:00",
+      "status": "만료추정(재게시)",
+      "new": false,
+      "missing_streak": 0,
+      "role_tags": [
+        "HW·기구"
+      ],
+      "repost_archived": true,
+      "repost_archived_reason": "같은 기업·제목의 최신 관측 공고를 우선 표시"
+    },
+    {
+      "id": "fe98d4ee145539bcce7e",
+      "company_id": "samhyeon",
+      "company": "삼현",
+      "title": "(생산관리팀) 출하관리 담당 모집",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55429956",
+      "location": "미상",
+      "region": "미상",
+      "work_scope": "미상",
+      "role": "생산·품질",
+      "career": "미상",
+      "deadline": null,
+      "verification": "search_unverified",
+      "source": "사람인 기업별 공개 채용목록",
+      "other_sources": [],
+      "first_seen": "2026-11-03T06:32:55+09:00",
+      "last_seen": "2026-11-05T23:02:33+09:00",
+      "status": "만료추정(재게시)",
+      "new": false,
+      "missing_streak": 0,
+      "role_tags": [
+        "생산·품질"
+      ],
+      "repost_archived": true,
+      "repost_archived_reason": "같은 기업·제목의 최신 관측 공고를 우선 표시"
+    },
+    {
+      "id": "b32ede74757552daad8f",
+      "company_id": "samhyeon",
+      "company": "삼현",
+      "title": "(주야2교대) 생산직 채용 모집",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55424338",
+      "location": "미상",
+      "region": "미상",
+      "work_scope": "미상",
+      "role": "생산·품질",
+      "career": "미상",
+      "deadline": null,
+      "verification": "search_unverified",
+      "source": "사람인 기업별 공개 채용목록",
+      "other_sources": [],
+      "first_seen": "2026-11-03T06:32:55+09:00",
+      "last_seen": "2026-11-05T23:02:33+09:00",
+      "status": "만료추정(재게시)",
+      "new": false,
+      "missing_streak": 0,
+      "role_tags": [
+        "생산·품질"
+      ],
+      "repost_archived": true,
+      "repost_archived_reason": "같은 기업·제목의 최신 관측 공고를 우선 표시"
     },
     {
       "id": "7fbdf4af553515a103c9",
@@ -8447,6 +8630,33 @@
       ]
     },
     {
+      "id": "5798739ab392edf519ff",
+      "company_id": "hlrobotics",
+      "company": "에이치엘로보틱스",
+      "title": "[HL로보틱스] '구매/경영 관리 사무' 계약직 채용",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55480242",
+      "location": "미상",
+      "region": "미상",
+      "work_scope": "미상",
+      "role": "생산·품질",
+      "career": "미상",
+      "deadline": null,
+      "verification": "search_unverified",
+      "source": "사람인 기업별 공개 채용목록",
+      "other_sources": [],
+      "first_seen": "2026-11-04T16:06:12+09:00",
+      "last_seen": "2026-11-11T22:37:51+09:00",
+      "status": "만료추정(재게시)",
+      "new": false,
+      "missing_streak": 0,
+      "role_tags": [
+        "생산·품질",
+        "관리·기타"
+      ],
+      "repost_archived": true,
+      "repost_archived_reason": "같은 기업·제목의 최신 관측 공고를 우선 표시"
+    },
+    {
       "id": "3adf3e78a8a9c512c308",
       "company_id": "robotis",
       "company": "로보티즈",
@@ -8682,6 +8892,33 @@
       ]
     },
     {
+      "id": "a07487d5b75e3d851e1e",
+      "company_id": "robotis",
+      "company": "로보티즈",
+      "title": "다이나믹셀 모터 제어부 개발자 모집",
+      "url": "https://robotisrecruiter.ninehire.site/job_posting/lwNTIiMk",
+      "location": "미상",
+      "region": "미상",
+      "work_scope": "미상",
+      "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
+      "career": "신입·경력",
+      "deadline": null,
+      "verification": "official",
+      "source": "공식 채용페이지",
+      "other_sources": [],
+      "first_seen": "2026-11-18T17:04:31+09:00",
+      "last_seen": "2026-11-30T16:23:56+09:00",
+      "status": "만료추정(재게시)",
+      "new": false,
+      "missing_streak": 0,
+      "missing_streak_version": "v17",
+      "repost_archived": true,
+      "repost_archived_reason": "같은 기업·제목의 최신 관측 공고를 우선 표시"
+    },
+    {
       "id": "99312af42652384117b7",
       "company_id": "hlrobotics",
       "company": "에이치엘로보틱스",
@@ -8758,6 +8995,13 @@
     }
   ],
   "history": [
+    {
+      "time": "2026-11-30T16:23:56+09:00",
+      "jobs_official": 63,
+      "success": 6,
+      "limited": 41,
+      "failed": 3
+    },
     {
       "time": "2026-11-30T16:12:55+09:00",
       "jobs_official": 64,
@@ -8956,13 +9200,6 @@
     },
     {
       "time": "2026-11-16T16:28:37+09:00",
-      "jobs_official": 54,
-      "success": 4,
-      "limited": 43,
-      "failed": 3
-    },
-    {
-      "time": "2026-11-15T22:28:48+09:00",
       "jobs_official": 54,
       "success": 4,
       "limited": 43,
