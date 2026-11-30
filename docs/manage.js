@@ -1,14 +1,14 @@
 /**************************************************************
  * @name 로봇기업·채용포털 관리자
  * @file docs/manage.js
- * @version v01
+ * @version v02
  * @description 관리 대상 JSON 편집 및 인증된 GitHub API 단일 커밋 저장
  * @author OpenAI ChatGPT
  * @date 2026-11-03
  * @Revisions
  * - 현재 버전:
  *   1) 52개 기업·7개 포털 조회/추가/수정/패스/관리 제외/복원
- *   2) 토큰 일회성 사용, 파일 충돌 검사 및 원자적 Git 커밋
+ *   2) 토큰 페이지 내 재사용(성공·실패 후에도 유지, 영구 저장 없음), 파일 충돌 검사 및 원자적 Git 커밋
  * - 이전 버전:
  *   1) 최초 작성
  **************************************************************/
@@ -237,7 +237,7 @@
     if(!state.ready)return;
     if(!changedCount()){setMessage("저장할 변경사항이 없습니다.","ok");return;}
     const token=$("github-token").value.trim();
-    if(!token){setMessage("GitHub Fine-grained PAT을 입력하세요. 해당 저장소 Contents: Read and write 권한이 필요합니다.","err");return;}
+    if(!token){setMessage("GitHub Fine-grained PAT을 입력하세요. 한 번 입력하면 이 페이지를 닫거나 새로고침하기 전까지 재사용할 수 있습니다.","err");return;}
     const button=$("commit-button");
     button.disabled=true;
     setMessage("기존 설정이 다른 곳에서 수정되지 않았는지 확인하는 중입니다.");
@@ -271,7 +271,8 @@
     }catch(e){
       setMessage("저장 실패: "+e.message+" · 수정 목록은 화면에 남아 있으니 원인을 확인한 뒤 다시 저장하세요.","err");
     }finally{
-      $("github-token").value=""; // Never persist credentials in the browser or repository.
+      // Keep the PAT only in this page's password input for subsequent saves.
+      // Reload/close clears it; never write it to storage, URL, logs or repository.
       button.disabled=false;
     }
   }
