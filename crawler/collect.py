@@ -750,9 +750,11 @@ def load_previous() -> dict:
 def repost_title(title: str, company: str = "") -> str:
     """Normalize job title conservatively; do not remove meaningful role terms."""
     value = tidy(title).lower()
-    value = re.sub(r"^\\[[^]]{1,60}\\]\\s*", "", value)
-    value = re.sub(r"^(?:채용|모집)\\s*[:：-]\\s*", "", value)
-    value = re.sub(r"\\s*(?:채용|모집)(?:\\s*(?:공고|중|의\\s*건))?$", "", value)
+    prefix = re.match(r"^\[([^]]{1,60})\]\s*", value)
+    if prefix and re.sub(r"[^가-힣a-z0-9]+", "", prefix.group(1)) == re.sub(r"[^가-힣a-z0-9]+", "", company.lower()):
+        value = value[prefix.end():]
+    value = re.sub(r"^(?:채용|모집)\s*[:：-]\s*", "", value)
+    value = re.sub(r"\s*(?:채용|모집)(?:\s*(?:공고|중|의\s*건))?$", "", value)
     return re.sub(r"[^가-힣a-z0-9]+", "", value)
 
 
@@ -838,6 +840,7 @@ def reconcile(old_data: dict, discovered: list[dict], statuses: dict[str, dict],
         job["first_seen"] = (prev or {}).get("first_seen") or at
         job["last_seen"] = at
         job["missing_streak"] = 0
+        job["missing_streak_version"] = "v17"
         if job["verification"] not in VERIFIED_SOURCES:
             # A search index sighting never proves an official listing is still open.
             job["status"] = "확인필요"
@@ -871,7 +874,9 @@ def reconcile(old_data: dict, discovered: list[dict], statuses: dict[str, dict],
                 pass
         # No retroactive increments: count only this run's complete source scan.
         if can_count_missing(job, src):
-            job["missing_streak"] = int(job.get("missing_streak") or 0) + 1
+            prior = int(job.get("missing_streak") or 0) if job.get("missing_streak_version") == "v17" else 0
+            job["missing_streak"] = prior + 1
+            job["missing_streak_version"] = "v17"
             if job["missing_streak"] >= 10:
                 job["status"] = "만료추정"  # Archived, never removed or claimed closed.
         # RSS/search-index misses cannot increase a streak.
@@ -915,7 +920,6 @@ def run(*, with_search: bool = True, session: requests.Session | None = None) ->
                 # A small count is not by itself evidence of complete pagination.
                 # Require explicit full-list evidence supplied by the board parser.
                 if board == "사람인":
-                    from crawler.portal_company import saramin_full_list_confirmed
                     # The parser reports a verifiable complete list independently
                     # of search-index candidate counts.
                     if 0 < len(posts) < 5 and info.endswith(" · 목록전체확인"):
