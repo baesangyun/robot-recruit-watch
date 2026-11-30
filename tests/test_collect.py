@@ -764,10 +764,9 @@ def test_v16_unverified_index_never_promotes_to_official():
     assert result[0]["verification"]=="search_unverified"
 
 
-def test_v16_app_has_recent_default_and_multi_role_filter():
+def test_v17_app_keeps_pending_on_default_and_multi_role_filter():
     app=(ROSTER_FILE.parent/"docs/app.js").read_text(encoding="utf-8")
-    assert "const recentlyObserved = (j) =>" in app
-    assert "status==='확인필요'&&!recentlyObserved(j)" in app
+    assert "recentlyObserved(j)" not in app
     assert "Array.isArray(j.role_tags)" in app
 
 
@@ -802,11 +801,12 @@ def test_v17_saramin_specific_source_only():
     rss=base_job(co,"품질 엔지니어","https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=112",reliability="search_unverified")
     rss["source"]="사람인 검색후보"
     old={"last_run":"2026-11-29T10:00:00+09:00","jobs":[sar,rss]}
-    result=reconcile(old,[],{"testco":{"complete":True,"saramin_company_complete":True}},"2026-11-30T10:00:00+09:00")
+    import copy
+    result=reconcile(copy.deepcopy(old),[],{"testco":{"complete":True,"saramin_company_complete":True}},"2026-11-30T10:00:00+09:00")
     bytitle={j["title"]:j for j in result}
     assert bytitle["필드 엔지니어"]["missing_streak"]==1
     assert bytitle["품질 엔지니어"]["missing_streak"]==0
-    again=reconcile(old,[],{"testco":{"complete":True,"saramin_company_complete":False}},"2026-11-30T10:00:00+09:00")
+    again=reconcile(copy.deepcopy(old),[],{"testco":{"complete":True,"saramin_company_complete":False}},"2026-11-30T10:00:00+09:00")
     assert all(j["missing_streak"]==0 for j in again)
 
 
