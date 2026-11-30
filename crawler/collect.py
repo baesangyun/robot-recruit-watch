@@ -888,7 +888,7 @@ def reconcile(old_data: dict, discovered: list[dict], statuses: dict[str, dict],
         j["role"] = j["role_tags"][0]
     result = list(old.values())
     archive_reposts(result)
-    return sorted(result, key=lambda j:(j["status"]!="진행",not j.get("new", False),j.get("first_seen", "")), reverse=False)
+    return sorted(result, key=lambda j:(j["status"]!="진행",not j.get("new", False),j.get("first_seen") or ""), reverse=False)
 
 
 def run(*, with_search: bool = True, session: requests.Session | None = None) -> dict:
