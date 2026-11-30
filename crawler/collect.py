@@ -910,7 +910,7 @@ def run(*, with_search: bool = True, session: requests.Session | None = None) ->
     def fetch_boards(company):
         local=requests.Session()
         local.headers.update(session.headers)
-        found=[]; notes={}; full_saramin=False
+        found=[]; notes={}; saramin_pages=[]
         for board in BOARD_SITES:
             from crawler.portal_company import portal_company_page_candidates
             observations=[]
@@ -920,10 +920,8 @@ def run(*, with_search: bool = True, session: requests.Session | None = None) ->
                 # A small count is not by itself evidence of complete pagination.
                 # Require explicit full-list evidence supplied by the board parser.
                 if board == "사람인":
-                    # The parser reports a verifiable complete list independently
-                    # of search-index candidate counts.
-                    if 0 < len(posts) < 5 and info.endswith(" · 목록전체확인"):
-                        full_saramin=True
+                    # All configured pages must have complete-list evidence.
+                    saramin_pages.append(0 < len(posts) < 5 and info.endswith(" · 목록전체확인"))
                 for item in posts:
                     job=base_job(company,item['title'],item['url'],
                                  location=item['location'],detail=item['context'],
@@ -944,7 +942,7 @@ def run(*, with_search: bool = True, session: requests.Session | None = None) ->
         else:
             notes['사람인 API']='API 키 미설정(검색후보만 표시)'
         local.close()
-        return company['id'],found,notes,full_saramin
+        return company['id'],found,notes,bool(saramin_pages) and all(saramin_pages)
 
     for company in roster:
         if company.get("monitor_status")=="pass":
