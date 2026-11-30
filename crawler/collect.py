@@ -1,7 +1,7 @@
 # /**************************************************************
 #  * @name 국내 로봇기업 채용 자동수집기
 #  * @file crawler/collect.py
-#  * @version v16
+#  * @version v17
 #  * @description 공식 채용페이지/공개 공고 피드 수집, 신규·진행·마감 판정, 기업별 검사 기록
 #  * @author OpenAI ChatGPT
 #  * @date 2026-11-03
@@ -747,6 +747,56 @@ def load_previous() -> dict:
         return {}
 
 
+def repost_title(title: str, company: str = "") -> str:
+    """Normalize job title conservatively; do not remove meaningful role terms."""
+    value = tidy(title).lower()
+    prefix = re.match(r"^\[([^]]{1,60})\]\s*", value)
+    if prefix and re.sub(r"[^가-힣a-z0-9]+", "", prefix.group(1)) == re.sub(r"[^가-힣a-z0-9]+", "", company.lower()):
+        value = value[prefix.end():]
+    value = re.sub(r"^(?:채용|모집)\s*[:：-]\s*", "", value)
+    value = re.sub(r"\s*(?:채용|모집)(?:\s*(?:공고|중|의\s*건))?$", "", value)
+    return re.sub(r"[^가-힣a-z0-9]+", "", value)
+
+
+def different_known_regions(left: dict, right: dict) -> bool:
+    a, b = (left.get("region") or "미상"), (right.get("region") or "미상")
+    return a != "미상" and b != "미상" and a != b
+
+
+def archive_reposts(jobs: list[dict]) -> None:
+    """Keep newest observed posting; preserve older copies as recoverable history."""
+    grouped: dict[tuple[str, str], list[dict]] = {}
+    for j in jobs:
+        if j.get("status") in ("마감", "관리제외", "만료추정"):
+            continue
+        key = (j.get("company_id", ""), repost_title(j.get("title", ""), j.get("company", "")))
+        if not key[0] or not key[1]:
+            continue
+        grouped.setdefault(key, []).append(j)
+    for candidates in grouped.values():
+        candidates.sort(key=lambda x: (x.get("last_seen") or "", x.get("first_seen") or "", x.get("id") or ""), reverse=True)
+        keepers: list[dict] = []
+        for j in candidates:
+            if any(not different_known_regions(j, k) for k in keepers):
+                j["status"] = "만료추정(재게시)"
+                j["new"] = False
+                j["repost_archived"] = True
+                j["repost_archived_reason"] = "같은 기업·제목의 최신 관측 공고를 우선 표시"
+            else:
+                keepers.append(j)
+                j.pop("repost_archived", None)
+                j.pop("repost_archived_reason", None)
+
+
+def can_count_missing(job: dict, source: dict) -> bool:
+    """Only a complete, successfully parsed listing of this exact source counts."""
+    if job.get("verification") == "official":
+        return source.get("complete") is True
+    if job.get("source") == "사람인 기업별 공개 채용목록":
+        return source.get("saramin_company_complete") is True
+    return False
+
+
 def reconcile(old_data: dict, discovered: list[dict], statuses: dict[str, dict], at: str) -> list[dict]:
     old = {j["id"]: j for j in old_data.get("jobs", []) if isinstance(j, dict) and "id" in j}
     # Consolidate old records only when they point to the same canonical posting URL.
@@ -790,6 +840,7 @@ def reconcile(old_data: dict, discovered: list[dict], statuses: dict[str, dict],
         job["first_seen"] = (prev or {}).get("first_seen") or at
         job["last_seen"] = at
         job["missing_streak"] = 0
+        job["missing_streak_version"] = "v17"
         if job["verification"] not in VERIFIED_SOURCES:
             # A search index sighting never proves an official listing is still open.
             job["status"] = "확인필요"
@@ -809,7 +860,10 @@ def reconcile(old_data: dict, discovered: list[dict], statuses: dict[str, dict],
     for job_id, job in old.items():
         if job_id in fresh_ids: continue
         src = statuses.get(job.get("company_id", ""), {})
-        if job.get("status") == "마감": continue
+        if job.get("status") in ("마감", "관리제외"): continue
+        if job.get("status") == "만료추정(재게시)":
+            job["new"] = False
+            continue
         if job.get("deadline"):
             try:
                 if datetime.fromisoformat(job["deadline"]).date() < today:
@@ -818,20 +872,23 @@ def reconcile(old_data: dict, discovered: list[dict], statuses: dict[str, dict],
                     continue
             except ValueError:
                 pass
-        # Absence from a verified complete list for two runs is a cautious signal, not proof.
-        if src.get("complete") is True and job.get("verification") == "official":
-            job["missing_streak"] = int(job.get("missing_streak") or 0) + 1
-            if job["missing_streak"] >= 2:
-                job["status"] = "확인필요"  # Never falsely claim closed from disappearance alone.
-        # Unverified search candidates are not proof of ongoing recruitment.
-        # Age affects default visibility only, never permanent deletion or closure.
+        # No retroactive increments: count only this run's complete source scan.
+        if can_count_missing(job, src):
+            prior = int(job.get("missing_streak") or 0) if job.get("missing_streak_version") == "v17" else 0
+            job["missing_streak"] = prior + 1
+            job["missing_streak_version"] = "v17"
+            if job["missing_streak"] >= 10:
+                job["status"] = "만료추정"  # Archived, never removed or claimed closed.
+        # RSS/search-index misses cannot increase a streak.
         job["new"] = False
     for j in old.values():
         # Backfill worksite classification for v01 history without dropping old jobs.
         j["work_scope"] = classify_work_scope(j.get("location", ""), j.get("region", "미상"))
         j["role_tags"] = classify_roles(j.get("title", ""))
         j["role"] = j["role_tags"][0]
-    return sorted(old.values(), key=lambda j:(j["status"]!="진행",not j.get("new", False),j.get("first_seen", "")), reverse=False)
+    result = list(old.values())
+    archive_reposts(result)
+    return sorted(result, key=lambda j:(j["status"]!="진행",not j.get("new", False),j.get("first_seen") or ""), reverse=False)
 
 
 def run(*, with_search: bool = True, session: requests.Session | None = None) -> dict:
@@ -853,13 +910,18 @@ def run(*, with_search: bool = True, session: requests.Session | None = None) ->
     def fetch_boards(company):
         local=requests.Session()
         local.headers.update(session.headers)
-        found=[]; notes={}
+        found=[]; notes={}; saramin_pages=[]
         for board in BOARD_SITES:
             from crawler.portal_company import portal_company_page_candidates
             observations=[]
             for page in (company_board_pages.get(company['id']) or {}).get(board,[])[:2]:
                 posts,info=portal_company_page_candidates(local,company,board,page)
                 observations.append(info)
+                # A small count is not by itself evidence of complete pagination.
+                # Require explicit full-list evidence supplied by the board parser.
+                if board == "사람인":
+                    # All configured pages must have complete-list evidence.
+                    saramin_pages.append(0 < len(posts) < 5 and info.endswith(" · 목록전체확인"))
                 for item in posts:
                     job=base_job(company,item['title'],item['url'],
                                  location=item['location'],detail=item['context'],
@@ -880,7 +942,7 @@ def run(*, with_search: bool = True, session: requests.Session | None = None) ->
         else:
             notes['사람인 API']='API 키 미설정(검색후보만 표시)'
         local.close()
-        return company['id'],found,notes
+        return company['id'],found,notes,bool(saramin_pages) and all(saramin_pages)
 
     for company in roster:
         if company.get("monitor_status")=="pass":
@@ -916,12 +978,13 @@ def run(*, with_search: bool = True, session: requests.Session | None = None) ->
             for fut in as_completed(futures):
                 company_id=futures[fut]
                 try:
-                    _,found,notes=fut.result()
+                    _,found,notes,full_saramin=fut.result()
                 except Exception as exc:
-                    found,notes=[],{'오류':type(exc).__name__}
+                    found,notes,full_saramin=[],{'오류':type(exc).__name__},False
                 discovered.extend(found)
                 statuses[company_id]['candidate_count']=sum(j['verification']=='search_unverified' for j in found)
                 statuses[company_id]['portal_results']=notes
+                statuses[company_id]['saramin_company_complete']=full_saramin
                 statuses[company_id]['search_status']='전문 채용사이트 7곳: 기업명+유지보수 직무 검색' if notes else '검색 미실행'
     jobs = reconcile(prev, deduplicate_sources(discovered), statuses, now)
     for job in jobs:
@@ -932,8 +995,8 @@ def run(*, with_search: bool = True, session: requests.Session | None = None) ->
     detail_check = update_jobkorea_statuses(session, jobs, now=datetime.fromisoformat(now))
     LOG.info("JobKorea status checks: %s", detail_check)
     # Keep archived closed posts for the '마감' tab; the default page hides them.
-    jobs.sort(key=lambda j: (j.get("status") == "마감", not j.get("new", False), j.get("first_seen") or ""))
-    result = {"version": "v16", "last_run": now, "timezone": "Asia/Seoul", "companies": list(statuses.values()), "jobs": jobs,
+    jobs.sort(key=lambda j: (j.get("status") in ("마감","만료추정","만료추정(재게시)"), not j.get("new", False), j.get("first_seen") or ""))
+    result = {"version": "v17", "last_run": now, "timezone": "Asia/Seoul", "companies": list(statuses.values()), "jobs": jobs,
               "history": ([{"time":now, "jobs_official":sum(1 for j in jobs if j.get("verification")=="official" and j.get("status")=="진행"),
                            "success":sum(s["status"]=="성공" for s in statuses.values()),
                            "limited":sum(s["status"] in ("제한","미설정") for s in statuses.values()),

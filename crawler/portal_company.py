@@ -1,7 +1,7 @@
 # /**************************************************************
 #  * @name 채용전문사이트 기업별 공고 수집
 #  * @file crawler/portal_company.py
-#  * @version v05
+#  * @version v06
 #  * @description 공개 기업별 목록에서 개별 공고 링크만 수집
 #  * @author OpenAI ChatGPT
 #  * @date 2026-10-16
@@ -91,6 +91,34 @@ def parse_public_company_listing(html,platform,page_url):
         if len(out)>=45:break
     return out
 
+def saramin_full_list_confirmed(html: str, posts: list[dict]) -> bool:
+    """Require explicit total=parsed count and no pagination before counting absences.
+
+    Zero or >=5 found records, failed pages, and ambiguous totals never qualify.
+    """
+    if not 1 <= len(posts) <= 4:
+        return False
+    soup = BeautifulSoup(html or "", "html.parser")
+    target = next((h for h in soup.find_all(['h1','h2','h3','h4','h5','h6'])
+                   if re.search(r'진행\s*중(?:인)?\s*(?:채용정보|공고|채용)', h.get_text(" ", strip=True))), None)
+    if target is None:
+        return False
+    context = tidy(target.parent.get_text(" ", strip=True))[:180] if target.parent else ""
+    match = re.search(r'(?:진행\s*중(?:인)?\s*(?:채용정보|공고|채용))\s*[(]?(\d{1,3})\s*(?:건|개|[)])', context)
+    if not match or int(match.group(1)) != len(posts):
+        return False
+    # Evidence of another page means we did not inspect the full board.
+    for link in soup.select("a[href]"):
+        href = link.get("href", "")
+        label = tidy(link.get_text(" ", strip=True))
+        if re.search(r"(?:[?&]page=|[?&]page_no=|[?&]pageIndex=)", href, re.I) or (
+            re.search(r"^(?:다음|next|[2-9]|[1-9]\d+)$", label, re.I)
+            and re.search(r"page|pagination|paging", " ".join(link.get("class", [])) + " " + str(link.parent.get("class", []) if link.parent else ""), re.I)
+        ):
+            return False
+    return True
+
+
 EMPLOYER_ALIASES = {
     "brils": {"BRILS", "브릴스"},
     "hlrobotics": {"HL로보틱스", "HL Robotics", "에이치엘로보틱스"},
@@ -122,6 +150,9 @@ def portal_company_page_candidates(session,company,platform,page_url):
             if first and not company_prefix_matches(company,first.group(1)):
                 continue
             checked.append(post)
-        return checked,('기업별 목록 후보 '+str(len(checked))+'건') if checked else '공고 링크 판독 0건'
+        note=('기업별 목록 후보 '+str(len(checked))+'건') if checked else '공고 링크 판독 0건'
+        if platform == '사람인' and saramin_full_list_confirmed(response.text, checked):
+            note += ' · 목록전체확인'
+        return checked,note
     except (requests.RequestException,ValueError) as e:
         return [],'기업별 목록 접근 실패: '+type(e).__name__

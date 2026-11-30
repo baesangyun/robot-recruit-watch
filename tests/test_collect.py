@@ -79,7 +79,7 @@ def test_missing_from_full_page_is_not_auto_closed():
     assert out[0]['status']=='진행'
     prev2={'last_run':'2026-10-16T07:10:00+09:00','jobs':out}
     out2=reconcile(prev2,[],{'robotis':{'complete':True}},'2026-10-17T07:10:00+09:00')
-    assert out2[0]['status']=='확인필요'
+    assert out2[0]['status']=='진행' and out2[0]['missing_streak']==2
 
 
 def test_search_candidate_not_official():
@@ -481,7 +481,7 @@ def test_closed_posts_hidden_by_default_but_kept_in_archive():
     root=Path(__file__).resolve().parents[1]
     app=(root/"docs/app.js").read_text(encoding="utf-8")
     html=(root/"docs/index.html").read_text(encoding="utf-8")
-    assert "state.status==='all'&&['마감','관리제외'].includes(status)" in app
+    assert "state.status==='all'&&['마감','관리제외','만료추정'].includes(status)" in app
     assert 'data-status="마감"' in html
     assert '모집·확인 필요' in html
 
@@ -764,8 +764,96 @@ def test_v16_unverified_index_never_promotes_to_official():
     assert result[0]["verification"]=="search_unverified"
 
 
-def test_v16_app_has_recent_default_and_multi_role_filter():
+def test_v17_app_keeps_pending_on_default_and_multi_role_filter():
     app=(ROSTER_FILE.parent/"docs/app.js").read_text(encoding="utf-8")
-    assert "const recentlyObserved = (j) =>" in app
-    assert "status==='확인필요'&&!recentlyObserved(j)" in app
+    assert "recentlyObserved(j)" not in app
     assert "Array.isArray(j.role_tags)" in app
+
+
+def test_v17_expiry_requires_ten_complete_scans_and_no_retroactive_counts():
+    from crawler.collect import reconcile
+    j=base_job(ROBOTIS,"로봇 제어 엔지니어","https://robotisrecruiter.ninehire.site/job_posting/MISS10")
+    j["first_seen"]="2026-10-01T10:00:00+09:00"
+    j["missing_streak"]=8  # old-version counts must not be inherited
+    previous={"last_run":"2026-11-01T10:00:00+09:00","jobs":[j]}
+    for n in range(1, 11):
+        at=f"2026-11-{n+1:02d}T10:00:00+09:00"
+        result=reconcile(previous,[],{"robotis":{"complete":True}},at)
+        x=result[0]
+        assert x["missing_streak"]==n
+        assert x["status"]==("만료추정" if n==10 else "진행")
+        previous={"last_run":at,"jobs":result}
+    assert len(previous["jobs"])==1
+
+
+def test_v17_failures_and_incomplete_sources_do_not_count():
+    for statuses in ({"robotis":{"complete":False}}, {"robotis":{"status":"실패"}}, {}):
+        j=base_job(ROBOTIS,"개발 엔지니어","https://robotisrecruiter.ninehire.site/job_posting/SKIP")
+        prev={"last_run":"2026-11-28T10:00:00+09:00","jobs":[j]}
+        result=reconcile(prev,[],statuses,"2026-11-30T10:00:00+09:00")
+        assert result[0]["missing_streak"]==0
+
+
+def test_v17_saramin_specific_source_only():
+    co={"id":"testco","name":"테스트로봇"}
+    sar=base_job(co,"필드 엔지니어","https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=111",reliability="search_unverified")
+    sar["source"]="사람인 기업별 공개 채용목록"
+    rss=base_job(co,"품질 엔지니어","https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=112",reliability="search_unverified")
+    rss["source"]="사람인 검색후보"
+    old={"last_run":"2026-11-29T10:00:00+09:00","jobs":[sar,rss]}
+    import copy
+    result=reconcile(copy.deepcopy(old),[],{"testco":{"complete":True,"saramin_company_complete":True}},"2026-11-30T10:00:00+09:00")
+    bytitle={j["title"]:j for j in result}
+    assert bytitle["필드 엔지니어"]["missing_streak"]==1
+    assert bytitle["품질 엔지니어"]["missing_streak"]==0
+    again=reconcile(copy.deepcopy(old),[],{"testco":{"complete":True,"saramin_company_complete":False}},"2026-11-30T10:00:00+09:00")
+    assert all(j["missing_streak"]==0 for j in again)
+
+
+def test_v17_saramin_requires_small_explicit_complete_listing():
+    from crawler.portal_company import saramin_full_list_confirmed
+    posts=[{"title":"로봇 엔지니어"}]
+    html="<h2>진행중인 채용정보 1건</h2><a href='/zf_user/jobs/relay/view?rec_idx=111'>로봇 엔지니어</a>"
+    assert saramin_full_list_confirmed(html,posts)
+    assert not saramin_full_list_confirmed("<h2>진행중인 채용정보</h2>",posts)
+    assert not saramin_full_list_confirmed(html,[])
+    assert not saramin_full_list_confirmed("<h2>진행중인 채용정보 5건</h2>",[{}]*5)
+    assert not saramin_full_list_confirmed(html+"<a href='?page=2'>다음</a>",posts)
+
+
+def test_v17_repost_archive_newest_and_restore_when_rediscovered():
+    from crawler.collect import archive_reposts
+    co={"id":"repost","name":"로봇테스트"}
+    older=base_job(co,"로봇 서비스 엔지니어","https://www.jobkorea.co.kr/Recruit/GI_Read/100",reliability="search_unverified")
+    newer=base_job(co,"로봇 서비스 엔지니어","https://www.jobkorea.co.kr/Recruit/GI_Read/200",reliability="search_unverified")
+    older.update({"last_seen":"2026-11-01T10:00:00+09:00","status":"확인필요"})
+    newer.update({"last_seen":"2026-11-30T10:00:00+09:00","status":"확인필요"})
+    archive_reposts([older,newer])
+    assert older["status"]=="만료추정(재게시)"
+    assert newer["status"]=="확인필요"
+    prev={"last_run":"2026-11-30T10:00:00+09:00","jobs":[older,newer]}
+    seen=base_job(co,"로봇 서비스 엔지니어",older["url"],reliability="search_unverified")
+    rec=reconcile(prev,[seen],{"repost":{"complete":False}},"2026-12-01T10:00:00+09:00")
+    byurl={j["url"]:j for j in rec}
+    assert byurl[older["url"]]["status"]=="확인필요"
+    assert byurl[newer["url"]]["status"]=="만료추정(재게시)"
+
+
+def test_v17_repost_distinct_known_regions_stay_distinct():
+    from crawler.collect import archive_reposts
+    co={"id":"r","name":"로봇테스트"}
+    a=base_job(co,"필드 엔지니어","https://jobs.example.com/a",location="서울")
+    b=base_job(co,"필드 엔지니어","https://jobs.example.com/b",location="부산")
+    a["last_seen"]="2026-11-29T10:00:00+09:00"
+    b["last_seen"]="2026-11-30T10:00:00+09:00"
+    archive_reposts([a,b])
+    assert a["status"]==b["status"]=="진행"
+
+
+def test_v17_default_keeps_all_pending_and_has_archive_tab():
+    root=ROSTER_FILE.parent
+    app=(root/"docs/app.js").read_text(encoding="utf-8")
+    html=(root/"docs/index.html").read_text(encoding="utf-8")
+    assert "state.status==='all'&&['마감','관리제외','만료추정'].includes(status)" in app
+    assert "recentlyObserved(j)" not in app
+    assert "data-status=\"만료추정\"" in html
