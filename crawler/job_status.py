@@ -108,7 +108,7 @@ def update_jobkorea_statuses(
     today = now.astimezone(KST).date()
     candidates = [
         j for j in jobs
-        if j.get("status") != "마감" and canonical_jobkorea_url(str(j.get("url", "")))
+        if j.get("status") not in ("마감", "만료추정", "만료추정(재게시)", "관리제외") and canonical_jobkorea_url(str(j.get("url", "")))
     ]
     stats = {"checked": 0, "closed": 0, "restricted": False}
 
