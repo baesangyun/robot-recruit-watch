@@ -100,11 +100,11 @@ def saramin_full_list_confirmed(html: str, posts: list[dict]) -> bool:
         return False
     soup = BeautifulSoup(html or "", "html.parser")
     target = next((h for h in soup.find_all(['h1','h2','h3','h4','h5','h6'])
-                   if re.search(r'진행\\s*중(?:인)?\\s*(?:채용정보|공고|채용)', h.get_text(" ", strip=True))), None)
+                   if re.search(r'진행\s*중(?:인)?\s*(?:채용정보|공고|채용)', h.get_text(" ", strip=True))), None)
     if target is None:
         return False
     context = tidy(target.parent.get_text(" ", strip=True))[:180] if target.parent else ""
-    match = re.search(r'(?:진행\\s*중(?:인)?\\s*(?:채용정보|공고|채용))\\s*[(]?(\\d{1,3})\\s*(?:건|개|[)])', context)
+    match = re.search(r'(?:진행\s*중(?:인)?\s*(?:채용정보|공고|채용))\s*[(]?(\d{1,3})\s*(?:건|개|[)])', context)
     if not match or int(match.group(1)) != len(posts):
         return False
     # Evidence of another page means we did not inspect the full board.
@@ -112,7 +112,7 @@ def saramin_full_list_confirmed(html: str, posts: list[dict]) -> bool:
         href = link.get("href", "")
         label = tidy(link.get_text(" ", strip=True))
         if re.search(r"(?:[?&]page=|[?&]page_no=|[?&]pageIndex=)", href, re.I) or (
-            re.search(r"^(?:다음|next|[2-9]|[1-9]\\d+)$", label, re.I)
+            re.search(r"^(?:다음|next|[2-9]|[1-9]\d+)$", label, re.I)
             and re.search(r"page|pagination|paging", " ".join(link.get("class", [])) + " " + str(link.parent.get("class", []) if link.parent else ""), re.I)
         ):
             return False
