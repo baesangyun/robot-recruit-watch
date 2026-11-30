@@ -1,7 +1,7 @@
 /**************************************************************
  * @name 국내 로봇기업 채용 대시보드
  * @file docs/app.js
- * @version v11
+ * @version v12
  * @description 채용/수집현황/이력 단일페이지, 신규/마감/직무/지역/기업 검색, CSV
  * @author OpenAI ChatGPT
  * @date 2026-10-16
@@ -28,20 +28,13 @@
   const jobStatus = (j) => {
     if (j.status === '관리제외') return '관리제외';
     if (j.status === '마감') return '마감';
+    if (j.status === '만료추정' || j.status === '만료추정(재게시)') return '만료추정';
     if (!['official','platform_api'].includes(j.verification)) return '확인필요';
     return j.status === '확인필요' ? '확인필요' : '진행';
   };
   // New job is not the same as VERIFIED OPEN job. Index candidates remain '확인필요'.
-  // Only recently discovered unverified postings appear on the default tab.
-  // Older candidates stay searchable in the '확인필요' tab and JSON archive.
-  const recentlyObserved = (j) => {
-    const firstSeen = Date.parse(j.first_seen || '');
-    const snapshot = Date.parse(state.data?.last_run || '');
-    return Number.isFinite(firstSeen) && Number.isFinite(snapshot) &&
-      snapshot >= firstSeen && (snapshot - firstSeen) <= 7*24*60*60*1000;
-  };
   const recentlyDiscovered = (j) => {
-    if (jobStatus(j)==='마감') return false;
+    if (['마감','만료추정','관리제외'].includes(jobStatus(j))) return false;
     if (j.new) return true;
     if (['official','platform_api'].includes(j.verification)) return false;
     const start=Date.parse(j.first_seen||'');
@@ -114,10 +107,11 @@
     setText('hero-company-count',companies.length); setText('nav-company-count',companies.length); setText('last-sync',state.data.last_run?formatDate(state.data.last_run,true):'아직 실행 전');
     setText('stat-new',fresh.length); setText('stat-active',active.length); setText('stat-closed',closed.length);
     setText('stat-success',success); setText('stat-success-total','/ '+companies.length);
-    setText('nav-job-count',jobs.filter(j=>!['마감','관리제외'].includes(jobStatus(j))&&(jobStatus(j)!=='확인필요'||recentlyObserved(j))).length);
-    setText('num-all',jobs.filter(j=>!['마감','관리제외'].includes(jobStatus(j))&&(jobStatus(j)!=='확인필요'||recentlyObserved(j))).length); setText('num-new',fresh.length);
+    setText('nav-job-count',jobs.filter(j=>!['마감','관리제외','만료추정'].includes(jobStatus(j))).length);
+    setText('num-all',jobs.filter(j=>!['마감','관리제외','만료추정'].includes(jobStatus(j))).length); setText('num-new',fresh.length);
     setText('num-active',active.length); setText('num-closed',closed.length);
     setText('num-pending',jobs.filter(j=>jobStatus(j)==='확인필요').length);
+     setText('num-expired',jobs.filter(j=>jobStatus(j)==='만료추정').length);
     setText('companies-total',companies.length);
     setText('scope-counts', ['국내','해외','미상'].map(t=>t+' '+jobs.filter(j=>scopeOf(j)===t).length+'건').join(' · '));
     const notChecked=companies.filter(c=>c.status==='미실행').length;
@@ -131,8 +125,7 @@
     const term=state.term.toLocaleLowerCase('ko');
     let jobs=(state.data.jobs||[]).filter(j=>{
       const status=jobStatus(j);
-      if(state.status==='all'&&['마감','관리제외'].includes(status)) return false; // Closed jobs remain only in the archive tab.
-       if(state.status==='all'&&status==='확인필요'&&!recentlyObserved(j)) return false;
+      if(state.status==='all'&&['마감','관리제외','만료추정'].includes(status)) return false; // Closed jobs remain only in the archive tab.
       if(state.status==='new'&&!recentlyDiscovered(j)) return false;
       if(state.status!=='new'&&state.status!=='all'&&status!==state.status) return false;
       if(state.scope && scopeOf(j)!==state.scope) return false;
