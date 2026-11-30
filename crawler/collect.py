@@ -1,7 +1,7 @@
 # /**************************************************************
 #  * @name 국내 로봇기업 채용 자동수집기
 #  * @file crawler/collect.py
-#  * @version v15
+#  * @version v16
 #  * @description 공식 채용페이지/공개 공고 피드 수집, 신규·진행·마감 판정, 기업별 검사 기록
 #  * @author OpenAI ChatGPT
 #  * @date 2026-11-03
@@ -64,13 +64,13 @@ FIND_PATTERNS = {
     "yujin": ["a[href*='/company/recruit/']"],
 }
 ROLE_RULES = [
-    ("유지보수·CS", r"유지보수|A/S|\bCS\b|C/S|서비스엔지니어|field engineer|field service|필드\s*엔지니어|필드\s*서비스\s*엔지니어|고객지원|기술지원|technical support|customer success|AS / CS|설치.?시운전|현장.?엔지니어"),
-    ("SI·자동화", r"\bSI\b|시스템통합|자동화|인티그레이션|system integration|commissioning|application engineer|프로젝트.?PM|PLC|공정설계"),
-    ("영업·사업", r"영업|business development|account manager|sales|마케팅|사업개발|해외사업"),
-    ("SW·AI", r"소프트웨어|software|\bSW\b|\bAI\b|인공지능|알고리즘|ROS|SLAM|모션.?제어|백엔드|backend|frontend|프론트엔드|C\+\+|navigation|vision|ML engineer|machine learning"),
+    ("유지보수·CS", r"유지\s*보수|A\s*/\s*S|\bCS\b|C/S|서비스\s*엔지니어|\bFAE\b|\bMRO\b|설비\s*보전|field engineer|field service|service engineer|solution engineer|필드\s*엔지니어|필드\s*서비스\s*엔지니어|고객\s*지원|기술\s*지원|technical support|customer success|설치.?시운전|현장.?엔지니어|현장\s*운영"),
+    ("SI·자동화", r"\bSI\b|시스템통합|자동화|인티그레이션|system integration|commissioning|application engineer|field project manager|field software|프로젝트.?PM|PLC|공정설계"),
+    ("영업·사업", r"영업|business development|account manager|sales|마케팅|marketing|product manager|사업개발|해외사업|regional business"),
+    ("SW·AI", r"소프트웨어|software|\bSW\b|\bAI\b|인공지능|알고리즘|\bROS\b|\bSLAM\b|모션.?제어|로봇\s*제어|motion planning|백엔드|backend|frontend|프론트엔드|C\+\+|navigation|vision|ML engineer|machine learning"),
+    ("생산·품질", r"생산|구매|\bSCM\b|품질|\bQA\b|\bQC\b|manufacturing|quality|supply|procurement|검사"),
     ("HW·기구", r"하드웨어|hardware|\bHW\b|기구|전장|회로|전기|기계|firmware|펌웨어|mechanical|electronics|actuator|액추에이터"),
-    ("생산·품질", r"생산|구매|SCM|품질|QA|QC|manufacturing|quality|supply|procurement|검사"),
-    ("관리·기타", r"경영|재무|인사|회계|기획|지원|legal|법무|HR|총무|전략|IR|IT manager"),
+    ("관리·기타", r"경영|재무|인사|회계|accounting|기획|legal|법무|\bHR\b|총무|전략|\bIR\b|IT manager|counsel"),
 ]
 REGIONS = [
     ("서울",r"서울|마곡|강서구|강남|구로|성수|seoul"),
@@ -90,7 +90,7 @@ REGIONS = [
     ("해외",r"미국|일본|독일|싱가포르|아일랜드|베트남|중국|인도|대만|영국|캐나다|프랑스|호주|usa|japan|singapore|ireland|vietnam|china|taiwan|india|germany|canada|australia|tokyo|dublin|hanoi|xiamen"),
 ]
 HIRE_HINT = re.compile(r"채용|모집|인재|엔지니어|개발자|연구원|설계|manager|engineer|developer|직무|인턴|담당|specialist|intern|품질|영업|기술지원|연구|기획|서비스|로봇|\bCS\b", re.I)
-NOT_JOB = re.compile(r"채용공고$|채용정보$|채용안내$|공지사항|채용절차|FAQ|privacy|career$|recruit$|지원방법|접수방법|기업문화|회원가입|로그인|목록|더보기|홈페이지|인재풀 등록$|전체 공고", re.I)
+NOT_JOB = re.compile(r"채용공고$|채용정보$|채용안내$|공지사항|채용절차|FAQ|privacy|career$|recruit$|지원방법|접수방법|기업문화|회원가입|로그인|목록|더보기|홈페이지|인재풀 등록$|전체 공고|기업\s*정보|회사\s*소개|직원\s*수|복리\s*후생|교육\s*참여자", re.I)
 NO_OPENINGS = re.compile(r"(현재|진행.?중인|등록된).{0,12}(채용|공고).{0,15}(없|0건)|no (open|available|current) (positions|jobs|openings)", re.I)
 DATE_RX = re.compile(r"(20\d\d)[.\-/년]\s*(\d{1,2})[.\-/월]\s*(\d{1,2})")
 PORTAL_SITES_FILE = ROOT / "job_portals.json"
@@ -184,11 +184,13 @@ def host_allowed(url: str, allowed: tuple[str, ...]) -> bool:
     return any(host == domain or host.endswith("." + domain) for domain in allowed)
 
 
+def classify_roles(text: str) -> list[str]:
+    """Keep all matching roles; one posting still counts as one job."""
+    return [name for name, rx in ROLE_RULES if re.search(rx, text or "", re.I)] or ["기타"]
+
+
 def classify_role(text: str) -> str:
-    for name, rx in ROLE_RULES:
-        if re.search(rx, text or "", re.I):
-            return name
-    return "기타"
+    return classify_roles(text)[0]
 
 
 def classify_region(text: str) -> str:
@@ -218,7 +220,10 @@ def classify_work_scope(location: str, region: str = "미상") -> str:
 def normalized_url(url: str) -> str:
     p = urllib.parse.urlsplit(url)
     q = urllib.parse.parse_qsl(p.query, keep_blank_values=False)
-    relevant = [(k, v) for k, v in q if k.lower() not in ("utm_source","utm_campaign","utm_medium","fbclid","gclid","ref")]
+    relevant = sorted((k, v) for k, v in q if k.lower() not in (
+        "utm_source","utm_campaign","utm_medium","utm_term","utm_content",
+        "fbclid","gclid","ref","pagegbn","sc","oem_code","view_type","adscategoryitem"
+    ))
     return urllib.parse.urlunsplit((p.scheme.lower(), p.netloc.lower(), p.path.rstrip("/") or "/", urllib.parse.urlencode(relevant), ""))
 
 
@@ -247,7 +252,7 @@ def base_job(company: dict, title: str, url: str, *, location: str = "", detail:
     return {
         "id": job_key(company["id"], url), "company_id": company["id"], "company": company["name"],
         "title": title, "url": url, "location": location or "미상",
-        "region": classify_region(location or detail), "work_scope": classify_work_scope(location, classify_region(location)), "role": classify_role(title),
+        "region": classify_region(location or detail), "work_scope": classify_work_scope(location, classify_region(location)), "role": classify_role(title), "role_tags": classify_roles(title),
         "career": "신입·경력" if re.search("신입.*경력|경력.*무관|무관", title+detail, re.I) else ("경력" if re.search("경력|senior|experienced",title+detail,re.I) else ("신입" if re.search("신입|intern|인턴",title+detail,re.I) else "미상")),
         "deadline": deadline or parse_deadline(detail), "verification": reliability,
         "source": "공식 채용페이지" if reliability == "official" else "검색 후보", "other_sources": [],
@@ -659,7 +664,9 @@ def rss_board_candidates(company: dict, platform: str, session: requests.Session
                 if company_identity(company['name']) not in normalized_title: continue
             # "Maintenance" alone is also a maintenance job even without "Engineer".
             has_role = SERVICE_ROLE_RX.search(title + " " + desc)
-            if not (HIRE_HINT.search(title + " " + desc) or (role_search and has_role)) or NOT_JOB.search(title):
+            if (not (HIRE_HINT.search(title) or (role_search and SERVICE_ROLE_RX.search(title)))
+                    or NOT_JOB.search(title)
+                    or len(company_identity(title)) <= len(company_identity(company['name']))):
                 continue
             if role_search and not has_role:
                 continue
@@ -748,11 +755,15 @@ def load_previous() -> dict:
 
 def reconcile(old_data: dict, discovered: list[dict], statuses: dict[str, dict], at: str) -> list[dict]:
     old = {j["id"]: j for j in old_data.get("jobs", []) if isinstance(j, dict) and "id" in j}
+    # Preserve historical IDs when URL query tracking parameters are normalized.
+    old_links = {(j.get("company_id"), normalized_url(j["url"])): j["id"]
+                 for j in old.values() if j.get("url") and safe_link(j["url"])}
     fresh_ids = set()
     baseline = not bool(old_data.get("last_run"))
     today = datetime.fromisoformat(at).date()
     for job in discovered:
-        job_id = job["id"]
+        job_id = old_links.get((job.get("company_id"), normalized_url(job["url"])), job["id"])
+        job["id"] = job_id
         if job_id in fresh_ids: continue
         fresh_ids.add(job_id)
         prev = old.get(job_id)
@@ -765,12 +776,8 @@ def reconcile(old_data: dict, discovered: list[dict], statuses: dict[str, dict],
         job["last_seen"] = at
         job["missing_streak"] = 0
         if job["verification"] not in VERIFIED_SOURCES:
-            # Never silently elevate an archived board or search result to an active posting.
-            if prev and prev.get("verification") in VERIFIED_SOURCES and job["verification"] == "search_unverified":
-                job["verification"] = "official"
-                job["status"] = "진행"
-            else:
-                job["status"] = "확인필요"
+            # A search index sighting never proves an official listing is still open.
+            job["status"] = "확인필요"
         else:
             job["status"] = "진행"
         if job.get("deadline"):
@@ -801,10 +808,14 @@ def reconcile(old_data: dict, discovered: list[dict], statuses: dict[str, dict],
             job["missing_streak"] = int(job.get("missing_streak") or 0) + 1
             if job["missing_streak"] >= 2:
                 job["status"] = "확인필요"  # Never falsely claim closed from disappearance alone.
+        # Unverified search candidates are not proof of ongoing recruitment.
+        # Age affects default visibility only, never permanent deletion or closure.
         job["new"] = False
     for j in old.values():
         # Backfill worksite classification for v01 history without dropping old jobs.
         j["work_scope"] = classify_work_scope(j.get("location", ""), j.get("region", "미상"))
+        j["role_tags"] = classify_roles(j.get("title", ""))
+        j["role"] = j["role_tags"][0]
     return sorted(old.values(), key=lambda j:(j["status"]!="진행",not j.get("new", False),j.get("first_seen", "")), reverse=False)
 
 
@@ -907,7 +918,7 @@ def run(*, with_search: bool = True, session: requests.Session | None = None) ->
     LOG.info("JobKorea status checks: %s", detail_check)
     # Keep archived closed posts for the '마감' tab; the default page hides them.
     jobs.sort(key=lambda j: (j.get("status") == "마감", not j.get("new", False), j.get("first_seen") or ""))
-    result = {"version": "v14", "last_run": now, "timezone": "Asia/Seoul", "companies": list(statuses.values()), "jobs": jobs,
+    result = {"version": "v16", "last_run": now, "timezone": "Asia/Seoul", "companies": list(statuses.values()), "jobs": jobs,
               "history": ([{"time":now, "jobs_official":sum(1 for j in jobs if j.get("verification")=="official" and j.get("status")=="진행"),
                            "success":sum(s["status"]=="성공" for s in statuses.values()),
                            "limited":sum(s["status"] in ("제한","미설정") for s in statuses.values()),
