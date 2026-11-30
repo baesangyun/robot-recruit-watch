@@ -205,14 +205,13 @@ def test_saramin_api_strict_employer_and_active():
     assert jobs[0]['work_scope']=='국내'
 
 
-def test_dedup_keeps_official_and_alternative_links():
+def test_dedup_does_not_merge_unproven_cross_provider_posts():
     company={'id':'test','name':'테스트로봇'}
     a=base_job(company,'로봇 서비스 엔지니어','https://example.com/post/1',location='서울')
     b=base_job(company,'로봇 서비스 엔지니어','https://www.jobkorea.co.kr/Recruit/GI_Read/11',location='서울',reliability='search_unverified')
-    b['source']='잡코리아 검색후보'
     out=deduplicate_sources([b,a])
-    assert len(out)==1 and out[0]['url']==a['url']
-    assert out[0]['other_sources'][0]['url']==b['url']
+    # Same title + region is not sufficient proof that the positions are identical.
+    assert len(out)==2
 
 
 def test_ssl_error_is_not_bypassed():
