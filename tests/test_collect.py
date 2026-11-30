@@ -857,3 +857,19 @@ def test_v17_default_keeps_all_pending_and_has_archive_tab():
     assert "state.status==='all'&&['마감','관리제외','만료추정'].includes(status)" in app
     assert "recentlyObserved(j)" not in app
     assert "data-status=\"만료추정\"" in html
+
+
+def test_manager_pat_reused_for_multiple_saves_without_persistence():
+    """PAT remains in the password input for the current page, not browser storage."""
+    root=ROSTER_FILE.parent / "docs"
+    js=(root / "manage.js").read_text(encoding="utf-8")
+    html=(root / "manage.html").read_text(encoding="utf-8")
+    assert 'const token=$("github-token").value.trim();' in js
+    assert '$("github-token").value="";' not in js
+    assert "button.disabled=false;" in js
+    assert 'type="password"' in html
+    assert 'autocomplete="off"' in html
+    assert "localStorage" not in js
+    assert "sessionStorage" not in js
+    assert "indexedDB" not in js
+    assert "토큰은 현재 페이지에서만 유지" in html
