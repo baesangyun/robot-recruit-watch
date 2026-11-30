@@ -1,7 +1,7 @@
 # /**************************************************************
 #  * @name 국내 로봇기업 채용 자동수집기
 #  * @file crawler/collect.py
-#  * @version v16
+#  * @version v17
 #  * @description 공식 채용페이지/공개 공고 피드 수집, 신규·진행·마감 판정, 기업별 검사 기록
 #  * @author OpenAI ChatGPT
 #  * @date 2026-11-03
@@ -382,6 +382,50 @@ def parse_listing(company: dict, html: str, base_url: str) -> tuple[list[dict], 
     return list(found.values())[:MAX_JOBS_PER_SOURCE], bool(NO_OPENINGS.search(soup.get_text(" ",strip=True)))
 
 
+def parse_hlrobotics_listing(company: dict, html: str, base_url: str) -> list[dict]:
+    """HL Robotics Imweb career board: accept only cards explicitly labelled 접수중.
+
+    The board includes archived/closed posts, so a matching job title alone is
+    never evidence of an open vacancy.
+    """
+    soup = BeautifulSoup(html or "", "html.parser")
+    found = {}
+    host = (urllib.parse.urlsplit(base_url).hostname or "").lower()
+    for a in soup.select("a[href]"):
+        href = urllib.parse.urljoin(base_url, a.get("href", ""))
+        p = urllib.parse.urlsplit(href)
+        if p.scheme != "https" or (p.hostname or "").lower() != host:
+            continue
+        if p.path.lower().rstrip("/") != "/careers":
+            continue
+        params = urllib.parse.parse_qs(p.query)
+        posting_id = (params.get("idx") or [""])[0]
+        if not posting_id.isdecimal() or (params.get("bmode") or [""])[0] != "view":
+            continue
+        # Featured posts embed 접수중 in the job anchor; archived board links do not.
+        label = tidy(a.get_text(" ", strip=True))
+        if not re.match(r"^\\[?접수\\s*중\\]?", label):
+            continue
+        if re.search(r"접수\\s*마감|마감\\s*완료", label):
+            continue
+        title = re.sub(r"^\\[?접수\\s*중\\]?\\s*", "", label)
+        title = tidy(title)
+        # Some Imweb cards duplicate their title for desktop/mobile text.
+        if len(title) > 25 and len(title) % 2 == 0:
+            half = len(title) // 2
+            if tidy(title[:half]) == tidy(title[half:]):
+                title = tidy(title[:half])
+        if len(title) < 7 or NOT_JOB.search(title):
+            continue
+        # Remove pagination and tracking arguments; idx alone identifies the post.
+        canonical = urllib.parse.urlunsplit(("https", host, "/careers/", urllib.parse.urlencode({
+            "bmode": "view", "idx": posting_id}), ""))
+        job = base_job(company, title, canonical)
+        job["status_evidence"] = "공식 채용목록 접수중 표기"
+        found[job["id"]] = job
+    return list(found.values())[:MAX_JOBS_PER_SOURCE]
+
+
 def parse_breezy(company: dict, payload) -> list[dict]:
     if not isinstance(payload, list):
         raise ValueError("Breezy 공개 피드의 데이터 형식이 변경되었습니다")
@@ -419,6 +463,12 @@ def scrape_official(session: requests.Session, company: dict) -> tuple[list[dict
             data = parse_breezy(company, response.json())
             return data, "성공", "공개 공고 JSON 확인", True
         response = fetch(session, url)
+        if adapter == "hlrobotics":
+            jobs = parse_hlrobotics_listing(company, response.text, response.url)
+            if jobs:
+                # The archive may contain additional pages: never claim a complete roster.
+                return jobs, "성공", f"공식 접수중 공고 {len(jobs)}건 확인 · 전체 목록 완전성 미확인", False
+            return [], "제한", "공식 사이트 접속 · 접수중 공고 판독 불가/미표시", False
         if adapter in FIND_PATTERNS:
             jobs, definitive_empty = parse_listing(company, response.text, response.url)
             if adapter == "angel" and jobs:
