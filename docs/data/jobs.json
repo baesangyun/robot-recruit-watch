@@ -1,6 +1,6 @@
 {
-  "version": "v14",
-  "last_run": "2026-11-30T00:07:18+09:00",
+  "version": "v16",
+  "last_run": "2026-11-30T16:12:55+09:00",
   "timezone": "Asia/Seoul",
   "companies": [
     {
@@ -19,7 +19,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "채용 전용 경로",
@@ -64,7 +64,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 9,
       "official_url_kind": "채용 전용 경로",
@@ -100,8 +100,8 @@
       "sector": "산업용로봇",
       "url": "https://recruit.hd.com/kr",
       "adapter": "portal",
-      "status": "실패",
-      "detail": "ConnectionError: HTTPSConnectionPool(host='recruit.hd.com', port=443): Max retries exceeded with url: /kr (Caused by NewConnectionError(\"HTTPSConnection(host='recruit.hd.",
+      "status": "제한",
+      "detail": "사이트 접속 성공 · 기업별 목록 수집 규칙 추가 필요",
       "monitor_status": "active",
       "investors": "",
       "investment_relation": "",
@@ -109,7 +109,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "채용 전용 경로",
@@ -136,7 +136,7 @@
         "사람인 API": "API 키 미설정(검색후보만 표시)"
       },
       "alternative_careers_url": null,
-      "official_access": "확인 불가"
+      "official_access": "접속 성공"
     },
     {
       "id": "samsung",
@@ -154,7 +154,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "채용 전용 경로",
@@ -199,7 +199,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "채용 전용 경로",
@@ -244,7 +244,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -289,7 +289,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 5,
       "candidate_count": 0,
       "official_url_kind": "채용 전용 경로",
@@ -334,7 +334,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 10,
       "candidate_count": 15,
       "official_url_kind": "채용 전용 경로",
@@ -379,7 +379,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 9,
       "candidate_count": 5,
       "official_url_kind": "채용 전용 경로",
@@ -424,7 +424,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 42,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -469,7 +469,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "채용 전용 경로",
@@ -514,7 +514,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "채용 전용 경로",
@@ -559,7 +559,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 6,
       "official_url_kind": "채용 전용 경로",
@@ -604,7 +604,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "채용 전용 경로",
@@ -649,7 +649,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -694,7 +694,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -739,8 +739,8 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
-      "official_count": 3,
+      "checked_at": "2026-11-30T16:12:55+09:00",
+      "official_count": 2,
       "candidate_count": 0,
       "official_url_kind": "채용 전용 경로",
       "official_url_note": "공식 GreetingHR의 채용 중 목록(로봇사업본부 CS팀 필드엔지니어 포함)을 우선 판독. 사람인 기업별 목록으로 보완.",
@@ -784,7 +784,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -829,7 +829,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -874,7 +874,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -919,7 +919,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -964,7 +964,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1009,7 +1009,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 5,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -1054,7 +1054,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -1099,7 +1099,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -1144,7 +1144,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 1,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -1189,7 +1189,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 4,
       "official_url_kind": "채용 전용 경로",
@@ -1234,7 +1234,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -1279,7 +1279,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -1324,7 +1324,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -1369,7 +1369,7 @@
       "size_evidence_url": "https://kind.krx.co.kr/external/2026/03/18/001944/20260318008947/11011.htm",
       "listing_status": "상장",
       "focus": "로봇·물류자동화 설치·유지보수",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1414,7 +1414,7 @@
       "size_evidence_url": "https://job.gg.go.kr/empmn/desEntDtl.do?bizrno=6098135227&img1=%2Ffile%2Fimage.do%3FfilePath%3D",
       "listing_status": "상장",
       "focus": "설비 CS·자동화 SI",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1459,7 +1459,7 @@
       "size_evidence_url": "https://www.nicebizinfo.com/ep/EP0100M002GE.nice?kiscode=698792",
       "listing_status": "상장",
       "focus": "산업용 로봇·장비 기술지원",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1504,7 +1504,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "로봇 기술지원·응용",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1549,7 +1549,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "로보틱스 솔루션·기술 PM·사업개발",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "채용 전용 경로",
@@ -1594,7 +1594,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "PLC·로봇 SI·유지보수",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1639,7 +1639,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "필드 엔지니어·고객 CS",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1684,7 +1684,7 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "조리로봇 구축·현장 서비스",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1729,7 +1729,7 @@
       "size_evidence_url": null,
       "listing_status": "상장",
       "focus": "로봇 SI·현장 기술지원",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1774,7 +1774,7 @@
       "size_evidence_url": null,
       "listing_status": "상장",
       "focus": "AMR·자동화·기술지원",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1819,7 +1819,7 @@
       "size_evidence_url": null,
       "listing_status": "상장",
       "focus": "AMR·AGV 설치·유지보수",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1864,7 +1864,7 @@
       "size_evidence_url": null,
       "listing_status": "코스닥 2026-09-29",
       "focus": "로봇 SI·관제·필드엔지니어",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 5,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1909,7 +1909,7 @@
       "size_evidence_url": null,
       "listing_status": "코스닥 2026-10-01",
       "focus": "로봇 SI·설비 자동화",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 5,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1954,7 +1954,7 @@
       "size_evidence_url": null,
       "listing_status": "코스닥 381620",
       "focus": "AGV·물류 자동화",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -1999,7 +1999,7 @@
       "size_evidence_url": null,
       "listing_status": "코스닥 460940",
       "focus": "의료·재활 로봇",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -2044,7 +2044,7 @@
       "size_evidence_url": null,
       "listing_status": "코스닥",
       "focus": "산업용 로봇·스마트팩토리",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "기업 홈페이지(채용 전용 아님)",
@@ -2089,7 +2089,7 @@
       "size_evidence_url": null,
       "listing_status": "코스닥",
       "focus": "물류 AMR·로봇 비전",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 4,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -2134,7 +2134,7 @@
       "size_evidence_url": null,
       "listing_status": "코스피 004380",
       "focus": "AMR·모션 제어",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -2179,7 +2179,7 @@
       "size_evidence_url": null,
       "listing_status": "코스닥",
       "focus": "AGV·공장 자동화",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 0,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -2224,7 +2224,7 @@
       "size_evidence_url": null,
       "listing_status": "코스닥",
       "focus": "액추에이터·구동",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 4,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -2269,7 +2269,7 @@
       "size_evidence_url": null,
       "listing_status": "코스닥",
       "focus": "유압 로봇·장비",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
       "candidate_count": 2,
       "official_url_kind": "공식 채용 URL 미등록",
@@ -2314,9 +2314,9 @@
       "size_evidence_url": null,
       "listing_status": "",
       "focus": "AMR·필드엔지니어",
-      "checked_at": "2026-11-30T00:07:18+09:00",
+      "checked_at": "2026-11-30T16:12:55+09:00",
       "official_count": 0,
-      "candidate_count": 2,
+      "candidate_count": 4,
       "official_url_kind": "채용 전용 경로",
       "official_url_note": "",
       "search_status": "전문 채용사이트 7곳: 기업명+유지보수 직무 검색",
@@ -2331,7 +2331,7 @@
         "잡플래닛": "https://www.google.com/search?q=site%3Ajobplanet.co.kr/job/%20%22%EC%97%90%EC%9D%B4%EC%B9%98%EC%97%98%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4%22%20%EC%B1%84%EC%9A%A9"
       },
       "portal_results": {
-        "잡코리아": "공고 링크 판독 0건; 기업명 검색: 색인 결과 없음/검증 불가 / 유지보수 검색: 색인 결과 없음/검증 불가",
+        "잡코리아": "기업별 목록 후보 2건; 기업명 검색: 색인 결과 없음/검증 불가 / 유지보수 검색: 색인 결과 없음/검증 불가",
         "사람인": "기업별 목록 후보 2건; 기업명 검색: 색인 결과 없음/검증 불가 / 유지보수 검색: 색인 결과 없음/검증 불가",
         "인크루트": "기업명 검색: 색인 결과 없음/검증 불가 / 유지보수 검색: 색인 결과 없음/검증 불가",
         "LinkedIn": "기업명 검색: 색인 결과 없음/검증 불가 / 유지보수 검색: 색인 결과 없음/검증 불가",
@@ -2355,13 +2355,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2376,13 +2379,16 @@
       "region": "해외",
       "work_scope": "해외",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2397,13 +2403,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "유지보수·CS",
+      "role_tags": [
+        "유지보수·CS"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2418,13 +2427,17 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "SW·AI",
+      "role_tags": [
+        "SW·AI",
+        "HW·기구"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2438,14 +2451,17 @@
       "location": "Seoul, KR / Korea, Republic of",
       "region": "서울",
       "work_scope": "국내",
-      "role": "관리·기타",
+      "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2459,14 +2475,17 @@
       "location": "Seoul, KR / Korea, Republic of",
       "region": "서울",
       "work_scope": "국내",
-      "role": "기타",
+      "role": "SI·자동화",
+      "role_tags": [
+        "SI·자동화"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2480,14 +2499,17 @@
       "location": "Seoul, KR / 대한민국",
       "region": "서울",
       "work_scope": "국내",
-      "role": "기타",
+      "role": "관리·기타",
+      "role_tags": [
+        "관리·기타"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2502,13 +2524,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "관리·기타",
+      "role_tags": [
+        "관리·기타"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2522,14 +2547,17 @@
       "location": "Seoul, KR / Korea, Republic of",
       "region": "서울",
       "work_scope": "국내",
-      "role": "기타",
+      "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2544,13 +2572,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "HW·기구",
+      "role_tags": [
+        "HW·기구"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2564,14 +2595,17 @@
       "location": "Seoul, KR / Korea, Republic of",
       "region": "서울",
       "work_scope": "국내",
-      "role": "기타",
+      "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2586,13 +2620,16 @@
       "region": "미상",
       "work_scope": "해외",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2607,13 +2644,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "유지보수·CS",
+      "role_tags": [
+        "유지보수·CS"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2628,13 +2668,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "유지보수·CS",
+      "role_tags": [
+        "유지보수·CS"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2649,13 +2692,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "유지보수·CS",
+      "role_tags": [
+        "유지보수·CS"
+      ],
       "career": "신입",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2670,13 +2716,16 @@
       "region": "미상",
       "work_scope": "해외",
       "role": "SW·AI",
+      "role_tags": [
+        "SW·AI"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2691,13 +2740,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "SW·AI",
+      "role_tags": [
+        "SW·AI"
+      ],
       "career": "신입",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2712,13 +2764,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "SW·AI",
+      "role_tags": [
+        "SW·AI"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2733,13 +2788,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "SW·AI",
+      "role_tags": [
+        "SW·AI"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2754,13 +2812,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "SW·AI",
+      "role_tags": [
+        "SW·AI"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2775,13 +2836,16 @@
       "region": "해외",
       "work_scope": "해외",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2796,13 +2860,16 @@
       "region": "미상",
       "work_scope": "국내",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2817,13 +2884,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "HW·기구",
+      "role_tags": [
+        "HW·기구"
+      ],
       "career": "경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2838,13 +2908,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2858,14 +2931,17 @@
       "location": "Seoul, KR / Korea, Republic of",
       "region": "서울",
       "work_scope": "국내",
-      "role": "기타",
+      "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2880,13 +2956,16 @@
       "region": "미상",
       "work_scope": "해외",
       "role": "SW·AI",
+      "role_tags": [
+        "SW·AI"
+      ],
       "career": "경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2901,13 +2980,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "SW·AI",
+      "role_tags": [
+        "SW·AI"
+      ],
       "career": "경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2922,13 +3004,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2943,13 +3028,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "SW·AI",
+      "role_tags": [
+        "SW·AI"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2964,13 +3052,16 @@
       "region": "해외",
       "work_scope": "해외",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -2985,13 +3076,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "SW·AI",
+      "role_tags": [
+        "SW·AI"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -3006,13 +3100,16 @@
       "region": "미상",
       "work_scope": "국내",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -3027,13 +3124,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -3048,13 +3148,16 @@
       "region": "해외",
       "work_scope": "해외",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -3069,13 +3172,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "SW·AI",
+      "role_tags": [
+        "SW·AI"
+      ],
       "career": "신입",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -3090,13 +3196,16 @@
       "region": "해외",
       "work_scope": "해외",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -3110,14 +3219,17 @@
       "location": "Dublin, IE / Ireland",
       "region": "해외",
       "work_scope": "해외",
-      "role": "기타",
+      "role": "관리·기타",
+      "role_tags": [
+        "관리·기타"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T18:03:13+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -3141,7 +3253,10 @@
       "last_seen": "2026-11-25T18:24:05+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 9
+      "missing_streak": 10,
+      "role_tags": [
+        "영업·사업"
+      ]
     },
     {
       "id": "c0e0354951fed5ddb97a",
@@ -3162,7 +3277,10 @@
       "last_seen": "2026-11-16T23:52:50+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 26
+      "missing_streak": 27,
+      "role_tags": [
+        "유지보수·CS"
+      ]
     },
     {
       "id": "78e7556feca1ba80a9a6",
@@ -3183,7 +3301,10 @@
       "last_seen": "2026-11-12T23:41:16+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 34
+      "missing_streak": 35,
+      "role_tags": [
+        "SW·AI"
+      ]
     },
     {
       "id": "3c76148f2590ea3cff73",
@@ -3204,7 +3325,10 @@
       "last_seen": "2026-11-12T23:41:16+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 34
+      "missing_streak": 35,
+      "role_tags": [
+        "SW·AI"
+      ]
     },
     {
       "id": "75f88aa73c514e0eb783",
@@ -3225,7 +3349,10 @@
       "last_seen": "2026-11-10T00:17:13+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 40
+      "missing_streak": 41,
+      "role_tags": [
+        "영업·사업"
+      ]
     },
     {
       "id": "5266f6cf0b4506483e99",
@@ -3236,7 +3363,7 @@
       "location": "Changwon, KR / 대한민국",
       "region": "경남",
       "work_scope": "국내",
-      "role": "관리·기타",
+      "role": "영업·사업",
       "career": "미상",
       "deadline": null,
       "verification": "official",
@@ -3246,7 +3373,10 @@
       "last_seen": "2026-10-26T21:19:07+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 81
+      "missing_streak": 82,
+      "role_tags": [
+        "영업·사업"
+      ]
     },
     {
       "id": "c2383e3e6dbd3e8e2100",
@@ -3257,7 +3387,7 @@
       "location": "Seoul, KR / Korea, Republic of",
       "region": "서울",
       "work_scope": "국내",
-      "role": "SW·AI",
+      "role": "SI·자동화",
       "career": "경력",
       "deadline": null,
       "verification": "official",
@@ -3267,7 +3397,11 @@
       "last_seen": "2026-10-23T20:04:21+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 87
+      "missing_streak": 88,
+      "role_tags": [
+        "SI·자동화",
+        "SW·AI"
+      ]
     },
     {
       "id": "52bdac751bb2139c6abd",
@@ -3288,7 +3422,10 @@
       "last_seen": "2026-10-21T14:33:23+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 92
+      "missing_streak": 93,
+      "role_tags": [
+        "HW·기구"
+      ]
     },
     {
       "id": "423bcd656d3b1ac9cc11",
@@ -3309,7 +3446,10 @@
       "last_seen": "2026-11-22T23:06:24+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "HW·기구"
+      ]
     },
     {
       "id": "f8db91d19050e726a0c9",
@@ -3330,7 +3470,10 @@
       "last_seen": "2026-11-15T22:28:48+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "생산·품질"
+      ]
     },
     {
       "id": "025ac71010d16b6b2e8a",
@@ -3351,7 +3494,10 @@
       "last_seen": "2026-10-29T21:21:22+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "HW·기구"
+      ]
     },
     {
       "id": "c50df3814d3da8fdf155",
@@ -3363,13 +3509,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "SI·자동화",
+      "role_tags": [
+        "SI·자동화"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T19:22:03+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -3384,13 +3533,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T19:22:03+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -3405,13 +3557,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T19:22:03+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -3426,13 +3581,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "유지보수·CS",
+      "role_tags": [
+        "유지보수·CS"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T19:22:03+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -3446,14 +3604,17 @@
       "location": "미상",
       "region": "미상",
       "work_scope": "미상",
-      "role": "기타",
+      "role": "SW·AI",
+      "role_tags": [
+        "SW·AI"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T19:22:03+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -3468,13 +3629,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "HW·기구",
+      "role_tags": [
+        "HW·기구"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T19:22:03+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -3489,13 +3653,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T19:22:03+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -3510,13 +3677,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T19:22:03+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -3531,13 +3701,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-16T19:22:03+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -3552,17 +3725,20 @@
       "region": "경기",
       "work_scope": "국내",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "경력",
       "deadline": "2026-12-11",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-10-16T20:07:44+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "4c5f16f7c0a07b71c94b",
@@ -3574,17 +3750,20 @@
       "region": "경기",
       "work_scope": "국내",
       "role": "SW·AI",
+      "role_tags": [
+        "SW·AI"
+      ],
       "career": "경력",
       "deadline": "2026-12-07",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-10-16T20:07:44+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "333aeb417ee6c71a795c",
@@ -3596,17 +3775,20 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "생산·품질",
+      "role_tags": [
+        "생산·품질"
+      ],
       "career": "신입·경력",
       "deadline": "2026-12-06",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-10-16T20:07:44+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "91a18453c86122658c3e",
@@ -3627,7 +3809,10 @@
       "last_seen": "2026-11-21T23:16:17+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "생산·품질"
+      ]
     },
     {
       "id": "0e6cc625bfdaddadeee3",
@@ -3648,7 +3833,11 @@
       "last_seen": "2026-11-21T23:16:17+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "SI·자동화",
+        "HW·기구"
+      ]
     },
     {
       "id": "d7aa3ef3d29bda240844",
@@ -3669,7 +3858,10 @@
       "last_seen": "2026-11-21T23:16:17+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "SI·자동화"
+      ]
     },
     {
       "id": "ddc732d91513afda782e",
@@ -3690,7 +3882,10 @@
       "last_seen": "2026-11-21T23:16:17+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "유지보수·CS"
+      ]
     },
     {
       "id": "2a52bddaef26040ab991",
@@ -3711,7 +3906,10 @@
       "last_seen": "2026-11-24T02:28:54+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "SI·자동화"
+      ]
     },
     {
       "id": "85d8d9682b532951ad79",
@@ -3732,7 +3930,11 @@
       "last_seen": "2026-11-28T01:13:09+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "SI·자동화",
+        "HW·기구"
+      ]
     },
     {
       "id": "9b697f1e3b0fa4c89d3e",
@@ -3744,17 +3946,21 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "생산·품질",
+      "role_tags": [
+        "생산·품질",
+        "관리·기타"
+      ],
       "career": "신입·경력",
       "deadline": "2026-12-20",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-10-21T20:14:12+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "504e9ee3bd71e53c7b01",
@@ -3766,17 +3972,21 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "생산·품질",
+      "role_tags": [
+        "생산·품질",
+        "관리·기타"
+      ],
       "career": "신입·경력",
       "deadline": "2026-12-20",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-10-21T20:14:12+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "4ae11bb98cc86ea646bd",
@@ -3787,14 +3997,17 @@
       "location": "Seoul, KR / Korea, Republic of",
       "region": "서울",
       "work_scope": "국내",
-      "role": "기타",
+      "role": "유지보수·CS",
+      "role_tags": [
+        "유지보수·CS"
+      ],
       "career": "경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-24T14:13:43+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -3819,7 +4032,10 @@
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-03T22:40:56+09:00"
+      "status_checked_at": "2026-11-03T22:40:56+09:00",
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "3f9df9e8de71de2de86e",
@@ -3831,13 +4047,16 @@
       "region": "경기",
       "work_scope": "국내",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official_unverified",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-30T15:38:33+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -3852,13 +4071,16 @@
       "region": "경기",
       "work_scope": "국내",
       "role": "관리·기타",
+      "role_tags": [
+        "관리·기타"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official_unverified",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-10-30T15:38:33+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -3882,7 +4104,11 @@
       "last_seen": "2026-11-06T22:46:57+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "SI·자동화",
+        "영업·사업"
+      ]
     },
     {
       "id": "3553515e3b8a22d30e99",
@@ -3903,7 +4129,10 @@
       "last_seen": "2026-11-12T23:41:16+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "7d184ea79be7e5602e13",
@@ -3924,7 +4153,10 @@
       "last_seen": "2026-11-15T22:28:48+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "98326479d1fb78a178d0",
@@ -3945,7 +4177,10 @@
       "last_seen": "2026-11-20T23:56:22+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "4df2d16f5451d052d486",
@@ -3966,7 +4201,10 @@
       "last_seen": "2026-11-20T23:56:22+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "f7d0503300524221eb4f",
@@ -3978,13 +4216,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "관리·기타",
+      "role_tags": [
+        "관리·기타"
+      ],
       "career": "경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-02T23:15:20+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -3999,13 +4240,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-02T23:15:20+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -4020,13 +4264,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-02T23:15:20+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -4041,13 +4288,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "유지보수·CS",
+      "role_tags": [
+        "유지보수·CS"
+      ],
       "career": "경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-02T23:15:20+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -4062,13 +4312,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "SI·자동화",
+      "role_tags": [
+        "SI·자동화"
+      ],
       "career": "경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-02T23:15:20+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -4092,7 +4345,10 @@
       "last_seen": "2026-11-08T21:48:39+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "538c47b4e2b1ba5e3fbc",
@@ -4113,7 +4369,10 @@
       "last_seen": "2026-11-08T21:48:39+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "bde87e43ca6d19c6696e",
@@ -4134,7 +4393,10 @@
       "last_seen": "2026-11-08T21:48:39+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "64494c09b92076d0f138",
@@ -4155,7 +4417,10 @@
       "last_seen": "2026-11-18T17:04:31+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "5361000cf874dcae9c7d",
@@ -4176,7 +4441,10 @@
       "last_seen": "2026-11-18T17:04:31+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "SW·AI"
+      ]
     },
     {
       "id": "61bc50e01b641555359e",
@@ -4197,7 +4465,10 @@
       "last_seen": "2026-11-18T17:04:31+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "HW·기구"
+      ]
     },
     {
       "id": "3f8f7a4d1391273ce864",
@@ -4208,7 +4479,7 @@
       "location": "인천",
       "region": "인천",
       "work_scope": "국내",
-      "role": "기타",
+      "role": "유지보수·CS",
       "career": "신입·경력",
       "deadline": null,
       "verification": "search_unverified",
@@ -4218,7 +4489,10 @@
       "last_seen": "2026-11-18T00:32:10+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "유지보수·CS"
+      ]
     },
     {
       "id": "dcf515bf876325a41643",
@@ -4230,17 +4504,20 @@
       "region": "인천",
       "work_scope": "국내",
       "role": "HW·기구",
+      "role_tags": [
+        "HW·기구"
+      ],
       "career": "경력",
       "deadline": "2026-12-15",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-03T06:29:53+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "8fad648f5fe67123dbae",
@@ -4261,7 +4538,10 @@
       "last_seen": "2026-11-03T22:40:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "SI·자동화"
+      ]
     },
     {
       "id": "3ab2636c8edd9d5d23e5",
@@ -4282,7 +4562,10 @@
       "last_seen": "2026-11-03T22:40:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "SI·자동화"
+      ]
     },
     {
       "id": "3a14d803aa74d9ab77f6",
@@ -4303,7 +4586,11 @@
       "last_seen": "2026-11-05T23:02:33+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "SI·자동화",
+        "HW·기구"
+      ]
     },
     {
       "id": "d21634be6bed5bdcb7f4",
@@ -4324,7 +4611,11 @@
       "last_seen": "2026-11-05T23:02:33+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "SI·자동화",
+        "영업·사업"
+      ]
     },
     {
       "id": "54882c4ac39995b83c33",
@@ -4345,7 +4636,11 @@
       "last_seen": "2026-11-03T22:40:56+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "SI·자동화",
+        "HW·기구"
+      ]
     },
     {
       "id": "4bf456d27c06db9c31ae",
@@ -4366,7 +4661,10 @@
       "last_seen": "2026-11-06T22:46:57+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "관리·기타"
+      ]
     },
     {
       "id": "4dd4c78d59386a0ae425",
@@ -4387,7 +4685,10 @@
       "last_seen": "2026-11-21T23:16:17+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "HW·기구"
+      ]
     },
     {
       "id": "907af3b7924e093ba102",
@@ -4408,7 +4709,10 @@
       "last_seen": "2026-11-21T23:16:17+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "HW·기구"
+      ]
     },
     {
       "id": "75a5c02118420d002535",
@@ -4429,7 +4733,10 @@
       "last_seen": "2026-11-09T16:27:46+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "5104f3a1b57ee1003dad",
@@ -4441,13 +4748,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "HW·기구",
+      "role_tags": [
+        "HW·기구"
+      ],
       "career": "경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-03T06:32:55+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -4462,13 +4772,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-03T06:32:55+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -4483,13 +4796,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "SW·AI",
+      "role_tags": [
+        "SW·AI"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-03T06:32:55+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -4513,7 +4829,10 @@
       "last_seen": "2026-11-08T21:48:39+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "생산·품질"
+      ]
     },
     {
       "id": "a4e285310e3314129542",
@@ -4534,7 +4853,10 @@
       "last_seen": "2026-11-22T23:06:24+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "SI·자동화"
+      ]
     },
     {
       "id": "fe98d4ee145539bcce7e",
@@ -4555,7 +4877,10 @@
       "last_seen": "2026-11-05T23:02:33+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "생산·품질"
+      ]
     },
     {
       "id": "0ccf2369b1ceafb85d1d",
@@ -4576,7 +4901,10 @@
       "last_seen": "2026-11-17T17:41:15+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "관리·기타"
+      ]
     },
     {
       "id": "b32ede74757552daad8f",
@@ -4597,7 +4925,10 @@
       "last_seen": "2026-11-05T23:02:33+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "생산·품질"
+      ]
     },
     {
       "id": "05bc02dd48194008b678",
@@ -4618,7 +4949,10 @@
       "last_seen": "2026-11-30T00:07:18+09:00",
       "status": "진행",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 1,
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "16ad29425dfeafff0e4b",
@@ -4630,13 +4964,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "HW·기구",
+      "role_tags": [
+        "HW·기구"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-03T07:06:28+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -4651,13 +4988,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-03T16:24:33+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -4672,13 +5012,16 @@
       "region": "인천",
       "work_scope": "국내",
       "role": "SI·자동화",
+      "role_tags": [
+        "SI·자동화"
+      ],
       "career": "경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-04T16:06:12+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -4693,13 +5036,16 @@
       "region": "인천",
       "work_scope": "국내",
       "role": "SI·자동화",
+      "role_tags": [
+        "SI·자동화"
+      ],
       "career": "경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-04T16:06:12+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -4723,7 +5069,11 @@
       "last_seen": "2026-11-27T01:27:43+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "SI·자동화",
+        "HW·기구"
+      ]
     },
     {
       "id": "2bb573108d3c1a972052",
@@ -4735,17 +5085,20 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "유지보수·CS",
+      "role_tags": [
+        "유지보수·CS"
+      ],
       "career": "신입·경력",
       "deadline": "2027-01-03",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-04T16:06:12+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "2327c055dd1ba26e59c5",
@@ -4757,17 +5110,20 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "신입·경력",
       "deadline": "2027-01-03",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-04T16:06:12+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "ddd6ab11aed5c3514e1f",
@@ -4779,17 +5135,20 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "HW·기구",
+      "role_tags": [
+        "HW·기구"
+      ],
       "career": "신입·경력",
       "deadline": "2027-01-03",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-04T16:06:12+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "b6f0089f99523c032966",
@@ -4801,13 +5160,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-04T16:06:12+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -4822,13 +5184,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "SW·AI",
+      "role_tags": [
+        "SW·AI"
+      ],
       "career": "경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-04T16:06:12+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -4852,7 +5217,11 @@
       "last_seen": "2026-11-11T22:37:51+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "생산·품질",
+        "관리·기타"
+      ]
     },
     {
       "id": "ea286c203ae37fa810dc",
@@ -4863,7 +5232,7 @@
       "location": "미상",
       "region": "미상",
       "work_scope": "미상",
-      "role": "HW·기구",
+      "role": "생산·품질",
       "career": "신입",
       "deadline": null,
       "verification": "search_unverified",
@@ -4873,7 +5242,11 @@
       "last_seen": "2026-11-22T23:06:24+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "생산·품질",
+        "HW·기구"
+      ]
     },
     {
       "id": "ee6572790f7b8a67449e",
@@ -4894,7 +5267,10 @@
       "last_seen": "2026-11-22T23:06:24+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "영업·사업"
+      ]
     },
     {
       "id": "fc1e411393f6136f9e74",
@@ -4915,7 +5291,10 @@
       "last_seen": "2026-11-29T17:08:40+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "HW·기구"
+      ]
     },
     {
       "id": "3b2e15dc2297bcdfc170",
@@ -4927,13 +5306,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "생산·품질",
+      "role_tags": [
+        "생산·품질"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-06T16:30:10+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -4957,7 +5339,10 @@
       "last_seen": "2026-11-16T23:52:50+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "생산·품질"
+      ]
     },
     {
       "id": "e2171df46dc7c032b1db",
@@ -4978,7 +5363,10 @@
       "last_seen": "2026-11-28T17:34:52+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "영업·사업"
+      ]
     },
     {
       "id": "2764285fb4de97cb04cf",
@@ -4990,13 +5378,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-09T16:27:46+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -5011,13 +5402,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-10T16:53:58+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -5041,7 +5435,10 @@
       "last_seen": "2026-11-16T23:52:50+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "4c0fbb7ab96b44e84614",
@@ -5053,34 +5450,16 @@
       "region": "경북",
       "work_scope": "국내",
       "role": "HW·기구",
+      "role_tags": [
+        "HW·기구"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-10T16:53:58+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
-      "status": "확인필요",
-      "new": false,
-      "missing_streak": 0
-    },
-    {
-      "id": "c0e33e5a864e83701e35",
-      "company_id": "knrsystem",
-      "company": "케이엔알시스템",
-      "title": "2026년 각 부문(신입/경력) 모집",
-      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55522965&adsCategoryItem=effect_bold&",
-      "location": "미상",
-      "region": "미상",
-      "work_scope": "미상",
-      "role": "기타",
-      "career": "신입·경력",
-      "deadline": null,
-      "verification": "search_unverified",
-      "source": "사람인 기업별 공개 채용목록",
-      "other_sources": [],
-      "first_seen": "2026-11-10T16:53:58+09:00",
-      "last_seen": "2026-11-14T22:00:06+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -5095,13 +5474,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-10T23:24:18+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -5125,7 +5507,10 @@
       "last_seen": "2026-11-11T22:37:51+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "fe986e087e03d099b388",
@@ -5137,13 +5522,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "관리·기타",
+      "role_tags": [
+        "관리·기타"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-12T16:52:06+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -5158,17 +5546,20 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "경력",
       "deadline": "2026-12-13",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-13T16:28:49+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "d7f3ea9e1a926adb2121",
@@ -5180,17 +5571,20 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "유지보수·CS",
+      "role_tags": [
+        "유지보수·CS"
+      ],
       "career": "경력",
       "deadline": "2026-12-13",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-13T16:28:49+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "50d9e46585e21f10c84e",
@@ -5202,13 +5596,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "SI·자동화",
+      "role_tags": [
+        "SI·자동화"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-13T16:28:49+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -5223,13 +5620,16 @@
       "region": "경남",
       "work_scope": "국내",
       "role": "유지보수·CS",
+      "role_tags": [
+        "유지보수·CS"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-13T22:58:27+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -5253,7 +5653,11 @@
       "last_seen": "2026-11-16T23:52:50+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "SI·자동화",
+        "SW·AI"
+      ]
     },
     {
       "id": "f506c327d55c685372c3",
@@ -5274,7 +5678,11 @@
       "last_seen": "2026-11-16T23:52:50+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "SI·자동화",
+        "생산·품질"
+      ]
     },
     {
       "id": "80ac8d0cb8bb45346e73",
@@ -5295,7 +5703,11 @@
       "last_seen": "2026-11-16T23:52:50+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "SI·자동화",
+        "HW·기구"
+      ]
     },
     {
       "id": "2f944d9bda0718321050",
@@ -5316,7 +5728,10 @@
       "last_seen": "2026-11-16T23:52:50+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "c2243f6a0f4e6029c256",
@@ -5328,17 +5743,20 @@
       "region": "경기",
       "work_scope": "국내",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "경력",
       "deadline": "2027-01-15",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-16T16:28:37+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "12c1ca7fd95c2c224dd1",
@@ -5350,17 +5768,20 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "HW·기구",
+      "role_tags": [
+        "HW·기구"
+      ],
       "career": "신입·경력",
       "deadline": "2027-01-15",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-16T16:28:37+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "d8baa1115efaa19f1583",
@@ -5372,17 +5793,21 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "생산·품질",
+      "role_tags": [
+        "생산·품질",
+        "관리·기타"
+      ],
       "career": "신입·경력",
       "deadline": "2027-01-15",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-16T16:28:37+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "9391a8218a85719f03c1",
@@ -5394,17 +5819,21 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "생산·품질",
+      "role_tags": [
+        "생산·품질",
+        "관리·기타"
+      ],
       "career": "신입·경력",
       "deadline": "2027-01-15",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-16T16:28:37+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "d69d6331372c7e435f3f",
@@ -5416,17 +5845,20 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "생산·품질",
+      "role_tags": [
+        "생산·품질"
+      ],
       "career": "신입·경력",
       "deadline": "2027-01-15",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-16T16:28:37+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "1ac74a869d40e90c18b7",
@@ -5438,13 +5870,17 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "SI·자동화",
+      "role_tags": [
+        "SI·자동화",
+        "영업·사업"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-16T16:28:37+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -5459,17 +5895,20 @@
       "region": "경기",
       "work_scope": "국내",
       "role": "HW·기구",
+      "role_tags": [
+        "HW·기구"
+      ],
       "career": "신입·경력",
       "deadline": "2027-01-15",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-16T23:52:50+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "6c3180f30bfb6a3c0e60",
@@ -5481,13 +5920,16 @@
       "region": "해외",
       "work_scope": "해외",
       "role": "유지보수·CS",
+      "role_tags": [
+        "유지보수·CS"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-17T17:41:15+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -5501,14 +5943,17 @@
       "location": "미상",
       "region": "미상",
       "work_scope": "미상",
-      "role": "기타",
+      "role": "유지보수·CS",
+      "role_tags": [
+        "유지보수·CS"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-18T00:32:10+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -5523,13 +5968,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -5544,13 +5992,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -5565,13 +6016,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -5586,13 +6040,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -5607,13 +6064,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -5628,13 +6088,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -5649,13 +6112,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "SW·AI",
+      "role_tags": [
+        "SW·AI"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -5670,13 +6136,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "SW·AI",
+      "role_tags": [
+        "SW·AI"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -5691,13 +6160,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -5721,7 +6193,10 @@
       "last_seen": "2026-11-25T02:00:04+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 10
+      "missing_streak": 11,
+      "role_tags": [
+        "HW·기구"
+      ]
     },
     {
       "id": "96de3e544c749de68608",
@@ -5742,29 +6217,35 @@
       "last_seen": "2026-11-18T17:04:31+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 23
+      "missing_streak": 24,
+      "role_tags": [
+        "관리·기타"
+      ]
     },
     {
       "id": "153796d03bb51213e7ff",
       "company_id": "curexo",
       "company": "큐렉소",
       "title": "의료로봇 SW개발 담당연구원 모집",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50388142?Oem_Code=C1&sc=225",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50388142?Oem_Code=C1&PageGbn=ST&sc=225",
       "location": "서울",
       "region": "서울",
       "work_scope": "국내",
       "role": "기타",
-      "career": "경력",
+      "role_tags": [
+        "기타"
+      ],
+      "career": "신입·경력",
       "deadline": "2026-12-18",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-19T00:10:12+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "7bc18a6ec44cb9b7c8dd",
@@ -5776,17 +6257,20 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "유지보수·CS",
+      "role_tags": [
+        "유지보수·CS"
+      ],
       "career": "신입·경력",
       "deadline": "2026-12-18",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "4a14fd974ecd650adec0",
@@ -5807,7 +6291,11 @@
       "last_seen": "2026-11-29T17:08:40+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "생산·품질",
+        "관리·기타"
+      ]
     },
     {
       "id": "edc61e2d5ab922721b32",
@@ -5828,7 +6316,10 @@
       "last_seen": "2026-11-29T17:08:40+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "SW·AI"
+      ]
     },
     {
       "id": "77fb162210aa3b04869a",
@@ -5849,7 +6340,10 @@
       "last_seen": "2026-11-29T17:08:40+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "ac75b0cc6cbb9bdddf11",
@@ -5861,13 +6355,16 @@
       "region": "경기",
       "work_scope": "국내",
       "role": "SW·AI",
+      "role_tags": [
+        "SW·AI"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official_unverified",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -5882,13 +6379,16 @@
       "region": "경기",
       "work_scope": "국내",
       "role": "SW·AI",
+      "role_tags": [
+        "SW·AI"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official_unverified",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-18T17:04:31+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -5903,17 +6403,20 @@
       "region": "경기",
       "work_scope": "국내",
       "role": "HW·기구",
+      "role_tags": [
+        "HW·기구"
+      ],
       "career": "신입·경력",
       "deadline": "2027-01-15",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-19T00:10:12+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "737faf42581605fc7269",
@@ -5934,7 +6437,11 @@
       "last_seen": "2026-11-22T23:06:24+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 14
+      "missing_streak": 15,
+      "role_tags": [
+        "SW·AI",
+        "생산·품질"
+      ]
     },
     {
       "id": "58994488e858202a4dca",
@@ -5945,39 +6452,20 @@
       "location": "인천",
       "region": "인천",
       "work_scope": "국내",
-      "role": "기타",
+      "role": "유지보수·CS",
+      "role_tags": [
+        "유지보수·CS"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-19T17:10:59+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
-    },
-    {
-      "id": "238c0641c18fb4904045",
-      "company_id": "curexo",
-      "company": "큐렉소",
-      "title": "의료로봇 SW개발 담당연구원 모집",
-      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50388142?Oem_Code=C1&PageGbn=ST&sc=225",
-      "location": "서울",
-      "region": "서울",
-      "work_scope": "국내",
-      "role": "기타",
-      "career": "신입·경력",
-      "deadline": "2026-12-18",
-      "verification": "search_unverified",
-      "source": "잡코리아 기업별 공개 채용목록",
-      "other_sources": [],
-      "first_seen": "2026-11-19T17:10:59+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
-      "status": "확인필요",
-      "new": false,
-      "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
     },
     {
       "id": "505d3ab1e363bcb89514",
@@ -5988,18 +6476,21 @@
       "location": "경기",
       "region": "경기",
       "work_scope": "국내",
-      "role": "기타",
+      "role": "유지보수·CS",
+      "role_tags": [
+        "유지보수·CS"
+      ],
       "career": "신입·경력",
       "deadline": "2027-01-19",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-20T16:54:04+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "e185f469a8361c22c261",
@@ -6011,17 +6502,20 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "신입·경력",
       "deadline": "2027-01-19",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-20T16:54:04+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "371e16b2a28eb5a35ebb",
@@ -6033,17 +6527,20 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "신입·경력",
       "deadline": "2027-01-19",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-20T16:54:04+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "5f63e430db9a0aed4773",
@@ -6055,17 +6552,21 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "생산·품질",
+      "role_tags": [
+        "생산·품질",
+        "관리·기타"
+      ],
       "career": "신입·경력",
       "deadline": "2027-01-19",
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-20T16:54:04+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-30T00:07:18+09:00"
+      "status_checked_at": "2026-11-30T16:12:55+09:00"
     },
     {
       "id": "00a8bb6bba2e2f5759ab",
@@ -6077,13 +6578,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "SW·AI",
+      "role_tags": [
+        "SW·AI"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-21T16:52:42+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6098,13 +6602,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-21T16:52:42+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6119,13 +6626,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-22T16:38:38+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6140,13 +6650,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-22T16:38:38+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6161,13 +6674,17 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "SW·AI",
+      "role_tags": [
+        "SW·AI",
+        "생산·품질"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-23T17:26:57+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -6182,13 +6699,16 @@
       "region": "경기",
       "work_scope": "국내",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official_unverified",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-23T17:26:57+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6202,14 +6722,17 @@
       "location": "미상",
       "region": "미상",
       "work_scope": "미상",
-      "role": "기타",
+      "role": "SW·AI",
+      "role_tags": [
+        "SW·AI"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-24T02:28:54+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6224,13 +6747,16 @@
       "region": "인천",
       "work_scope": "국내",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-24T19:34:06+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6254,7 +6780,10 @@
       "last_seen": "2026-11-26T01:51:23+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "SW·AI"
+      ]
     },
     {
       "id": "1e68760a7b70d241b018",
@@ -6266,13 +6795,16 @@
       "region": "인천",
       "work_scope": "국내",
       "role": "HW·기구",
+      "role_tags": [
+        "HW·기구"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-24T19:34:06+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6287,13 +6819,16 @@
       "region": "경북",
       "work_scope": "국내",
       "role": "관리·기타",
+      "role_tags": [
+        "관리·기타"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-24T19:34:06+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6308,13 +6843,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "HW·기구",
+      "role_tags": [
+        "HW·기구"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-24T19:34:06+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6329,13 +6867,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "HW·기구",
+      "role_tags": [
+        "HW·기구"
+      ],
       "career": "경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-24T19:34:06+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6349,14 +6890,17 @@
       "location": "미상",
       "region": "미상",
       "work_scope": "미상",
-      "role": "기타",
+      "role": "유지보수·CS",
+      "role_tags": [
+        "유지보수·CS"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-24T19:34:06+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6371,13 +6915,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "SW·AI",
+      "role_tags": [
+        "SW·AI"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "official",
       "source": "공식 채용페이지",
       "other_sources": [],
       "first_seen": "2026-11-25T18:24:05+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "진행",
       "new": false,
       "missing_streak": 0
@@ -6392,13 +6939,16 @@
       "region": "경기",
       "work_scope": "국내",
       "role": "영업·사업",
+      "role_tags": [
+        "영업·사업"
+      ],
       "career": "경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-25T18:24:05+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6413,13 +6963,16 @@
       "region": "경기",
       "work_scope": "국내",
       "role": "관리·기타",
+      "role_tags": [
+        "관리·기타"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-25T18:24:05+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6434,13 +6987,16 @@
       "region": "경기",
       "work_scope": "국내",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-25T18:24:05+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6455,13 +7011,16 @@
       "region": "경기",
       "work_scope": "국내",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-25T18:24:05+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6476,13 +7035,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-25T18:24:05+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6497,13 +7059,16 @@
       "region": "서울",
       "work_scope": "국내",
       "role": "생산·품질",
+      "role_tags": [
+        "생산·품질"
+      ],
       "career": "신입·경력",
       "deadline": null,
       "verification": "search_unverified",
       "source": "잡코리아 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-25T18:24:05+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6518,13 +7083,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "생산·품질",
+      "role_tags": [
+        "생산·품질"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-25T18:24:05+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6538,14 +7106,17 @@
       "location": "미상",
       "region": "미상",
       "work_scope": "미상",
-      "role": "기타",
+      "role": "유지보수·CS",
+      "role_tags": [
+        "유지보수·CS"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-26T18:01:54+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6560,13 +7131,16 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-27T01:27:43+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6580,7 +7154,7 @@
       "location": "미상",
       "region": "미상",
       "work_scope": "미상",
-      "role": "HW·기구",
+      "role": "생산·품질",
       "career": "미상",
       "deadline": null,
       "verification": "search_unverified",
@@ -6590,7 +7164,11 @@
       "last_seen": "2026-11-30T00:07:18+09:00",
       "status": "확인필요",
       "new": false,
-      "missing_streak": 0
+      "missing_streak": 0,
+      "role_tags": [
+        "생산·품질",
+        "HW·기구"
+      ]
     },
     {
       "id": "c22a0c79195d1bcdccaa",
@@ -6602,13 +7180,88 @@
       "region": "미상",
       "work_scope": "미상",
       "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
       "career": "미상",
       "deadline": null,
       "verification": "search_unverified",
       "source": "사람인 기업별 공개 채용목록",
       "other_sources": [],
       "first_seen": "2026-11-29T00:05:48+09:00",
-      "last_seen": "2026-11-30T00:07:18+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
+      "status": "확인필요",
+      "new": false,
+      "missing_streak": 0
+    },
+    {
+      "id": "7d2defc627a35ed2ca2c",
+      "company_id": "knrsystem",
+      "company": "케이엔알시스템",
+      "title": "시험·품질문서 관리 담당자 채용",
+      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?view_type=list&rec_idx=55707044",
+      "location": "미상",
+      "region": "미상",
+      "work_scope": "미상",
+      "role": "생산·품질",
+      "role_tags": [
+        "생산·품질"
+      ],
+      "career": "미상",
+      "deadline": null,
+      "verification": "search_unverified",
+      "source": "사람인 기업별 공개 채용목록",
+      "other_sources": [],
+      "first_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
+      "status": "확인필요",
+      "new": false,
+      "missing_streak": 0
+    },
+    {
+      "id": "4a4f840f2e1aceaacfd7",
+      "company_id": "hlrobotics",
+      "company": "에이치엘로보틱스",
+      "title": "'자율주행로봇 현장 운영요원' 계약직 채용 new",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50452206?Oem_Code=C1&PageGbn=ST&sc=225",
+      "location": "서울",
+      "region": "서울",
+      "work_scope": "국내",
+      "role": "유지보수·CS",
+      "role_tags": [
+        "유지보수·CS"
+      ],
+      "career": "신입·경력",
+      "deadline": null,
+      "verification": "search_unverified",
+      "source": "잡코리아 기업별 공개 채용목록",
+      "other_sources": [],
+      "first_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
+      "status": "확인필요",
+      "new": false,
+      "missing_streak": 0
+    },
+    {
+      "id": "4dd45453a1717e7b271a",
+      "company_id": "hlrobotics",
+      "company": "에이치엘로보틱스",
+      "title": "'자율주행로봇 시스템 평가' 계약직 채용 new",
+      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50451953?Oem_Code=C1&PageGbn=ST&sc=225",
+      "location": "경기",
+      "region": "경기",
+      "work_scope": "국내",
+      "role": "기타",
+      "role_tags": [
+        "기타"
+      ],
+      "career": "신입",
+      "deadline": null,
+      "verification": "search_unverified",
+      "source": "잡코리아 기업별 공개 채용목록",
+      "other_sources": [],
+      "first_seen": "2026-11-30T16:12:55+09:00",
+      "last_seen": "2026-11-30T16:12:55+09:00",
       "status": "확인필요",
       "new": false,
       "missing_streak": 0
@@ -6633,7 +7286,10 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-21T23:16:17+09:00"
+      "status_checked_at": "2026-11-21T23:16:17+09:00",
+      "role_tags": [
+        "생산·품질"
+      ]
     },
     {
       "id": "d6de01a7a3a7161ff7fe",
@@ -6655,7 +7311,10 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-20T23:56:22+09:00"
+      "status_checked_at": "2026-11-20T23:56:22+09:00",
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "ffa95f183cc65b78fba2",
@@ -6678,7 +7337,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-18T17:04:31+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "7fc6909cc1797cf928bf",
@@ -6700,7 +7362,10 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-17T17:41:15+09:00"
+      "status_checked_at": "2026-11-17T17:41:15+09:00",
+      "role_tags": [
+        "영업·사업"
+      ]
     },
     {
       "id": "4a8dea46c3fb81f3a96f",
@@ -6722,7 +7387,10 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-14T22:00:06+09:00"
+      "status_checked_at": "2026-11-14T22:00:06+09:00",
+      "role_tags": [
+        "HW·기구"
+      ]
     },
     {
       "id": "c50f2458c90aeed17d6e",
@@ -6744,7 +7412,10 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-14T22:00:06+09:00"
+      "status_checked_at": "2026-11-14T22:00:06+09:00",
+      "role_tags": [
+        "생산·품질"
+      ]
     },
     {
       "id": "618885d532d8f94c6b1d",
@@ -6766,7 +7437,11 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-14T22:00:06+09:00"
+      "status_checked_at": "2026-11-14T22:00:06+09:00",
+      "role_tags": [
+        "생산·품질",
+        "관리·기타"
+      ]
     },
     {
       "id": "8612753d107c34154379",
@@ -6788,7 +7463,11 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-14T22:00:06+09:00"
+      "status_checked_at": "2026-11-14T22:00:06+09:00",
+      "role_tags": [
+        "생산·품질",
+        "관리·기타"
+      ]
     },
     {
       "id": "bb515feb8b5e71d43afb",
@@ -6810,7 +7489,10 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-09T16:27:46+09:00"
+      "status_checked_at": "2026-11-09T16:27:46+09:00",
+      "role_tags": [
+        "영업·사업"
+      ]
     },
     {
       "id": "e7b65d7aeafc53c90eb0",
@@ -6832,7 +7514,10 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-09T16:27:46+09:00"
+      "status_checked_at": "2026-11-09T16:27:46+09:00",
+      "role_tags": [
+        "영업·사업"
+      ]
     },
     {
       "id": "083b8cd3e8cb424bf009",
@@ -6854,7 +7539,11 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-09T16:27:46+09:00"
+      "status_checked_at": "2026-11-09T16:27:46+09:00",
+      "role_tags": [
+        "생산·품질",
+        "관리·기타"
+      ]
     },
     {
       "id": "cd1ca9ee7671871b82c4",
@@ -6876,7 +7565,10 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-09T16:27:46+09:00"
+      "status_checked_at": "2026-11-09T16:27:46+09:00",
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "7178df40e574f4dec5ea",
@@ -6898,7 +7590,10 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-09T16:27:46+09:00"
+      "status_checked_at": "2026-11-09T16:27:46+09:00",
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "e54d992572b1882ecee9",
@@ -6920,7 +7615,10 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-03T22:40:56+09:00"
+      "status_checked_at": "2026-11-03T22:40:56+09:00",
+      "role_tags": [
+        "HW·기구"
+      ]
     },
     {
       "id": "6442b02776478f8f8f27",
@@ -6942,7 +7640,10 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-01T16:00:23+09:00"
+      "status_checked_at": "2026-11-01T16:00:23+09:00",
+      "role_tags": [
+        "영업·사업"
+      ]
     },
     {
       "id": "149de1e8473bd70333ab",
@@ -6965,7 +7666,10 @@
       "new": false,
       "missing_streak": 0,
       "status_evidence": "잡코리아 상세페이지 마감 문구",
-      "status_checked_at": "2026-10-31T09:20:54+09:00"
+      "status_checked_at": "2026-10-31T09:20:54+09:00",
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "e122f3fe60f3f80829a1",
@@ -6988,7 +7692,10 @@
       "new": false,
       "missing_streak": 0,
       "status_evidence": "잡코리아 상세페이지 마감 문구",
-      "status_checked_at": "2026-10-31T09:20:54+09:00"
+      "status_checked_at": "2026-10-31T09:20:54+09:00",
+      "role_tags": [
+        "유지보수·CS"
+      ]
     },
     {
       "id": "5d43838f86d0a968e05f",
@@ -7011,7 +7718,10 @@
       "new": false,
       "missing_streak": 0,
       "status_evidence": "잡코리아 상세페이지 마감 문구",
-      "status_checked_at": "2026-10-31T09:20:54+09:00"
+      "status_checked_at": "2026-10-31T09:20:54+09:00",
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "f8a502f57a65da95911f",
@@ -7034,7 +7744,10 @@
       "new": false,
       "missing_streak": 0,
       "status_evidence": "사용자 제공 잡코리아 공고 화면: 마감 안내 및 접수기간(2026.08.31~2026.10.30)",
-      "status_checked_at": "2026-10-31T08:26:00+09:00"
+      "status_checked_at": "2026-10-31T08:26:00+09:00",
+      "role_tags": [
+        "유지보수·CS"
+      ]
     },
     {
       "id": "4e01bf38e226d12f3454",
@@ -7057,7 +7770,10 @@
       "new": false,
       "missing_streak": 0,
       "status_evidence": "잡코리아 상세페이지 마감 문구",
-      "status_checked_at": "2026-10-31T09:20:54+09:00"
+      "status_checked_at": "2026-10-31T09:20:54+09:00",
+      "role_tags": [
+        "영업·사업"
+      ]
     },
     {
       "id": "1446c2897117fd995761",
@@ -7080,7 +7796,10 @@
       "new": false,
       "missing_streak": 0,
       "status_evidence": "잡코리아 상세페이지 마감 문구",
-      "status_checked_at": "2026-10-31T09:20:54+09:00"
+      "status_checked_at": "2026-10-31T09:20:54+09:00",
+      "role_tags": [
+        "HW·기구"
+      ]
     },
     {
       "id": "c487ff4371ee543449a3",
@@ -7103,7 +7822,10 @@
       "new": false,
       "missing_streak": 0,
       "status_evidence": "잡코리아 상세페이지 마감 문구",
-      "status_checked_at": "2026-10-31T09:20:54+09:00"
+      "status_checked_at": "2026-10-31T09:20:54+09:00",
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "fe9554efc5b35b611150",
@@ -7126,7 +7848,10 @@
       "new": false,
       "missing_streak": 0,
       "status_evidence": "잡코리아 상세페이지 마감 문구",
-      "status_checked_at": "2026-10-31T09:20:54+09:00"
+      "status_checked_at": "2026-10-31T09:20:54+09:00",
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "60ee957a6a5070b3f3db",
@@ -7149,7 +7874,10 @@
       "new": false,
       "missing_streak": 0,
       "status_evidence": "잡코리아 상세페이지 마감 문구",
-      "status_checked_at": "2026-10-31T09:20:54+09:00"
+      "status_checked_at": "2026-10-31T09:20:54+09:00",
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "e37f53b49cbecf1d0737",
@@ -7172,7 +7900,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-18T17:04:31+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "196a6477be04320f75fc",
@@ -7195,7 +7926,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-18T17:04:31+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "8c5dff71e631005e945d",
@@ -7218,7 +7952,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-18T17:04:31+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "b08fc31be1a9a22e9074",
@@ -7240,7 +7977,10 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-08T21:48:39+09:00"
+      "status_checked_at": "2026-11-08T21:48:39+09:00",
+      "role_tags": [
+        "유지보수·CS"
+      ]
     },
     {
       "id": "95ad85349d4856aaf30b",
@@ -7262,7 +8002,10 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-08T21:48:39+09:00"
+      "status_checked_at": "2026-11-08T21:48:39+09:00",
+      "role_tags": [
+        "생산·품질"
+      ]
     },
     {
       "id": "f26f4c20f55b5d6c63b8",
@@ -7284,7 +8027,10 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-08T21:48:39+09:00"
+      "status_checked_at": "2026-11-08T21:48:39+09:00",
+      "role_tags": [
+        "영업·사업"
+      ]
     },
     {
       "id": "8680f8c8c79592bd57ff",
@@ -7306,7 +8052,12 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-08T21:48:39+09:00"
+      "status_checked_at": "2026-11-08T21:48:39+09:00",
+      "role_tags": [
+        "유지보수·CS",
+        "영업·사업",
+        "생산·품질"
+      ]
     },
     {
       "id": "daa5b7e279d914619db7",
@@ -7328,7 +8079,10 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-08T21:48:39+09:00"
+      "status_checked_at": "2026-11-08T21:48:39+09:00",
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "5e8ad2a079e7df2baa73",
@@ -7350,7 +8104,10 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-28T17:34:52+09:00"
+      "status_checked_at": "2026-11-28T17:34:52+09:00",
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "7205ef244c5315710847",
@@ -7373,7 +8130,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-27T18:17:51+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "관리·기타"
+      ]
     },
     {
       "id": "017f5595503ce4d56770",
@@ -7396,7 +8156,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-11T22:37:51+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "7fbdf4af553515a103c9",
@@ -7419,7 +8182,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-20T16:54:04+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "유지보수·CS"
+      ]
     },
     {
       "id": "ebedea3e62ed137f5b5b",
@@ -7442,7 +8208,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-18T17:04:31+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "8ba343fd88d39a4bf298",
@@ -7465,7 +8234,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-13T16:28:49+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "관리·기타"
+      ]
     },
     {
       "id": "5d83a822c071dd06fe44",
@@ -7488,7 +8260,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-13T16:28:49+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "관리·기타"
+      ]
     },
     {
       "id": "b955f4c4770d824f00dc",
@@ -7511,7 +8286,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-13T16:28:49+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "영업·사업"
+      ]
     },
     {
       "id": "574bdacb645d08066944",
@@ -7534,7 +8312,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-13T16:28:49+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "유지보수·CS"
+      ]
     },
     {
       "id": "e7a77ee88cf8a415ca7c",
@@ -7557,7 +8338,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-13T16:28:49+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "eb42cd4092347e83b5d8",
@@ -7579,7 +8363,10 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-11T22:37:51+09:00"
+      "status_checked_at": "2026-11-11T22:37:51+09:00",
+      "role_tags": [
+        "유지보수·CS"
+      ]
     },
     {
       "id": "3d79ddc19ea7b8a794a1",
@@ -7602,7 +8389,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-11T16:22:30+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "영업·사업"
+      ]
     },
     {
       "id": "76338985dac786f48545",
@@ -7625,7 +8415,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-11T16:22:30+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "영업·사업"
+      ]
     },
     {
       "id": "37481dfbf55d78da764a",
@@ -7648,7 +8441,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-11T16:22:30+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "영업·사업"
+      ]
     },
     {
       "id": "3adf3e78a8a9c512c308",
@@ -7671,7 +8467,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-16T16:28:37+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "dafdbae02ccd75aa3383",
@@ -7694,7 +8493,11 @@
       "new": false,
       "missing_streak": 0,
       "status_evidence": "잡코리아 상세페이지 마감 문구",
-      "status_checked_at": "2026-11-13T22:58:27+09:00"
+      "status_checked_at": "2026-11-13T22:58:27+09:00",
+      "role_tags": [
+        "생산·품질",
+        "관리·기타"
+      ]
     },
     {
       "id": "1d7e854e5c4fc39213a9",
@@ -7717,7 +8520,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-17T17:41:15+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "영업·사업"
+      ]
     },
     {
       "id": "f34384dfe23a6172bbe1",
@@ -7740,7 +8546,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-17T17:41:15+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "관리·기타"
+      ]
     },
     {
       "id": "caa649d64bb96a85c7b7",
@@ -7763,7 +8572,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-17T17:41:15+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "6fcbed2ccc1c7cfafdf1",
@@ -7774,7 +8586,7 @@
       "location": "경기",
       "region": "경기",
       "work_scope": "국내",
-      "role": "기타",
+      "role": "SW·AI",
       "career": "경력",
       "deadline": "2026-12-31",
       "verification": "search_unverified",
@@ -7786,7 +8598,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-17T17:41:15+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "SW·AI"
+      ]
     },
     {
       "id": "b9aab59839f1f8de1067",
@@ -7809,7 +8624,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-17T17:41:15+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "HW·기구"
+      ]
     },
     {
       "id": "dbea4f0dbd183915a8be",
@@ -7832,7 +8650,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-17T17:41:15+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "HW·기구"
+      ]
     },
     {
       "id": "fa2142a8b357dd73b9dd",
@@ -7855,7 +8676,10 @@
       "new": false,
       "missing_streak": 0,
       "status_checked_at": "2026-11-25T18:24:05+09:00",
-      "status_evidence": "잡코리아 상세페이지 마감 문구"
+      "status_evidence": "잡코리아 상세페이지 마감 문구",
+      "role_tags": [
+        "HW·기구"
+      ]
     },
     {
       "id": "99312af42652384117b7",
@@ -7877,7 +8701,10 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-29T17:08:40+09:00"
+      "status_checked_at": "2026-11-29T17:08:40+09:00",
+      "role_tags": [
+        "기타"
+      ]
     },
     {
       "id": "1ac25e00dccee9c779b7",
@@ -7899,7 +8726,10 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-29T17:08:40+09:00"
+      "status_checked_at": "2026-11-29T17:08:40+09:00",
+      "role_tags": [
+        "SW·AI"
+      ]
     },
     {
       "id": "631ee60639b4a03d530d",
@@ -7921,10 +8751,20 @@
       "status": "마감",
       "new": false,
       "missing_streak": 0,
-      "status_checked_at": "2026-11-29T17:08:40+09:00"
+      "status_checked_at": "2026-11-29T17:08:40+09:00",
+      "role_tags": [
+        "생산·품질"
+      ]
     }
   ],
   "history": [
+    {
+      "time": "2026-11-30T16:12:55+09:00",
+      "jobs_official": 64,
+      "success": 6,
+      "limited": 41,
+      "failed": 3
+    },
     {
       "time": "2026-11-30T00:07:18+09:00",
       "jobs_official": 64,
@@ -8123,13 +8963,6 @@
     },
     {
       "time": "2026-11-15T22:28:48+09:00",
-      "jobs_official": 54,
-      "success": 4,
-      "limited": 43,
-      "failed": 3
-    },
-    {
-      "time": "2026-11-15T16:22:11+09:00",
       "jobs_official": 54,
       "success": 4,
       "limited": 43,
