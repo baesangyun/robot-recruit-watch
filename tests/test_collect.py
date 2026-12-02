@@ -873,3 +873,38 @@ def test_manager_pat_reused_for_multiple_saves_without_persistence():
     assert "sessionStorage" not in js
     assert "indexedDB" not in js
     assert "토큰은 현재 페이지에서만 유지" in html
+
+
+def test_investment_relationship_labels_and_source_data_are_consistent():
+    """Investor / parent / subsidiary labels must agree in seed and roster."""
+    roster=json.loads(ROSTER_FILE.read_text(encoding="utf-8"))
+    root=ROSTER_FILE.parent / "docs"
+    seed=json.loads((root/"seed.js").read_text(encoding="utf-8").split("window.ROBOT_WATCH_SEED = ",1)[1].strip().rstrip(";"))
+    companies={row["id"]:row for row in roster}
+    cached={row["id"]:row for row in seed["companies"]}
+    assert len(companies)==len(cached)==52
+    expected={
+        "hlrobotics":"subsidiary",
+        "bear":"subsidiary",
+        "rainbow":"controlling",
+        "robostar":"controlling",
+        "lsthirautech":"controlling",
+        "robocon":"mixed",
+    }
+    for id,kind in expected.items():
+        assert companies[id]["investment_relation_type"]==kind
+    assert companies["hlrobotics"]["investors"]=="HL홀딩스"
+    assert "100%" in companies["hlrobotics"]["investment_relation"]
+    assert "펀드" in companies["robocon"]["investment_relation"]
+    assert "전환사채" in companies["neuromeka"]["investment_relation"]
+    assert companies["lsthirautech"]["name"]=="엘에스티라유텍"
+    assert "LS티라유텍" in companies["lsthirautech"]["display_name"]
+    for row in companies.values():
+        assert row["id"] in cached
+        for key in ("name","url","adapter","investors","investment_relation","investment_relation_type","investment_source_url","display_name"):
+            assert row.get(key)==cached[row["id"]].get(key), (row["id"],key)
+    ui=(root/"app.js").read_text(encoding="utf-8")
+    collector=(ROSTER_FILE.parent/"crawler"/"collect.py").read_text(encoding="utf-8")
+    assert "모회사" in ui and "최대주주" in ui and "투자 관계" in ui
+    assert "c.display_name||c.name" in ui
+    assert "'investment_relation_type':company.get(" in collector
