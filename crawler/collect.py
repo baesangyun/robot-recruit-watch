@@ -956,6 +956,8 @@ def run(*, with_search: bool = True, session: requests.Session | None = None) ->
             'adapter':company['adapter'],'status':status,'detail':detail,
             'monitor_status':company.get("monitor_status","active"),
             'investors':company.get('investors',''),
+            'display_name':company.get('display_name',''),
+            'investment_relation_type':company.get('investment_relation_type',''),
             'investment_relation':company.get('investment_relation',''),
             'investment_source_url':company.get('investment_source_url'),
             'size_evidence_url':company.get('size_evidence_url'),

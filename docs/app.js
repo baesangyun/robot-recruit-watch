@@ -181,13 +181,16 @@
     $('prev-page').disabled=state.page===1; $('next-page').disabled=state.page===totalPages;
   }
   function renderCompanies(){
-    const list=[...(state.data.companies||[])].filter(c=>c.name.toLocaleLowerCase('ko').includes(state.companyTerm.toLocaleLowerCase('ko')));
+    const list=[...(state.data.companies||[])].filter(c=>(c.name+' '+(c.display_name||'')).toLocaleLowerCase('ko').includes(state.companyTerm.toLocaleLowerCase('ko')));
     // 기본: 분류(기업 유형) 내림차순 → 동일 분류 기업명 내림차순
     list.sort((a,b)=>(b.group||'').localeCompare(a.group||'','ko')||b.name.localeCompare(a.name,'ko'));
     const rows=list.map(c=>{
       const tr=el('tr');
-      const name=el('div',{class:'source-name',text:c.name});
-      if(c.investors)name.append(el('div',{class:'source-sub',text:'투자: '+c.investors}));
+      const name=el('div',{class:'source-name',text:c.display_name||c.name});
+      const relationLabels={subsidiary:'모회사',controlling:'최대주주',mixed:'투자 관계',investment:'투자'};
+      const relationLabel=relationLabels[c.investment_relation_type]||'투자';
+      if(c.investors)name.append(el('div',{class:'source-sub',text:relationLabel+': '+c.investors}));
+      if(c.investment_relation)name.append(el('div',{class:'source-hint',text:c.investment_relation}));
       if(c.focus)name.append(el('div',{class:'source-hint',text:'관심 분야: '+c.focus}));
       tr.append(td(name));
       const category=el('div',{},[el('span',{text:c.group||'—'})]);
@@ -215,7 +218,7 @@
         links.append(el('a',{class:'source-link',href:u,target:'_blank',rel:'noopener noreferrer',text:label}));
       }
       if(c.alternative_careers_url){const alt=safelyOpen(c.alternative_careers_url);if(alt)links.append(el('a',{class:'source-link',href:alt,target:'_blank',rel:'noopener noreferrer',text:'대체 채용목록 ↗'}));}
-      if(c.investors&&c.investment_source_url){const u=safelyOpen(c.investment_source_url);if(u)links.append(el('a',{class:'board-link',href:u,title:c.investment_relation,target:'_blank',rel:'noopener noreferrer',text:'투자 근거 ↗'}));}
+      if(c.investors&&c.investment_source_url){const u=safelyOpen(c.investment_source_url);if(u)links.append(el('a',{class:'board-link',href:u,title:c.investment_relation,target:'_blank',rel:'noopener noreferrer',text:(c.investment_relation_type==='subsidiary'||c.investment_relation_type==='controlling'?'관계 근거 ↗':'투자 근거 ↗')}));}
       if(c.size_evidence_url){const u=safelyOpen(c.size_evidence_url);if(u)links.append(el('a',{class:'board-link',href:u,target:'_blank',rel:'noopener noreferrer',text:'중견기업 근거 ↗'}));}
       for(const site of Object.keys(c.portal_links||{})){
         const target=safelyOpen((c.portal_links||{})[site]);
