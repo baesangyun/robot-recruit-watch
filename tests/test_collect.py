@@ -912,26 +912,33 @@ def test_investment_relationship_labels_and_source_data_are_consistent():
     assert "'investment_relation_type':company.get(" in collector
 
 
-def test_major_shareholder_percent_and_date_are_present_in_roster_and_seed():
-    """Published equity percentages have an explicit reference date in both data views."""
+def test_all_investment_relations_have_referenced_percent_or_disclosure_status():
+    """All 16 investment-linked firms have dated disclosures; do not force historical values as current."""
     roster=json.loads(ROSTER_FILE.read_text(encoding="utf-8"))
     seed=json.loads((ROSTER_FILE.parent/"docs"/"seed.js").read_text(encoding="utf-8").split("window.ROBOT_WATCH_SEED = ",1)[1].strip().rstrip(";"))
     companies={x["id"]:x for x in roster}
     seeded={x["id"]:x for x in seed["companies"]}
-    expected={
-        "rainbow":("35.00%","2026-06-30"),
-        "robostar":("33.40%","2026-06-30"),
-        "lsthirautech":("32.00%","2026-09-30"),
-        "bear":("51%","2025년 경영권 확보 발표"),
-        "hlrobotics":("100%","2026년 공시"),
-    }
-    for id,(percent,date) in expected.items():
-        row=companies[id]
-        assert row["shareholding_percent"]==percent
-        assert row["shareholding_as_of"]==date
-        assert percent in row["investment_relation"]
-        assert date in row["investment_relation"] or (id in {"bear","hlrobotics"})
-        assert seeded[id]["shareholding_percent"]==percent
-        assert seeded[id]["shareholding_as_of"]==date
-        assert seeded[id]["investment_relation"]==row["investment_relation"]
-    assert "2026" in companies["robostar"]["investment_source_url"]
+    linked=[x for x in roster if x.get("investors")]
+    assert len(roster)==len(seeded)==52
+    assert len(linked)==16
+    for row in linked:
+        id=row["id"]
+        assert row.get("investment_relation")
+        assert row.get("shareholding_percent")
+        assert row.get("shareholding_as_of")
+        assert row.get("investment_source_url","").startswith("https://")
+        for key in ("shareholding_percent","shareholding_as_of","investment_relation","investment_source_url"):
+            assert row[key]==seeded[id][key], (id,key)
+    assert companies["rainbow"]["shareholding_percent"]=="35.00%"
+    assert companies["rainbow"]["shareholding_as_of"]=="2026-06-30"
+    assert companies["robostar"]["shareholding_percent"]=="33.40%"
+    assert "2026.08.14" in companies["robostar"]["investment_relation"]
+    assert companies["lsthirautech"]["shareholding_percent"].startswith("보통주 30.82%")
+    assert "1.05%" in companies["lsthirautech"]["investment_relation"]
+    assert companies["yuil"]["shareholding_percent"]=="13.10%"
+    assert "2024년 13.47%" in companies["yuil"]["investment_relation"]
+    assert companies["cmes"]["shareholding_percent"].startswith("SK텔레콤 6.47%")
+    assert companies["angel"]["shareholding_percent"]=="6.24%"
+    assert companies["robotis"]["shareholding_percent"]=="6.56%"
+    assert "34.92%" in companies["robocon"]["investment_relation"]
+    assert "실제 보유지분율 미확인" in companies["neuromeka"]["investment_relation"]
