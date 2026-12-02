@@ -910,3 +910,35 @@ def test_investment_relationship_labels_and_source_data_are_consistent():
     assert "모회사" in ui and "최대주주" in ui and "투자 관계" in ui
     assert "c.display_name||c.name" in ui
     assert "'investment_relation_type':company.get(" in collector
+
+
+def test_all_investment_relations_have_referenced_percent_or_disclosure_status():
+    """All 16 investment-linked firms have dated disclosures; do not force historical values as current."""
+    roster=json.loads(ROSTER_FILE.read_text(encoding="utf-8"))
+    seed=json.loads((ROSTER_FILE.parent/"docs"/"seed.js").read_text(encoding="utf-8").split("window.ROBOT_WATCH_SEED = ",1)[1].strip().rstrip(";"))
+    companies={x["id"]:x for x in roster}
+    seeded={x["id"]:x for x in seed["companies"]}
+    linked=[x for x in roster if x.get("investors")]
+    assert len(roster)==len(seeded)==52
+    assert len(linked)==16
+    for row in linked:
+        id=row["id"]
+        assert row.get("investment_relation")
+        assert row.get("shareholding_percent")
+        assert row.get("shareholding_as_of")
+        assert row.get("investment_source_url","").startswith("https://")
+        for key in ("shareholding_percent","shareholding_as_of","investment_relation","investment_source_url"):
+            assert row[key]==seeded[id][key], (id,key)
+    assert companies["rainbow"]["shareholding_percent"]=="35.00%"
+    assert companies["rainbow"]["shareholding_as_of"]=="2026-06-30"
+    assert companies["robostar"]["shareholding_percent"]=="33.40%"
+    assert "2026.08.14" in companies["robostar"]["investment_relation"]
+    assert companies["lsthirautech"]["shareholding_percent"].startswith("보통주 30.82%")
+    assert "1.05%" in companies["lsthirautech"]["investment_relation"]
+    assert companies["yuil"]["shareholding_percent"]=="13.10%"
+    assert "2024년 13.47%" in companies["yuil"]["investment_relation"]
+    assert companies["cmes"]["shareholding_percent"].startswith("SK텔레콤 6.47%")
+    assert companies["angel"]["shareholding_percent"]=="6.24%"
+    assert companies["robotis"]["shareholding_percent"]=="6.56%"
+    assert "34.92%" in companies["robocon"]["investment_relation"]
+    assert "실제 보유지분율 미확인" in companies["neuromeka"]["investment_relation"]
