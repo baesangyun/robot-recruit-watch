@@ -910,3 +910,28 @@ def test_investment_relationship_labels_and_source_data_are_consistent():
     assert "모회사" in ui and "최대주주" in ui and "투자 관계" in ui
     assert "c.display_name||c.name" in ui
     assert "'investment_relation_type':company.get(" in collector
+
+
+def test_major_shareholder_percent_and_date_are_present_in_roster_and_seed():
+    """Published equity percentages have an explicit reference date in both data views."""
+    roster=json.loads(ROSTER_FILE.read_text(encoding="utf-8"))
+    seed=json.loads((ROSTER_FILE.parent/"docs"/"seed.js").read_text(encoding="utf-8").split("window.ROBOT_WATCH_SEED = ",1)[1].strip().rstrip(";"))
+    companies={x["id"]:x for x in roster}
+    seeded={x["id"]:x for x in seed["companies"]}
+    expected={
+        "rainbow":("35.00%","2026-06-30"),
+        "robostar":("33.40%","2026-06-30"),
+        "lsthirautech":("32.00%","2026-09-30"),
+        "bear":("51%","2025년 경영권 확보 발표"),
+        "hlrobotics":("100%","2026년 공시"),
+    }
+    for id,(percent,date) in expected.items():
+        row=companies[id]
+        assert row["shareholding_percent"]==percent
+        assert row["shareholding_as_of"]==date
+        assert percent in row["investment_relation"]
+        assert date in row["investment_relation"] or (id in {"bear","hlrobotics"})
+        assert seeded[id]["shareholding_percent"]==percent
+        assert seeded[id]["shareholding_as_of"]==date
+        assert seeded[id]["investment_relation"]==row["investment_relation"]
+    assert "2026" in companies["robostar"]["investment_source_url"]
