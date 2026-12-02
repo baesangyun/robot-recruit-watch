@@ -57,9 +57,11 @@
     "url": "https://rainbow-robotics.com/채용/채용공고/",
     "adapter": "rainbow",
     "investors": "삼성전자",
-    "investment_relation": "삼성전자 최대주주·자회사 편입(2025년)",
+    "investment_relation": "삼성전자 최대주주(35.00%, 2026-06-30 기준)·자회사 편입",
+    "shareholding_as_of": "2026-06-30",
+    "shareholding_percent": "35.00%",
     "investment_relation_type": "controlling",
-    "investment_source_url": "https://www.etnews.com/20260529000199"
+    "investment_source_url": "https://kind.krx.co.kr/external/2026/08/14/002335/20260814008101/11012.htm"
   },
   {
     "id": "robotis",
@@ -95,6 +97,8 @@
     "adapter": "breezy",
     "investors": "LG전자",
     "investment_relation": "LG전자 지분 51% 확보·자회사 편입(2025년)",
+    "shareholding_as_of": "2025년 경영권 확보 발표",
+    "shareholding_percent": "51%",
     "investment_relation_type": "subsidiary",
     "investment_source_url": "https://www.lge.co.kr/story/newsroom/229297"
   },
@@ -151,9 +155,11 @@
     "alternative_careers_url": "https://www.jobkorea.co.kr/company/1671551/recruit",
     "notice": "공식 사이트에서 인증서 경고 시 우회하지 말고 대체 채용목록 이용",
     "investors": "LG전자",
-    "investment_relation": "LG전자 최대주주(지분 약 33.4%, 보도 당시 기준)",
+    "investment_relation": "LG전자 최대주주(33.40%, 2026-06-30 기준)",
+    "shareholding_as_of": "2026-06-30",
+    "shareholding_percent": "33.40%",
     "investment_relation_type": "controlling",
-    "investment_source_url": "https://www.etnews.com/20260529000199"
+    "investment_source_url": "https://kind.krx.co.kr/external/2026/08/14/002424/20260814006801/11012.htm"
   },
   {
     "id": "clobot",
@@ -410,10 +416,12 @@
     "url": "https://www.ls-thirautech.com/",
     "adapter": "landing",
     "investors": "LS ELECTRIC",
-    "investment_relation": "LS ELECTRIC 최대주주·사명 변경(2025년)",
+    "investment_relation": "LS ELECTRIC 최대주주(32.00%, 2026년 9월 분기보고서 기준)",
+    "shareholding_as_of": "2026-09-30",
+    "shareholding_percent": "32.00%",
     "investment_relation_type": "controlling",
     "display_name": "LS티라유텍 (엘에스티라유텍)",
-    "investment_source_url": "https://kind.krx.co.kr/external/2025/03/20/001796/20250317005632/70659.htm",
+    "investment_source_url": "https://samara.kr/disclosure/20261113000156",
     "listing_status": "상장",
     "focus": "AMR·자동화·기술지원"
   },
@@ -547,7 +555,9 @@
     "adapter": "landing",
     "focus": "AMR·필드엔지니어",
     "investors": "HL홀딩스",
-    "investment_relation": "HL홀딩스 100% 자회사(2026년 공시)",
+    "investment_relation": "HL홀딩스 지분 100% 자회사(2026년 공시)",
+    "shareholding_as_of": "2026년 공시",
+    "shareholding_percent": "100%",
     "investment_relation_type": "subsidiary",
     "investment_source_url": "https://kind.krx.co.kr/external/2026/03/18/002341/20260318010957/11011.htm",
     "alternative_careers_url": "https://www.jobkorea.co.kr/company/49468718/Recruit"
