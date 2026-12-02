@@ -270,7 +270,7 @@ window.ROBOT_WATCH_SEED = {
       "shareholding_as_of": "2026-06-30",
       "shareholding_percent": "33.40%",
       "investment_relation_type": "controlling",
-      "investment_source_url": "https://kind.krx.co.kr/external/2026/08/14/002424/20260814006801/11012.htm",
+      "investment_source_url": "https://kind.krx.co.kr/common/disclsviewer.do?acptno=20260814001848&method=search",
       "status": "미실행",
       "detail": "수집 대기",
       "checked_at": null,
