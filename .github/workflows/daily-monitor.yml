@@ -1,7 +1,7 @@
 # /**************************************************************
 #  * @name 로봇 채용 일일 수집 및 웹 배포
 #  * @file .github/workflows/daily-monitor.yml
-#  * @version v04
+#  * @version v05
 #  * @description 매일 KST 10:00·15:00 및 수동 실행 → 데이터 저장 → GitHub Pages 갱신
 #  * @author OpenAI ChatGPT
 #  * @date 2026-10-16
@@ -65,8 +65,31 @@ jobs:
           git add docs/data/jobs.json
           if ! git diff --cached --quiet; then
             git commit -m 'data: refresh robot recruitment feed [skip ci]'
-            git push origin HEAD:main
+            published=false
+            for attempt in 1 2 3; do
+              if git push origin HEAD:main; then
+                published=true
+                break
+              fi
+              echo "::warning::main changed during collection; refreshing before retry ${attempt}/3"
+              git fetch origin main
+              if ! git rebase origin/main; then
+                # A concurrent feed edit conflicts: keep newer remote data, not a stale crawl.
+                git rebase --abort
+                git reset --hard origin/main
+                echo "::warning::Concurrent recruitment feed update; stale snapshot discarded"
+                published=true
+                break
+              fi
+            done
+            if [ "$published" != true ]; then
+              echo "::error::Unable to publish collected recruitment data after 3 attempts"
+              exit 1
+            fi
           fi
+          # Publish the latest committed website/config, not a stale checkout.
+          git fetch origin main
+          git reset --hard origin/main
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload website artifact
