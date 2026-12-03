@@ -1065,3 +1065,16 @@ def test_v18_verified_company_portal_boards_cover_missing_official_sources():
     assert "/company-info/view-inner-recruit" in boards["higen"]["사람인"][0]
     assert "/company-info/view-inner-recruit" in boards["samhyeon"]["사람인"][0]
     assert "/company-info/view-inner-recruit" in boards["knrsystem"]["사람인"][0]
+
+
+def test_workflow_recovers_from_concurrent_code_or_feed_updates():
+    workflow=(ROSTER_FILE.parent/".github"/"workflows"/"daily-monitor.yml").read_text(encoding="utf-8")
+    assert "for attempt in 1 2 3; do" in workflow
+    assert "git fetch origin main" in workflow
+    assert "git rebase origin/main" in workflow
+    assert "git rebase --abort" in workflow
+    assert "git reset --hard origin/main" in workflow
+    assert "stale snapshot discarded" in workflow
+    assert "git push origin HEAD:main" in workflow
+    assert "git push --force" not in workflow
+    assert "cancel-in-progress: false" in workflow
