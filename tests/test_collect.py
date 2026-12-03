@@ -1046,3 +1046,22 @@ def test_v18_roster_board_adapters_and_safe_alternate_sources():
     assert 'valid_site(alternate,board)' in src
     assert 'return jobs, "제한"' in src
     assert 'False' in src.split("def scrape_public_imweb",1)[1].split("def parse_careers_team_listing",1)[0]
+
+
+def test_v18_verified_company_portal_boards_cover_missing_official_sources():
+    from crawler.portal_company import valid_site
+    root=ROSTER_FILE.parent
+    boards=json.loads((root/"board_company_pages.json").read_text(encoding="utf-8"))
+    roster={x["id"]:x for x in json.loads(ROSTER_FILE.read_text(encoding="utf-8"))}
+    added={"higen","neubility","vone","samickthk","samhyeon","knrsystem","future","robocare","raon"}
+    assert added.issubset(boards)
+    assert len(boards)>=18
+    for id in added:
+        assert id in roster
+        for platform, urls in boards[id].items():
+            assert platform in {"사람인","잡코리아","인크루트"}
+            assert urls and len(urls)==len(set(urls))
+            assert all(valid_site(url,platform) for url in urls)
+    assert "/company-info/view-inner-recruit" in boards["higen"]["사람인"][0]
+    assert "/company-info/view-inner-recruit" in boards["samhyeon"]["사람인"][0]
+    assert "/company-info/view-inner-recruit" in boards["knrsystem"]["사람인"][0]
