@@ -1,7 +1,7 @@
 # /**************************************************************
 #  * @name 국내 로봇기업 채용 자동수집기
 #  * @file crawler/collect.py
-#  * @version v17
+#  * @version v18
 #  * @description 공식 채용페이지/공개 공고 피드 수집, 신규·진행·마감 판정, 기업별 검사 기록
 #  * @author OpenAI ChatGPT
 #  * @date 2026-11-03
@@ -408,6 +408,110 @@ def parse_breezy(company: dict, payload) -> list[dict]:
     return out
 
 
+
+def parse_public_imweb_board(company: dict, html: str, base_url: str) -> tuple[list[dict], list[str]]:
+    """Extract *individual* public jobs from two verified Imweb-like career boards.
+
+    Neither site guarantees that all listed jobs are currently accepting applications.
+    Unmarked posts are therefore official but need verification (never auto-close on
+    absence). Only links present on the current page are accepted; no guessed IDs.
+    """
+    soup = BeautifulSoup(html, "html.parser")
+    host = (urllib.parse.urlsplit(base_url).hostname or "").lower()
+    adapter = company.get("adapter", "")
+    if adapter not in ("hl_imweb", "beyond_imweb"):
+        return [], []
+    out = {}
+    page_links = set()
+    for a in soup.select("a[href]"):
+        href = urllib.parse.urljoin(base_url, a.get("href", ""))
+        if not safe_link(href):
+            continue
+        parts = urllib.parse.urlsplit(href)
+        if (parts.hostname or "").lower() != host:
+            continue
+        query = urllib.parse.parse_qs(parts.query)
+        if adapter == "hl_imweb":
+            if parts.path.rstrip("/") != "/careers":
+                continue
+            if "idx" not in query:
+                if "page" in query and any(v.isdecimal() for v in query["page"]):
+                    page_links.add(href)
+                continue
+            if len(query["idx"]) != 1 or not query["idx"][0].isdecimal():
+                continue
+            url = urllib.parse.urlunsplit((parts.scheme, parts.netloc, "/careers/",
+                                           "idx=" + query["idx"][0] + "&bmode=view", ""))
+        else:
+            if not re.fullmatch(r"/\d{1,6}/?", parts.path) or parts.query:
+                continue
+            url = urllib.parse.urlunsplit((parts.scheme, parts.netloc,
+                                           parts.path.rstrip("/"), "", ""))
+        parent = a.find_parent(["tr", "article", "li"]) or a.parent
+        label = anchor_title(a)
+        context = tidy(parent.get_text(" ", strip=True))[:350] if parent else label
+        if adapter == "beyond_imweb" and len(label) < 5:
+            # Publicly verified numbered job pages; used only if the list links them.
+            known = {"/58": "로봇/SW 엔지니어 (석박사 연구원)",
+                     "/59": "SW Engineer", "/60": "Robotics/Mechanical Engineer"}
+            label = known.get(parts.path.rstrip("/"), label)
+        if not HIRE_HINT.search(label):
+            # Board link may have a generic 'view' label with the title in its row.
+            label = next((tidy(x.get_text(" ", strip=True)) for x in
+                          parent.select("h3,h4,.title,.subject") if HIRE_HINT.search(x.get_text(" ",strip=True))), label) if parent else label
+        if not HIRE_HINT.search(label) or NOT_JOB.search(label):
+            continue
+        if re.search(r"마감|종료|closed", context, re.I) and not re.search(r"접수중|모집중", context):
+            continue
+        job = base_job(company, label[:115], url, detail=context)
+        if not re.search(r"접수\s*중|모집\s*중|채용\s*중", context):
+            job["verification"] = "official_unverified"
+            job["status"] = "확인필요"
+        out[job["id"]] = job
+    # Page links are candidates for additional discovery, never proof of completeness.
+    return list(out.values())[:MAX_JOBS_PER_SOURCE], sorted(page_links)
+
+
+def scrape_public_imweb(session: requests.Session, company: dict, response: requests.Response) -> tuple[list[dict], str, str, bool]:
+    jobs, page_links = parse_public_imweb_board(company, response.text, response.url)
+    # HL's archived public board has pagination; sample linked pages conservatively.
+    # Even after successful fetches, do not assert that we inspected every page.
+    if company.get("adapter") == "hl_imweb":
+        for link in page_links[:6]:
+            try:
+                more = fetch(session, link)
+                extra, _ = parse_public_imweb_board(company, more.text, more.url)
+                jobs = list({j["id"]: j for j in jobs + extra}.values())[:MAX_JOBS_PER_SOURCE]
+            except (requests.RequestException, ValueError):
+                LOG.warning("Partial HL Robotics careers pagination: %s", link)
+    if jobs:
+        return jobs, "제한", f"공식 채용 게시글 {len(jobs)}건 판독 · 접수 여부/전체 페이지 추가 확인 필요", False
+    return [], "제한", "공식 채용 게시판 접속 · 채용글 자동 판독 0건(채용 없음으로 확정 불가)", False
+
+
+def parse_careers_team_listing(company: dict, html: str, base_url: str) -> tuple[list[dict], bool]:
+    """Read visible careers.team listings only; a JS shell is not a proven empty board."""
+    soup = BeautifulSoup(html, "html.parser")
+    visible = tidy(soup.get_text(" ", strip=True))
+    if re.search(r"There are currently no open job vacancies|현재 진행 중인 채용 공고가 없습니다", visible, re.I):
+        return [], True
+    found = {}
+    host = (urllib.parse.urlsplit(base_url).hostname or "").lower()
+    for a in soup.select("a[href]"):
+        url = urllib.parse.urljoin(base_url, a["href"])
+        parts = urllib.parse.urlsplit(url)
+        if parts.hostname != host or not re.search(r"/job-descriptions/[^/?#]+", parts.path):
+            continue
+        title = anchor_title(a)
+        if len(title) < 5 or NOT_JOB.search(title):
+            continue
+        job = base_job(company, title, url)
+        # Publicly rendered descriptions may be archives; status still needs evidence.
+        job["verification"] = "official_unverified"
+        job["status"] = "확인필요"
+        found[job["id"]] = job
+    return list(found.values())[:MAX_JOBS_PER_SOURCE], False
+
 def scrape_official(session: requests.Session, company: dict) -> tuple[list[dict], str, str, bool]:
     adapter, url = company.get("adapter", "search"), company.get("url")
     if not url:
@@ -419,6 +523,15 @@ def scrape_official(session: requests.Session, company: dict) -> tuple[list[dict
             data = parse_breezy(company, response.json())
             return data, "성공", "공개 공고 JSON 확인", True
         response = fetch(session, url)
+        if adapter in ("hl_imweb", "beyond_imweb"):
+            return scrape_public_imweb(session, company, response)
+        if adapter == "careers_team":
+            postings, definitive_empty = parse_careers_team_listing(company, response.text, response.url)
+            if postings or definitive_empty:
+                return postings, "성공" if definitive_empty else "제한", (
+                    "공식 목록 공고 0건 명시" if definitive_empty else
+                    f"공식 채용글 {len(postings)}건 판독 · 접수 여부 확인 필요"), definitive_empty
+            return [], "제한", "채용목록 동적 렌더링 등으로 판독 불가", False
         if adapter in FIND_PATTERNS:
             jobs, definitive_empty = parse_listing(company, response.text, response.url)
             if adapter == "angel" and jobs:
@@ -912,9 +1025,14 @@ def run(*, with_search: bool = True, session: requests.Session | None = None) ->
         local.headers.update(session.headers)
         found=[]; notes={}; saramin_pages=[]
         for board in BOARD_SITES:
-            from crawler.portal_company import portal_company_page_candidates
+            from crawler.portal_company import portal_company_page_candidates, valid_site
             observations=[]
-            for page in (company_board_pages.get(company['id']) or {}).get(board,[])[:2]:
+            pages=list((company_board_pages.get(company['id']) or {}).get(board,[])[:2])
+            # Automatically use a verified company-specific backup listing where possible.
+            alternate=(company.get("alternative_careers_url") or "").strip()
+            if alternate and valid_site(alternate,board) and alternate not in pages:
+                pages.append(alternate)
+            for page in pages[:3]:
                 posts,info=portal_company_page_candidates(local,company,board,page)
                 observations.append(info)
                 # A small count is not by itself evidence of complete pagination.
@@ -998,7 +1116,7 @@ def run(*, with_search: bool = True, session: requests.Session | None = None) ->
     LOG.info("JobKorea status checks: %s", detail_check)
     # Keep archived closed posts for the '마감' tab; the default page hides them.
     jobs.sort(key=lambda j: (j.get("status") in ("마감","만료추정","만료추정(재게시)"), not j.get("new", False), j.get("first_seen") or ""))
-    result = {"version": "v17", "last_run": now, "timezone": "Asia/Seoul", "companies": list(statuses.values()), "jobs": jobs,
+    result = {"version": "v18", "last_run": now, "timezone": "Asia/Seoul", "companies": list(statuses.values()), "jobs": jobs,
               "history": ([{"time":now, "jobs_official":sum(1 for j in jobs if j.get("verification")=="official" and j.get("status")=="진행"),
                            "success":sum(s["status"]=="성공" for s in statuses.values()),
                            "limited":sum(s["status"] in ("제한","미설정") for s in statuses.values()),
