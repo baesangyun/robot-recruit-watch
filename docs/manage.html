@@ -1,7 +1,7 @@
 <!-- /**************************************************************
  * @name 로봇기업·채용포털 관리 페이지
  * @file docs/manage.html
- * @version v01
+ * @version v02
  * @description 기업/포털 정보 추가·수정·패스·제외·복원 및 본인 GitHub 저장
  * @author OpenAI ChatGPT
  * @date 2026-11-03
@@ -75,6 +75,7 @@
 <div class="save-controls">
 <label>GitHub 개인 액세스 토큰 (Fine-grained PAT)
 <input id="github-token" type="password" placeholder="github_pat_..." autocomplete="off" spellcheck="false"></label>
+<p class="token-info"><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">↗ GitHub 개인 액세스 토큰(PAT) 발급 화면 바로가기</a></p>
 <p class="token-info">처음 한 번 GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens에서 생성하세요. <b>Repository: baesangyun/robot-recruit-watch / Contents: Read and write</b>만 허용하고 유효기간을 짧게 설정하는 것을 권장합니다. 토큰은 현재 페이지에서만 유지되어 여러 변경사항을 연속 저장할 때 재사용됩니다. 새로고침하거나 페이지를 닫으면 초기화되며 브라우저 저장소·파일에는 기록하지 않습니다.</p>
 <button class="primary save-button" id="commit-button" type="button">↥ GitHub에 변경사항 저장</button>
 <div class="save-status" id="status" role="status" aria-live="polite">먼저 GitHub에서 최신 기업·포털 목록을 불러옵니다.</div>
