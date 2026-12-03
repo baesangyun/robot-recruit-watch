@@ -942,3 +942,10 @@ def test_all_investment_relations_have_referenced_percent_or_disclosure_status()
     assert companies["robotis"]["shareholding_percent"]=="6.56%"
     assert "34.92%" in companies["robocon"]["investment_relation"]
     assert "실제 보유지분율 미확인" in companies["neuromeka"]["investment_relation"]
+
+
+def test_manager_has_direct_fine_grained_pat_creation_link():
+    html=(ROSTER_FILE.parent/"docs"/"manage.html").read_text(encoding="utf-8")
+    assert 'href="https://github.com/settings/personal-access-tokens/new"' in html
+    assert 'target="_blank" rel="noopener noreferrer"' in html
+    assert html.index('id="github-token"') < html.index('href="https://github.com/settings/personal-access-tokens/new"') < html.index('id="commit-button"')
