@@ -51,6 +51,9 @@
   "robocare": {
     "잡코리아": [
       "https://www.jobkorea.co.kr/company/42576340/Recruit"
+    ],
+    "사람인": [
+      "https://www.saramin.co.kr/zf_user/company-info/view-inner-recruit?csn=dHR6V3JUTWZNUERGOGRLMGp2U2YwQT09"
     ]
   },
   "higen": {
@@ -66,11 +69,17 @@
   "samickthk": {
     "사람인": [
       "https://www.saramin.co.kr/zf_user/company-info/view-inner-recruit?csn=WlRzemVLTnV4bWxKZWV4NkJKQ1NNdz09"
+    ],
+    "잡코리아": [
+      "https://www.jobkorea.co.kr/company/1619417/Recruit"
     ]
   },
   "vone": {
     "사람인": [
       "https://www.saramin.co.kr/zf_user/company-info/view-inner-recruit?csn=VG1WQlhkNXYvcjZLYkh0cEFQL3U3dz09"
+    ],
+    "잡코리아": [
+      "https://www.jobkorea.co.kr/Recruit/Co_Read/Recruit/C/52916"
     ]
   },
   "knrsystem": {
@@ -81,6 +90,27 @@
   "twinny": {
     "사람인": [
       "https://www.saramin.co.kr/zf_user/company-info/view-inner-recruit?csn=VFBNSkFGVXRBc0k2aTB1b3p5OWUyZz09"
+    ]
+  },
+  "neubility": {
+    "사람인": [
+      "https://www.saramin.co.kr/zf_user/company-info/view-inner-recruit?csn=RGsxNlhXSWI3R3NPZFZ4QzFxcEJEdz09"
+    ],
+    "잡코리아": [
+      "https://www.jobkorea.co.kr/company/42108130/Recruit"
+    ]
+  },
+  "future": {
+    "사람인": [
+      "https://www.saramin.co.kr/zf_user/company-info/view-inner-recruit?csn=bW9CL2JQZFQ5N2V3UFU1VWo1NWdBUT09"
+    ],
+    "잡코리아": [
+      "https://www.jobkorea.co.kr/company/1837817/Recruit"
+    ]
+  },
+  "raon": {
+    "잡코리아": [
+      "https://www.jobkorea.co.kr/company/46503413/Recruit"
     ]
   }
 }
