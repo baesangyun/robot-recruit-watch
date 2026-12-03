@@ -949,3 +949,100 @@ def test_manager_has_direct_fine_grained_pat_creation_link():
     assert 'href="https://github.com/settings/personal-access-tokens/new"' in html
     assert 'target="_blank" rel="noopener noreferrer"' in html
     assert html.index('id="github-token"') < html.index('href="https://github.com/settings/personal-access-tokens/new"') < html.index('id="commit-button"')
+
+
+
+# v18 public-board adapters: read real listing links, preserve uncertainty and history.
+from crawler.collect import parse_public_imweb_board, parse_careers_team_listing
+
+def test_v18_beyond_honeycomb_official_links_read_without_guessing_ids():
+    company={"id":"beyondhoneycomb","name":"비욘드허니컴","adapter":"beyond_imweb",
+             "url":"https://www.beyondhoneycomb.com/recruit_list"}
+    html='''<main><h2>채용 공고</h2>
+      <a href="/58">로봇/SW 엔지니어 (석박사 연구원)</a>
+      <a href="/59">SW Engineer</a><a href="/60">Robotics/Mechanical Engineer</a>
+      <a href="/home">회사 소개</a><a href="https://phish.test/71">AI Engineer</a>
+      <a href="/58">로봇/SW 엔지니어 (석박사 연구원)</a></main>'''
+    jobs,pages=parse_public_imweb_board(company,html,company["url"])
+    assert len(jobs)==3 and pages==[]
+    assert {j["url"] for j in jobs}=={"https://www.beyondhoneycomb.com/"+s for s in ("58","59","60")}
+    assert all(j["status"]=="확인필요" and j["verification"]=="official_unverified" for j in jobs)
+
+
+def test_v18_hl_official_board_and_pagination_stay_partial():
+    company={"id":"hlrobotics","name":"에이치엘로보틱스","adapter":"hl_imweb",
+             "url":"https://www.hlrobotics.co.kr/careers"}
+    html='''<main><a href="/careers/?idx=176128625&bmode=view">자율주행로봇 시스템 평가</a>
+    <a href="/careers/?idx=176128529&bmode=view">로봇 플랫폼 SW 개발</a>
+    <a href="/careers/?idx=176128529&bmode=view">로봇 플랫폼 SW 개발</a>
+    <a href="/careers/?page=2">2</a>
+    <a href="/careers/?page=3">3</a>
+    <a href="https://attacker.test/careers/?idx=5">로봇 엔지니어</a>
+    <a href="/news/?idx=321">로봇 SW</a>
+    <a href="/careers/?idx=notnumber">로봇 제어</a></main>'''
+    jobs,pages=parse_public_imweb_board(company,html,company["url"])
+    assert len(jobs)==2
+    assert len(pages)==2
+    assert all(j["verification"]=="official_unverified" for j in jobs)
+    class OnePage:
+        def __init__(self):
+            self.url=company["url"]
+            self.text=html
+            self.headers={}
+            self.status_code=200
+        def raise_for_status(self): pass
+    class FakeSession:
+        def get(self,url,**kwargs):
+            r=OnePage()
+            r.url=url
+            return r
+    posts,status,detail,complete=scrape_official(FakeSession(),company)
+    assert len(posts)==2 and status=="제한" and not complete
+    assert "판독" in detail
+
+
+def test_v18_explicitly_open_hl_job_may_be_active_but_archive_needs_check():
+    company={"id":"hlrobotics","name":"에이치엘로보틱스","adapter":"hl_imweb"}
+    jobs,_=parse_public_imweb_board(company,
+         '<tr><td>접수중</td><td><a href="/careers/?idx=124&bmode=view">현장 운영 엔지니어</a></td></tr>',
+         "https://www.hlrobotics.co.kr/careers")
+    assert len(jobs)==1 and jobs[0]["status"]=="진행"
+    other,_=parse_public_imweb_board(company,
+         '<tr><td>접수마감</td><td><a href="/careers/?idx=125&bmode=view">현장 운영 엔지니어</a></td></tr>',
+         "https://www.hlrobotics.co.kr/careers")
+    assert not other
+
+
+def test_v18_careers_team_visible_empty_only():
+    company={"id":"ndotlight","name":"엔닷라이트","adapter":"careers_team"}
+    jobs,empty=parse_careers_team_listing(company,
+         '<main><h2>There are currently no open job vacancies.</h2></main>',
+         "https://ndotlight.careers.team/job-descriptions")
+    assert jobs==[] and empty
+    jobs,empty=parse_careers_team_listing(company,
+         '<div id="root"></div><script>const message="There are currently no open job vacancies."</script>',
+         "https://ndotlight.careers.team/job-descriptions")
+    assert jobs==[] and not empty
+
+
+def test_v18_careers_team_job_entry_is_not_unverified_as_open():
+    company={"id":"ndotlight","name":"엔닷라이트","adapter":"careers_team"}
+    jobs,empty=parse_careers_team_listing(company,
+         '<main><a href="/job-descriptions/abc123"><h3>Robotics SW Engineer</h3></a>'
+         '<a href="/job-descriptions">전체 공고</a></main>',
+         "https://ndotlight.careers.team/job-descriptions")
+    assert len(jobs)==1 and not empty
+    assert jobs[0]["status"]=="확인필요"
+
+
+def test_v18_roster_board_adapters_and_safe_alternate_sources():
+    config=json.loads(ROSTER_FILE.read_text(encoding="utf-8"))
+    names={co["id"]:co for co in config}
+    assert names["beyondhoneycomb"]["adapter"]=="beyond_imweb"
+    assert names["hlrobotics"]["adapter"]=="hl_imweb"
+    assert names["ndotlight"]["adapter"]=="careers_team"
+    assert names["ndotlight"]["url"]=="https://ndotlight.careers.team/job-descriptions"
+    src=(ROSTER_FILE.parent/"crawler"/"collect.py").read_text(encoding="utf-8")
+    assert 'valid_site(alternate,board)' in src
+    assert 'return jobs, "제한"' in src
+    assert 'False' in src.split("def scrape_public_imweb",1)[1].split("def parse_careers_team_listing",1)[0]
