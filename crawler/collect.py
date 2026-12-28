@@ -1,7 +1,7 @@
 # /**************************************************************
 #  * @name 국내 로봇기업 채용 자동수집기
 #  * @file crawler/collect.py
-#  * @version v19
+#  * @version v20
 #  * @description 공식 채용페이지/공개 공고 피드 수집, 신규·진행·마감 판정, 기업별 검사 기록
 #  * @author OpenAI ChatGPT
 #  * @date 2026-11-03
@@ -621,6 +621,64 @@ def scrape_official(session: requests.Session, company: dict) -> tuple[list[dict
         return [], "실패", (type(e).__name__+": "+str(e))[:170], False
 
 
+def scrape_browser_fallback(renderer, company: dict) -> tuple[list[dict], str]:
+    """Inspect rendered public board without assuming a full listing."""
+    adapter = company.get("adapter")
+    url = company.get("url", "")
+    selectors = {
+        "daesung": "a[href*='/Recruit/Posting-view/']",
+        "angel": "a[href*='/recruit/notice/']",
+        "hl_imweb": "a[href*='idx=']",
+        "careers_team": "a[href*='/job-descriptions/']",
+    }
+    html, actual, error = renderer.fetch_html(url, wait_for=selectors.get(adapter, ""))
+    if error or not html:
+        return [], error or "브라우저 응답 본문 없음"
+    if adapter == "daesung":
+        posts = parse_daesung_robotics_listing(company, html, actual)
+    elif adapter in ("hl_imweb", "beyond_imweb"):
+        posts, _ = parse_public_imweb_board(company, html, actual)
+    elif adapter == "careers_team":
+        posts, _ = parse_careers_team_listing(company, html, actual)
+    elif adapter in FIND_PATTERNS:
+        posts, _ = parse_listing(company, html, actual)
+        if adapter == "angel":
+            soup = BeautifulSoup(html, "html.parser")
+            total = re.search(r"총\\s*(\\d{1,3})\\s*건의\\s*공고가\\s*진행중", soup.get_text(" ",strip=True))
+            expected = int(total.group(1)) if total else 0
+            if expected > len(posts):
+                page_urls = []
+                for a in soup.select("a[href]"):
+                    target = urllib.parse.urljoin(actual, a.get("href", ""))
+                    p = urllib.parse.urlsplit(target)
+                    if (p.hostname == urllib.parse.urlsplit(actual).hostname and
+                            p.path.rstrip("/") == "/ko/recruit/notice" and
+                            re.search(r"(?:^|&)page=[2-4](?:&|$)", p.query)):
+                        page_urls.append(target)
+                if not page_urls:
+                    page_urls = [urllib.parse.urljoin(actual, "/ko/recruit/notice?page=2")]
+                for target in sorted(set(page_urls))[:3]:
+                    if len(posts) >= expected: break
+                    next_html, base, note = renderer.fetch_html(
+                        target, wait_for=selectors["angel"])
+                    if note: continue
+                    more, _ = parse_listing(company, next_html, base)
+                    posts = list({j["id"]: j for j in posts + more}.values())
+    else:
+        posts = collect_jsonld(BeautifulSoup(html, "html.parser"), company, actual)
+    for job in posts:
+        # The original parser may know explicit open evidence (e.g. Daesung D-N).
+        # Generic browser observations alone never authorize a definite open status.
+        if job.get("verification") == "official" and adapter in (
+                "angel", "hl_imweb", "careers_team"):
+            job["verification"] = "official_unverified"
+            job["status"] = "확인필요"
+        job["source"] = "공식 채용페이지"
+    return posts[:MAX_JOBS_PER_SOURCE], (
+        f"브라우저 공식 게시글 {len(posts)}건 판독 · 접수 여부/전체 페이지 확인 필요"
+        if posts else "브라우저 렌더링 후에도 공고 미판독(없음 확정 불가)")
+
+
 def rss_candidates(session: requests.Session, company: dict) -> tuple[list[dict], str]:
     # Search results are leads, never proof that a job is still open.
     query = '"' + company["name"] + '" 채용 채용공고 2026'
@@ -1107,16 +1165,31 @@ def run(*, with_search: bool = True, session: requests.Session | None = None) ->
         local.close()
         return company['id'],found,notes,bool(saramin_pages) and all(saramin_pages)
 
-    for company in roster:
+    from crawler.browser_fallback import BrowserRenderer, allow_browser, MAX_BROWSER_PAGES
+    browser_count = 0
+    with BrowserRenderer() as renderer:
+      for company in roster:
         if company.get("monitor_status")=="pass":
             official,status,detail,complete=[], "패스", "공식 URL 점검 사용자 패스 · 전문사이트 검색은 계속", False
         else:
             official,status,detail,complete=scrape_official(session,company)
+        collection_method = "정적 HTML/API"
+        if browser_count < MAX_BROWSER_PAGES and allow_browser(company, status, len(official)):
+            browser_count += 1
+            browser_posts, browser_note = scrape_browser_fallback(renderer, company)
+            collection_method = "브라우저 재검증"
+            if browser_posts:
+                official = browser_posts
+                detail = browser_note
+                complete = False
+            else:
+                detail = detail + " · " + browser_note
         discovered.extend(official)
         statuses[company['id']]={
             'id':company['id'],'name':company['name'],'group':company['group'],
             'sector':company['sector'],'url':company.get('url'),
             'adapter':company['adapter'],'status':status,'detail':detail,
+            'collection_method': collection_method,
             'monitor_status':company.get("monitor_status","active"),
             'investors':company.get('investors',''),
             'display_name':company.get('display_name',''),
@@ -1161,7 +1234,7 @@ def run(*, with_search: bool = True, session: requests.Session | None = None) ->
     LOG.info("JobKorea status checks: %s", detail_check)
     # Keep archived closed posts for the '마감' tab; the default page hides them.
     jobs.sort(key=lambda j: (j.get("status") in ("마감","만료추정","만료추정(재게시)"), not j.get("new", False), j.get("first_seen") or ""))
-    result = {"version": "v19", "last_run": now, "timezone": "Asia/Seoul", "companies": list(statuses.values()), "jobs": jobs,
+    result = {"version": "v20", "last_run": now, "timezone": "Asia/Seoul", "companies": list(statuses.values()), "jobs": jobs,
               "history": ([{"time":now, "jobs_official":sum(1 for j in jobs if j.get("verification")=="official" and j.get("status")=="진행"),
                            "success":sum(s["status"]=="성공" for s in statuses.values()),
                            "limited":sum(s["status"] in ("제한","미설정") for s in statuses.values()),
