@@ -1,7 +1,7 @@
 # /**************************************************************
 #  * @name 국내 로봇기업 채용 자동수집기
 #  * @file crawler/collect.py
-#  * @version v18
+#  * @version v19
 #  * @description 공식 채용페이지/공개 공고 피드 수집, 신규·진행·마감 판정, 기업별 검사 기록
 #  * @author OpenAI ChatGPT
 #  * @date 2026-11-03
@@ -512,6 +512,46 @@ def parse_careers_team_listing(company: dict, html: str, base_url: str) -> tuple
         found[job["id"]] = job
     return list(found.values())[:MAX_JOBS_PER_SOURCE], False
 
+
+def parse_daesung_robotics_listing(company: dict, html: str, base_url: str) -> list[dict]:
+    """Extract only Daesung Industrial A&A robotics posts from the group's mixed board.
+
+    A company-wide board also includes unrelated Daesung affiliates and teams.
+    Treat a visible listing as an official job lead, but never infer that a
+    missing listing is closed: results can be partial or client-rendered.
+    """
+    soup = BeautifulSoup(html, "html.parser")
+    host = (urllib.parse.urlsplit(base_url).hostname or "").lower()
+    results = {}
+    for a in soup.select('a[href]'):
+        target = urllib.parse.urljoin(base_url, a.get("href", ""))
+        parsed = urllib.parse.urlsplit(target)
+        if (parsed.scheme != "https" or (parsed.hostname or "").lower() != host
+                or not re.fullmatch(r"/Recruit/Posting-view/\d+", parsed.path, re.I)):
+            continue
+        title = anchor_title(a)
+        if "대성산업" not in title or not re.search(
+                r"로보틱스|서비스\s*로봇|산업용\s*로봇|자율주행\s*로봇|\bAMR\b", title, re.I):
+            continue
+        container = a.find_parent(["li", "article", "tr"]) or a.parent
+        context = tidy(container.get_text(" ", strip=True)) if container else title
+        deadline = parse_deadline(context)
+        # Explicit old deadlines are not current vacancies. Ignore them without
+        # treating a previously seen listing as definitively closed.
+        if deadline and deadline < datetime.now(KST).date().isoformat():
+            continue
+        job = base_job(company, title, target, detail=context[:500], deadline=deadline)
+        # 'D-N' on the matching listing and a nonexpired closing date support
+        # currently open status. Otherwise preserve a manual-verification flag.
+        if not (deadline and re.search(r"\bD-\d+\b", context, re.I)
+                and deadline >= datetime.now(KST).date().isoformat()):
+            job["verification"] = "official_unverified"
+            job["status"] = "확인필요"
+        job["source"] = "공식 채용페이지"
+        results[job["id"]] = job
+    return list(results.values())[:MAX_JOBS_PER_SOURCE]
+
+
 def scrape_official(session: requests.Session, company: dict) -> tuple[list[dict], str, str, bool]:
     adapter, url = company.get("adapter", "search"), company.get("url")
     if not url:
@@ -523,6 +563,11 @@ def scrape_official(session: requests.Session, company: dict) -> tuple[list[dict
             data = parse_breezy(company, response.json())
             return data, "성공", "공개 공고 JSON 확인", True
         response = fetch(session, url)
+        if adapter == "daesung":
+            posts = parse_daesung_robotics_listing(company, response.text, response.url)
+            if posts:
+                return posts, "제한", f"대성산업 로봇 관련 공식 게시글 {len(posts)}건 판독 · 전체 목록 검증 필요", False
+            return [], "제한", "대성산업 채용목록 접속 · 로봇 관련 공고 자동 판독 0건(확정 불가)", False
         if adapter in ("hl_imweb", "beyond_imweb"):
             return scrape_public_imweb(session, company, response)
         if adapter == "careers_team":
@@ -1116,7 +1161,7 @@ def run(*, with_search: bool = True, session: requests.Session | None = None) ->
     LOG.info("JobKorea status checks: %s", detail_check)
     # Keep archived closed posts for the '마감' tab; the default page hides them.
     jobs.sort(key=lambda j: (j.get("status") in ("마감","만료추정","만료추정(재게시)"), not j.get("new", False), j.get("first_seen") or ""))
-    result = {"version": "v18", "last_run": now, "timezone": "Asia/Seoul", "companies": list(statuses.values()), "jobs": jobs,
+    result = {"version": "v19", "last_run": now, "timezone": "Asia/Seoul", "companies": list(statuses.values()), "jobs": jobs,
               "history": ([{"time":now, "jobs_official":sum(1 for j in jobs if j.get("verification")=="official" and j.get("status")=="진행"),
                            "success":sum(s["status"]=="성공" for s in statuses.values()),
                            "limited":sum(s["status"] in ("제한","미설정") for s in statuses.values()),

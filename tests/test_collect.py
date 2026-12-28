@@ -396,7 +396,7 @@ def test_investment_links_on_ui_and_seed_company_count():
     root=Path(__file__).resolve().parents[1]
     seed=(root/"docs/seed.js").read_text(encoding="utf-8").split("window.ROBOT_WATCH_SEED = ",1)[1].strip().rstrip(";")
     data=json.loads(seed)
-    assert len(data["companies"])==52 and data["jobs"]==[]
+    assert len(data["companies"])==54 and data["jobs"]==[]
     assert all(c["status"]=="미실행" for c in data["companies"])
     js=(root/"docs/app.js").read_text(encoding="utf-8")
     assert "투자 근거 ↗" in js and "중견기업 근거 ↗" in js
@@ -882,7 +882,7 @@ def test_investment_relationship_labels_and_source_data_are_consistent():
     seed=json.loads((root/"seed.js").read_text(encoding="utf-8").split("window.ROBOT_WATCH_SEED = ",1)[1].strip().rstrip(";"))
     companies={row["id"]:row for row in roster}
     cached={row["id"]:row for row in seed["companies"]}
-    assert len(companies)==len(cached)==52
+    assert len(companies)==len(cached)==54
     expected={
         "hlrobotics":"subsidiary",
         "bear":"subsidiary",
@@ -919,7 +919,7 @@ def test_all_investment_relations_have_referenced_percent_or_disclosure_status()
     companies={x["id"]:x for x in roster}
     seeded={x["id"]:x for x in seed["companies"]}
     linked=[x for x in roster if x.get("investors")]
-    assert len(roster)==len(seeded)==52
+    assert len(roster)==len(seeded)==54
     assert len(linked)==16
     for row in linked:
         id=row["id"]
@@ -1078,3 +1078,71 @@ def test_workflow_recovers_from_concurrent_code_or_feed_updates():
     assert "git push origin HEAD:main" in workflow
     assert "git push --force" not in workflow
     assert "cancel-in-progress: false" in workflow
+
+
+def test_v19_daesung_firms_are_distinct_and_do_not_confuse_their_jobs():
+    roster=json.loads(ROSTER_FILE.read_text(encoding="utf-8"))
+    names={x["id"]:x for x in roster}
+    assert len(roster)==54
+    assert names["daesungrobotics"]["name"]=="대성로보틱스"
+    assert names["daesungrobotics"]["url"] is None
+    assert names["daesungindustry_robotics"]["name"]=="대성산업 에이앤에이사업부"
+    assert names["daesungindustry_robotics"]["adapter"]=="daesung"
+    seed=json.loads((ROSTER_FILE.parent/"docs"/"seed.js").read_text(encoding="utf-8").split("window.ROBOT_WATCH_SEED = ",1)[1].strip().rstrip(";"))
+    assert len(seed["companies"])==len(roster)
+    assert {x["id"] for x in seed["companies"]}==set(names)
+
+
+def test_v19_daesung_mixed_group_board_only_selects_relevant_affiliate_and_role(monkeypatch):
+    from crawler.collect import parse_daesung_robotics_listing, scrape_official
+    company={"id":"daesungindustry_robotics","name":"대성산업 에이앤에이사업부",
+        "adapter":"daesung","url":"https://recruit.daesung.co.kr/Recruit/Posting"}
+    html="""<main><ul>
+      <li><a href="/Recruit/Posting-view/2026044"><h5>[대성산업(주) 에이앤에이사업부] 대구영업본부 로보틱스솔루션팀 기술영업 신입/경력 채용</h5></a>
+        <span>영업 D-6 2026. 12. 23 ~ 2027. 01. 03</span></li>
+      <li><a href="/Recruit/Posting-view/2026043"><h5>[대성산업(주) 에이앤에이사업부] 부산영업본부 FA-IT팀 기술영업</h5></a>
+        <span>영업 D-6 2026. 12. 23 ~ 2027. 01. 03</span></li>
+      <li><a href="/Recruit/Posting-view/2026040"><h5>[대성산업 에이앤에이사업부] 서비스로봇팀 기술지원</h5></a>
+        <span>영업 D-1 2026. 12. 21 ~ 2026. 12. 24</span></li>
+      <li><a href="/Recruit/Posting-view/2026039">[대성건설] 로봇 엔지니어</a></li>
+      <li><a href="https://malicious.test/Recruit/Posting-view/1">대성산업 로보틱스 모집</a></li>
+      <li><a href="/Recruit/Posting-view/not-a-number">대성산업 로보틱스 모집</a></li>
+    </ul></main>"""
+    import crawler.collect as module
+    class FakeDateTime(datetime):
+        @classmethod
+        def now(cls,tz=None):
+            return datetime.fromisoformat("2026-12-28T13:00:00+09:00")
+    monkeypatch.setattr(module,"datetime",FakeDateTime)
+    jobs=parse_daesung_robotics_listing(company,html,company["url"])
+    assert len(jobs)==1
+    assert jobs[0]["title"].startswith("[대성산업")
+    assert jobs[0]["deadline"]=="2027-01-03"
+    assert jobs[0]["status"]=="진행"
+    assert jobs[0]["url"].endswith("/2026044")
+    assert jobs[0]["company_id"]=="daesungindustry_robotics"
+    assert jobs[0]["source"]=="공식 채용페이지"
+    class FakeResponse:
+        def __init__(self):
+            self.url=company["url"];self.text=html;self.status_code=200;self.headers={}
+        def raise_for_status(self):pass
+    class FakeSession:
+        def get(self,url,**kwargs):return FakeResponse()
+    items,status,detail,complete=scrape_official(FakeSession(),company)
+    assert len(items)==1
+    assert status=="제한" and not complete
+
+
+def test_v19_daesung_no_marked_open_status_means_verification_needed(monkeypatch):
+    from crawler.collect import parse_daesung_robotics_listing
+    import crawler.collect as module
+    class FakeDateTime(datetime):
+        @classmethod
+        def now(cls,tz=None):
+            return datetime.fromisoformat("2026-12-28T13:00:00+09:00")
+    monkeypatch.setattr(module,"datetime",FakeDateTime)
+    company={"id":"daesungindustry_robotics","name":"대성산업 에이앤에이사업부","adapter":"daesung"}
+    html='<li><a href="/Recruit/Posting-view/2026049">대성산업 에이앤에이사업부 로보틱스 기술영업</a></li>'
+    jobs=parse_daesung_robotics_listing(company,html,"https://recruit.daesung.co.kr/Recruit/Posting")
+    assert len(jobs)==1 and jobs[0]["status"]=="확인필요"
+    assert jobs[0]["verification"]=="official_unverified"

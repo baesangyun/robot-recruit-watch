@@ -1,18 +1,18 @@
 /**************************************************************
  * @name 로봇 채용 모니터 초기값
  * @file docs/seed.js
- * @version v04
+ * @version v05
  * @description 파일 미연결 시 기업 목록 초기값만 제공(실제 채용공고 없음)
  * @author OpenAI ChatGPT
  * @date 2026-10-16
  * @Revisions
  * - 현재 버전:
- *   1) 52개 기업 초기값(폐업기업 제외, 투자기업 교체)
+ *   1) 54개 기업 초기값(폐업기업 제외, 투자기업 교체)
  * - 이전 버전:
  *   1) 최초 작성
  **************************************************************/
 window.ROBOT_WATCH_SEED = {
-  "version": "v04",
+  "version": "v05",
   "last_run": null,
   "timezone": "Asia/Seoul",
   "companies": [
@@ -941,6 +941,42 @@ window.ROBOT_WATCH_SEED = {
       "investment_relation_type": "subsidiary",
       "investment_source_url": "https://kind.krx.co.kr/external/2025/04/28/000052/20250428000059/10601.htm",
       "alternative_careers_url": "https://www.jobkorea.co.kr/company/49468718/Recruit",
+      "status": "미실행",
+      "detail": "수집 대기",
+      "checked_at": null,
+      "official_count": 0,
+      "candidate_count": 0,
+      "search_status": "미실행",
+      "complete": false
+    },
+    {
+      "id": "daesungrobotics",
+      "name": "대성로보틱스",
+      "group": "비상장기업",
+      "sector": "산업용 로봇·교육용 로봇 교구",
+      "url": null,
+      "adapter": "search",
+      "focus": "산업용 로봇·로봇교육",
+      "official_url_note": "2021년 화성시 소공인 업체 소개로 실체 확인. 기업 공식 채용 페이지 미확인, 동명이인·유사기업 공고 오인 주의.",
+      "size_evidence_url": "https://www.hadpf.com/bbs/board.php?bo_table=c5&page=5&wr_id=80",
+      "status": "미실행",
+      "detail": "수집 대기",
+      "checked_at": null,
+      "official_count": 0,
+      "candidate_count": 0,
+      "search_status": "미실행",
+      "complete": false
+    },
+    {
+      "id": "daesungindustry_robotics",
+      "name": "대성산업 에이앤에이사업부",
+      "group": "중견기업",
+      "sector": "산업로봇·AMR·로봇 솔루션 기술영업·A/S",
+      "url": "https://recruit.daesung.co.kr/Recruit/Posting",
+      "adapter": "daesung",
+      "focus": "로보틱스솔루션팀·서비스로봇팀·기술지원",
+      "official_url_note": "대성산업(주) 에이앤에이사업부 공고 중 로봇·AMR 관련 공고만 판독. 대성그룹 타 계열사 공고는 제외.",
+      "size_evidence_url": "https://www.dsmachinery.co.kr/main/ko/",
       "status": "미실행",
       "detail": "수집 대기",
       "checked_at": null,
