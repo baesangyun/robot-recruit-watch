@@ -1153,3 +1153,87 @@ def test_daesung_industrial_is_kospi_listed_not_midmarket():
     seed=json.loads((ROSTER_FILE.parent/"docs"/"seed.js").read_text(encoding="utf-8").split("window.ROBOT_WATCH_SEED = ",1)[1].strip().rstrip(";"))
     assert next(c for c in roster if c["id"]=="daesungindustry_robotics")["group"]=="상장기업"
     assert next(c for c in seed["companies"] if c["id"]=="daesungindustry_robotics")["group"]=="상장기업"
+
+
+
+def test_v20_browser_fallback_restricted_to_verified_public_boards(monkeypatch):
+    from crawler.browser_fallback import allow_browser, BROWSER_ADAPTERS, MAX_BROWSER_PAGES
+    monkeypatch.setenv("ROBOT_BROWSER_ENABLED", "1")
+    assert "daesung" in BROWSER_ADAPTERS and MAX_BROWSER_PAGES <= 12
+    base={"id":"daesungindustry_robotics","adapter":"daesung",
+          "url":"https://recruit.daesung.co.kr/Recruit/Posting"}
+    assert allow_browser(base, "제한", 0)
+    assert not allow_browser(base, "성공", 0)
+    assert not allow_browser(base, "제한", 1)
+    assert not allow_browser({**base, "adapter":"landing"}, "제한", 0)
+    assert not allow_browser({**base, "monitor_status":"pass"}, "제한", 0)
+    assert not allow_browser({**base, "url":"http://unsafe.test"}, "제한", 0)
+    monkeypatch.setenv("ROBOT_BROWSER_ENABLED", "0")
+    assert not allow_browser(base, "제한", 0)
+
+
+def test_v20_browser_daesung_finds_rendered_jobs_and_keeps_partial(monkeypatch):
+    from crawler.collect import scrape_browser_fallback
+    import crawler.collect as module
+    company={"id":"daesungindustry_robotics","name":"대성산업 에이앤에이사업부",
+        "adapter":"daesung","url":"https://recruit.daesung.co.kr/Recruit/Posting"}
+    html = """<div><a href="/Recruit/Posting-view/2026044">
+      <h4>[대성산업(주) 에이앤에이사업부] 대구영업본부 로보틱스솔루션팀 기술영업 신입/경력 채용</h4>
+      <span>D-6 2026.12.23 ~ 2027.01.03</span></a></div>"""
+    class FakeDateTime(datetime):
+        @classmethod
+        def now(cls, tz=None): return datetime.fromisoformat("2026-12-28T13:00:00+09:00")
+    monkeypatch.setattr(module, "datetime", FakeDateTime)
+    class Renderer:
+        def fetch_html(self, url, **kwargs):
+            assert url==company["url"]
+            return html,url,""
+    jobs, detail=scrape_browser_fallback(Renderer(), company)
+    assert len(jobs)==1 and jobs[0]["deadline"]=="2027-01-03"
+    assert jobs[0]["status"]=="진행" and jobs[0]["source"]=="공식 채용페이지"
+    assert "1건" in detail
+    assert "전체 페이지" in detail
+
+
+def test_v20_browser_angel_pagination_and_unverified_status():
+    from crawler.collect import scrape_browser_fallback
+    company={"id":"angel","name":"엔젤로보틱스","adapter":"angel",
+             "url":"https://www.angel-robotics.com/ko/recruit/notice"}
+    first='''<main>총 2건의 공고가 진행중입니다.
+    <a href="/ko/recruit/notice/100"><h3>Robot Software Engineer</h3></a>
+    <a href="/ko/recruit/notice?page=2">2</a></main>'''
+    second='<a href="/ko/recruit/notice/101"><h3>Quality Control Engineer</h3></a>'
+    class Renderer:
+        def fetch_html(self, url, **kwargs):
+            return second if "page=2" in url else first,url,""
+    jobs,_=scrape_browser_fallback(Renderer(), company)
+    assert len(jobs)==2
+    assert all(j["status"]=="확인필요" and j["verification"]=="official_unverified" for j in jobs)
+
+
+def test_v20_browser_missing_and_errors_never_claim_empty():
+    from crawler.collect import scrape_browser_fallback
+    company={"id":"daesungindustry_robotics","adapter":"daesung",
+             "url":"https://recruit.daesung.co.kr/Recruit/Posting"}
+    class BrokenRenderer:
+        def fetch_html(self, url, **kwargs): return "", "", "브라우저 HTTP 403"
+    posts,detail=scrape_browser_fallback(BrokenRenderer(),company)
+    assert posts == [] and "403" in detail
+    from crawler.browser_fallback import BrowserRenderer
+    blocked=BrowserRenderer()
+    html,url,error=blocked.fetch_html("http://not-secure.example")
+    assert not html and "보안" in error
+    assert not blocked.started
+
+
+def test_v20_workflow_installs_and_enables_bounded_browser():
+    root=ROSTER_FILE.parent
+    workflow=(root/".github"/"workflows"/"daily-monitor.yml").read_text(encoding="utf-8")
+    deps=(root/"requirements.txt").read_text(encoding="utf-8")
+    assert "playwright>=1.54" in deps
+    assert "python -m playwright install --with-deps chromium" in workflow
+    assert "ROBOT_BROWSER_ENABLED: '1'" in workflow
+    assert "0 1 * * *" in workflow and "0 6 * * *" in workflow
+    source=(root/"crawler"/"collect.py").read_text(encoding="utf-8")
+    assert "'collection_method': collection_method" in source
+    assert "complete = False" in source
