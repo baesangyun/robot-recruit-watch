@@ -396,7 +396,7 @@ def test_investment_links_on_ui_and_seed_company_count():
     root=Path(__file__).resolve().parents[1]
     seed=(root/"docs/seed.js").read_text(encoding="utf-8").split("window.ROBOT_WATCH_SEED = ",1)[1].strip().rstrip(";")
     data=json.loads(seed)
-    assert len(data["companies"])==52 and data["jobs"]==[]
+    assert len(data["companies"])==54 and data["jobs"]==[]
     assert all(c["status"]=="미실행" for c in data["companies"])
     js=(root/"docs/app.js").read_text(encoding="utf-8")
     assert "투자 근거 ↗" in js and "중견기업 근거 ↗" in js
@@ -882,7 +882,7 @@ def test_investment_relationship_labels_and_source_data_are_consistent():
     seed=json.loads((root/"seed.js").read_text(encoding="utf-8").split("window.ROBOT_WATCH_SEED = ",1)[1].strip().rstrip(";"))
     companies={row["id"]:row for row in roster}
     cached={row["id"]:row for row in seed["companies"]}
-    assert len(companies)==len(cached)==52
+    assert len(companies)==len(cached)==54
     expected={
         "hlrobotics":"subsidiary",
         "bear":"subsidiary",
@@ -919,7 +919,7 @@ def test_all_investment_relations_have_referenced_percent_or_disclosure_status()
     companies={x["id"]:x for x in roster}
     seeded={x["id"]:x for x in seed["companies"]}
     linked=[x for x in roster if x.get("investors")]
-    assert len(roster)==len(seeded)==52
+    assert len(roster)==len(seeded)==54
     assert len(linked)==16
     for row in linked:
         id=row["id"]
