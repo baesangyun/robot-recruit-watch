@@ -1109,7 +1109,7 @@ def test_v19_daesung_mixed_group_board_only_selects_relevant_affiliate_and_role(
       <li><a href="/Recruit/Posting-view/not-a-number">대성산업 로보틱스 모집</a></li>
     </ul></main>"""
     import crawler.collect as module
-    class FakeDateTime:
+    class FakeDateTime(datetime):
         @classmethod
         def now(cls,tz=None):
             return datetime.fromisoformat("2026-12-28T13:00:00+09:00")
@@ -1136,7 +1136,7 @@ def test_v19_daesung_mixed_group_board_only_selects_relevant_affiliate_and_role(
 def test_v19_daesung_no_marked_open_status_means_verification_needed(monkeypatch):
     from crawler.collect import parse_daesung_robotics_listing
     import crawler.collect as module
-    class FakeDateTime:
+    class FakeDateTime(datetime):
         @classmethod
         def now(cls,tz=None):
             return datetime.fromisoformat("2026-12-28T13:00:00+09:00")
