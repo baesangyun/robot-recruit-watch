@@ -958,7 +958,14 @@ window.ROBOT_WATCH_SEED = {
       "adapter": "search",
       "focus": "산업용 로봇·로봇교육",
       "official_url_note": "2021년 화성시 소공인 업체 소개로 실체 확인. 기업 공식 채용 페이지 미확인, 동명이인·유사기업 공고 오인 주의.",
-      "size_evidence_url": "https://www.hadpf.com/bbs/board.php?bo_table=c5&page=5&wr_id=80"
+      "size_evidence_url": "https://www.hadpf.com/bbs/board.php?bo_table=c5&page=5&wr_id=80",
+      "status": "미실행",
+      "detail": "수집 대기",
+      "checked_at": null,
+      "official_count": 0,
+      "candidate_count": 0,
+      "search_status": "미실행",
+      "complete": false
     },
     {
       "id": "daesungindustry_robotics",
@@ -969,7 +976,14 @@ window.ROBOT_WATCH_SEED = {
       "adapter": "daesung",
       "focus": "로보틱스솔루션팀·서비스로봇팀·기술지원",
       "official_url_note": "대성산업(주) 에이앤에이사업부 공고 중 로봇·AMR 관련 공고만 판독. 대성그룹 타 계열사 공고는 제외.",
-      "size_evidence_url": "https://www.dsmachinery.co.kr/main/ko/"
+      "size_evidence_url": "https://www.dsmachinery.co.kr/main/ko/",
+      "status": "미실행",
+      "detail": "수집 대기",
+      "checked_at": null,
+      "official_count": 0,
+      "candidate_count": 0,
+      "search_status": "미실행",
+      "complete": false
     }
   ],
   "jobs": [],
