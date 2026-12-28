@@ -1146,3 +1146,10 @@ def test_v19_daesung_no_marked_open_status_means_verification_needed(monkeypatch
     jobs=parse_daesung_robotics_listing(company,html,"https://recruit.daesung.co.kr/Recruit/Posting")
     assert len(jobs)==1 and jobs[0]["status"]=="확인필요"
     assert jobs[0]["verification"]=="official_unverified"
+
+
+def test_daesung_industrial_is_kospi_listed_not_midmarket():
+    roster=json.loads(ROSTER_FILE.read_text(encoding="utf-8"))
+    seed=json.loads((ROSTER_FILE.parent/"docs"/"seed.js").read_text(encoding="utf-8").split("window.ROBOT_WATCH_SEED = ",1)[1].strip().rstrip(";"))
+    assert next(c for c in roster if c["id"]=="daesungindustry_robotics")["group"]=="상장기업"
+    assert next(c for c in seed["companies"] if c["id"]=="daesungindustry_robotics")["group"]=="상장기업"
