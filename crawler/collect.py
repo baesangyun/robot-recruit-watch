@@ -644,7 +644,7 @@ def scrape_browser_fallback(renderer, company: dict) -> tuple[list[dict], str]:
         posts, _ = parse_listing(company, html, actual)
         if adapter == "angel":
             soup = BeautifulSoup(html, "html.parser")
-            total = re.search(r"총\\s*(\\d{1,3})\\s*건의\\s*공고가\\s*진행중", soup.get_text(" ",strip=True))
+            total = re.search(r"총\s*(\d{1,3})\s*건의\s*공고가\s*진행중", soup.get_text(" ",strip=True))
             expected = int(total.group(1)) if total else 0
             if expected > len(posts):
                 page_urls = []
@@ -1176,7 +1176,11 @@ def run(*, with_search: bool = True, session: requests.Session | None = None) ->
         collection_method = "정적 HTML/API"
         if browser_count < MAX_BROWSER_PAGES and allow_browser(company, status, len(official)):
             browser_count += 1
-            browser_posts, browser_note = scrape_browser_fallback(renderer, company)
+            try:
+                browser_posts, browser_note = scrape_browser_fallback(renderer, company)
+            except Exception as exc:
+                browser_posts, browser_note = [], "브라우저 파서 오류: " + type(exc).__name__
+                LOG.exception("Browser parse failed for %s", company["id"])
             collection_method = "브라우저 재검증"
             if browser_posts:
                 official = browser_posts
